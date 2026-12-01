@@ -1273,5 +1273,22 @@
   "data": "2026-12-01",
   "hora": "01:02",
   "media_id": "18122247407049289"
+ },
+ {
+  "id": "s46_ter_m",
+  "tipo": "stories",
+  "fila": "stories_manha",
+  "quadro": "Tecnologia no portão",
+  "tema": "protetor_raio_chuva",
+  "ideia": "Um controle perdido continua abrindo o portão até o código sair da memória do receptor, que guarda centenas de controles e, em muitos modelos, só apaga tudo de uma vez.",
+  "gancho": "Chuva de raio? Protetor grátis.",
+  "cta": null,
+  "fatos": [
+   "promo_dps_dez2026"
+  ],
+  "estrutura": "promo",
+  "data": "2026-12-01",
+  "hora": "01:09",
+  "media_id": "17969624049210513"
  }
 ]
