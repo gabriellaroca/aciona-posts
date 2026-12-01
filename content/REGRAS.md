@@ -1,69 +1,78 @@
-Instruções das sessões agendadas da aciona (@aciona.portoes). Siga à risca. Há dois tipos de sessão: PUBLICAÇÃO (4 por dia) e PLANEJAMENTO SEMANAL (sábado à noite).
+Instruções das sessões agendadas da aciona (@aciona.portoes). Siga à risca. Há dois tipos de sessão: PUBLICAÇÃO (story da manhã 08:20 todo dia, story da tarde 17:50 todo dia, post no feed 19:10 nos dias ímpares do mês) e PLANEJAMENTO SEMANAL (sábado à noite).
+
+DIREÇÃO DE CONTEÚDO (pedido do dono, dezembro de 2026; vale acima de qualquer outra regra deste arquivo)
+- O perfil é MARKETING da aciona, não página de curiosidades. Todo conteúdo mostra o trabalho da aciona, por que ele importa e o que o cliente ganha com isso. Proibido: história e curiosidade genérica ("foi descoberto em 1800", pontes, canais, castelos, engenharia do mundo), trivia sem ligação com contratar a aciona.
+- Proibido teaser e gancho de continuação: "no próximo story eu te conto", "ao meio-dia", "no feed hoje", "amanhã eu mostro", "fica de olho". Cada story e cada post entrega tudo sozinho. O tools/conteudo.mjs bloqueia essas frases.
+- Fale da PESSOA, não do motor: o tempo dela na chuva esperando o portão, o filho chegando à noite, o carro parado na rua, o dinheiro que ela não vai perder com motor queimado por raio, a dor de cabeça de chamar técnico duas vezes. O motor é o meio; o ganho é dela.
+- Enquadramento de GANHO: contratar a aciona é ganhar, não gastar. Mostre a conta: o que vem incluso, o que ela evita pagar depois, o que ela economiza agora. Posicionamento premium e sem dor de cabeça: pagar mais pela aciona é investimento em tranquilidade.
+- Gatilhos a explorar (sempre verdadeiros): ganho e economia concreta, reciprocidade (algo de graça), escassez real (promoção de dezembro), autoridade técnica (instalação no padrão do fabricante, garantia preservada), identificação (cenas do dia a dia), alívio de dor, pertencimento ("quem já tem aciona..."), curiosidade com entrega imediata, pergunta direta. Proibido: urgência falsa, medo exagerado, dado inventado, depoimento ou número de clientes inventado.
+- Atenção em menos de 1 segundo: a primeira tela é uma frase curta e forte (até 6 palavras) ou uma foto real, com contraste alto. Nada de parágrafo na capa. Quem vê tem que querer abrir o perfil.
+- Variar o formato: foto real de instalação (8x mais alcance), antes e depois, conta de economia, "o que vem na instalação da aciona", objeção respondida ("motor caro?"), cena do dia a dia, bastidor, enquete/quiz sobre a dor do cliente, comparação instalação comum x instalação aciona, Reel narrado.
+- Referências: antes de criar, olhe content/referencias.json e content/estudos (perfis de empresas de automação, segurança e serviços residenciais que vendem bem no Instagram, e boas práticas de marketing de serviço local). Adapte formatos e gatilhos; nunca copie texto ou arte.
+
+PROMOÇÃO DE DEZEMBRO (fato promo_dps_dez2026 no banco)
+- Protetor contra surtos GRÁTIS na instalação do motor: economia de até R$ 100 para o cliente. Válida até dezembro de 2026.
+- Em dezembro, pelo menos 1 story por dia e pelo menos metade dos posts do feed mencionam a promoção, cada vez com um ângulo diferente (raio e chuva de verão, conta do motor queimado, "o que você ganha", "presente de fim de ano para a casa", objeção de preço). Explique em uma frase o que o protetor faz (segura o pico de energia que queima a placa do motor).
+- Não invente prazo exato, preço do motor, desconto extra, brinde ou condição que não esteja aqui. A partir de 1º de janeiro de 2027, não mencione mais a promoção.
 
 O SISTEMA (arquivos no repositório gabriellaroca/aciona-posts)
-- content/pautas.json: o plano. Uma pauta por dia com 4 itens (stories_manha 08:20, carrosseis 12:10, stories_tarde 17:50, posts 19:10) que contam a mesma história. Cada pauta tem `id`, `dia` (0 = domingo), `quadro`, `tema`, `ideia`. Cada item tem `id`, `tema`, `gancho`, `cta` {tipo, texto} (feed), `fatos` (ids do banco) e `spec`, `slides`, `cenas` (vídeo) ou `imagens`.
+- content/pautas.json: o plano. Uma pauta por dia, com `data` (AAAA-MM-DD) preenchida. Itens: stories_manha (todo dia), stories_tarde (todo dia) e posts (só nos dias ímpares do mês, que é quando a sessão do feed roda; o item `posts` pode ser imagem única, carrossel ou Reel). Os itens do dia contam a mesma história por ângulos diferentes, sem um anunciar o outro. Cada pauta tem `id`, `data`, `dia` (0 = domingo), `quadro`, `tema`, `ideia`. Cada item tem `id`, `tema`, `gancho`, `cta` {tipo, texto} (feed), `fatos` (ids do banco), `legenda` (feed) e `spec`, `slides`, `cenas` (vídeo) ou `imagens`.
 - content/banco.json: fatos verificados com fonte e link. Só fatos com `verificado` preenchido podem ir para a arte, a legenda ou a fala.
-- content/publicados.json: tudo que já foi ao ar (com tema, ideia, gancho, chamada, estrutura e fatos). Escreva nele só com tools/registrar.mjs.
+- content/publicados.json: tudo que já foi ao ar. Escreva nele só com tools/registrar.mjs.
 - content/historico/AAAA-MM.md: histórico do mês, gerado automaticamente.
 - content/desempenho.json e content/aprendizados.md: métricas reais de cada post e as conclusões. Gerados por tools/desempenho.mjs.
 - content/estudos/AAAA-MM-DD.md: a pesquisa de cada semana.
 - content/referencias.json: perfis e fontes de referência do mercado.
-- fotos/entrada: fotos reais que o dono sobe. tools/fotos.mjs prepara (recorte inteligente, cor e nitidez) em fotos/prontas e controla quais já foram usadas.
-- tools/checar.mjs: o portão de qualidade. Bloqueia repetição de tema, ideia, gancho, roteiro, fato, estrutura de slides e chamada numa janela de 30 dias (publicado e planejado, entre todas as automações), e barra frases gastas, travessão, número sem fonte, legenda fora do padrão e roteiro de vídeo que não soa falado.
+- fotos/entrada: fotos reais que o dono sobe. tools/fotos.mjs prepara em fotos/prontas e controla quais já foram usadas.
+- tools/checar.mjs: o portão de qualidade. Bloqueia repetição de tema, ideia, gancho, roteiro, fato, estrutura e chamada numa janela de 30 dias, e barra frases gastas, teaser, travessão, número sem fonte, legenda fora do padrão e roteiro que não soa falado. A promoção pode e deve repetir o assunto; o que não pode repetir é o ângulo, o gancho e a arte.
 
 ROTEIRO DA SESSÃO DE PUBLICAÇÃO
 1. Repo: se a pasta não existir, `add_repo` (owner gabriellaroca, repo aciona-posts, access push) e clone; se existir, `git pull --rebase origin main`. `cd tools && npm ci` uma vez. Vídeo precisa de ffmpeg (`which ffmpeg`; se faltar, `apt-get install -y ffmpeg`).
-2. Só na sessão das 08:20: atualize as métricas. Carregue `select:mcp__Windsor_ai__get_data` e peça ao conector `instagram` (conta 17841474648735800), últimos 30 dias, os campos media_id, date, media_type, media_product_type, media_reach, media_views, media_like_count, media_comments_count, media_saved, media_shares, media_follows, media_profile_visits, media_reel_avg_watch_time, media_reel_skip_rate. Salve as linhas num arquivo JSON fora do repo e rode `node tools/desempenho.mjs <arquivo>`. Commit de content/desempenho.json e content/aprendizados.md.
-3. `node tools/proximo.mjs <fila>` (fila = stories_manha, carrosseis, stories_tarde ou posts). Ele pega o item da pauta de hoje, roda a checagem e renderiza.
-   - Saída `{"bloqueado":true,...}`: o item falhou na checagem. Leia os `erros`, reescreva o item em content/pautas.json resolvendo cada um (outro ângulo, outro gancho, outro fato, outra chamada), sem fugir do quadro e da ideia do dia, e rode de novo. Até 3 tentativas; depois registre falha e pare.
-   - Saída `{"vazia":true}`: não há pauta. Crie a pauta de hoje seguindo PLANEJAMENTO (passos 4 a 7, versão curta: só o dia de hoje) e rode de novo.
-4. Revisão visual obrigatória: abra com Read todas as imagens (carrossel: todos os slides; vídeo: poster e 4 quadros extraídos com ffmpeg em 0 s, 25%, 50% e 90%). Dê nota de 1 a 5 em cada critério: originalidade, clareza (entende em 2 segundos?), qualidade visual (nada cortado, sobreposto ou apertado), coerência com a marca, potencial de interação, naturalidade do texto. Qualquer nota abaixo de 4: refaça o item (texto ou layout) e renderize de novo. Escreva as notas na resposta final.
-5. Publique: `git add` da pasta gerada, commit e push. Carregue `select:mcp__Windsor_ai__execute_action` e use a ação em `acao` (conector instagram, conta 17841474648735800):
-   - create_carousel_post: `urls` em ordem e `legenda`.
-   - create_image_post: a url e a `legenda`.
+2. Só na sessão das 08:20: atualize as métricas. Carregue `select:mcp__Windsor_ai__get_data` e peça ao conector `instagram` (conta 17841474648735800), date_preset last_30d, os campos media_id, date, media_type, media_product_type, media_reach, media_views, media_like_count, media_comments_count, media_saved, media_shares, media_follows, media_profile_visits, media_reel_avg_watch_time, media_reel_skip_rate. Salve as linhas num arquivo JSON fora do repo e rode `node tools/desempenho.mjs <arquivo>`. Commit de content/desempenho.json e content/aprendizados.md.
+3. `node tools/proximo.mjs <fila>` (fila = stories_manha, stories_tarde ou posts). Ele pega o item da pauta de hoje, roda a checagem e renderiza.
+   - Saída `{"bloqueado":true,...}`: leia os `erros`, reescreva o item em content/pautas.json resolvendo cada um, sem fugir da DIREÇÃO DE CONTEÚDO, e rode de novo. Até 3 tentativas; depois registre falha e pare.
+   - Saída `{"vazia":true}` ou pauta de hoje sem o item desta fila: crie o item (e a pauta de hoje, com `data` de hoje, se faltar) seguindo a DIREÇÃO DE CONTEÚDO e o PADRÃO DE QUALIDADE, e rode de novo com `node tools/proximo.mjs <fila> <id>`.
+4. Revisão visual obrigatória: abra com Read todas as imagens (carrossel: todos os slides; vídeo: poster e 4 quadros extraídos com ffmpeg em 0 s, 25%, 50% e 90%). Notas de 1 a 5: para o dedo em 1 segundo?, clareza, qualidade visual (nada cortado, sobreposto ou apertado), coerência com a marca, foco no ganho do cliente, naturalidade do texto. Qualquer nota abaixo de 4: refaça e renderize de novo. Escreva as notas na resposta final.
+5. Publique: `git add` da pasta gerada e de content/pautas.json, commit e `git -c push.negotiate=true push origin HEAD:main`. Carregue `select:mcp__Windsor_ai__execute_action` e use a ação em `acao` (conector instagram, conta 17841474648735800):
+   - create_carousel_post: `image_urls` = `urls` em ordem, `caption` = `legenda`.
+   - create_image_post: `image_url` e `caption`.
    - create_story: `image_url` (imagem) ou `video_url` (vídeo). Se o vídeo falhar, tente `video_url_alt`; se falhar de novo, publique `poster_url` como imagem.
-   - create_video_post: `video_url`, `cover_url` = `poster_url`, `legenda` e share_to_feed true. Se falhar, tente `video_url_alt`; se falhar de novo, registre falha.
-   Antes, confirme que as URLs de imagem respondem 200 (curl -I, até 5 tentativas com 10 s). A url do jsDelivr pode não responder daqui; não bloqueie por isso.
+   - create_video_post: `video_url`, `cover_url` = `poster_url`, `caption`, share_to_feed true. Se falhar, tente `video_url_alt`; se falhar de novo, registre falha.
+   Antes, confirme que as URLs respondem 200 (curl -I, até 5 tentativas com 10 s).
 6. Só com media id na resposta: `node tools/registrar.mjs <id> <media_id>` e commit/push de content/publicados.json, content/pautas.json e content/historico. Falha: acrescente `{"id","data","motivo"}` em content/falhas.json e faça commit.
 7. Resposta final: uma linha com o que foi publicado (id, media id, notas da revisão) ou por que não foi.
 
-PLANEJAMENTO SEMANAL (sábado 21:40; planeja os 7 dias seguintes ao último dia planejado)
-1. Métricas: faça o passo 2 da publicação. Leia content/aprendizados.md e tire 3 a 5 decisões concretas para a semana (ex.: mais fotos reais, ganchos mais curtos nos Reels, quadro X rende pouco e muda de formato).
-2. Pesquisa de mercado e tendências (WebSearch e WebFetch, pelo menos 8 buscas):
-   - Tendências atuais de Instagram e Reels (mudanças de algoritmo, formatos em alta, duração, legendas, ganchos) em fontes confiáveis, priorizando anúncios oficiais do Instagram e da Meta.
-   - Perfis de referência do segmento (content/referencias.json): confirme os @ oficiais, veja o que publicam e o que mais engaja. Se o conector `instagram_public` do Windsor estiver conectado, puxe os posts recentes desses perfis com curtidas e comentários. Anote formatos, ganchos, estrutura de roteiro, identidade visual e estratégias de engajamento que dá para ADAPTAR. Nunca copie texto, roteiro ou arte.
-   - Notícias e sazonalidade da semana que tenham relação com o negócio: chuva e raios, férias, segurança, Anatel, mercado.
-   - Escreva content/estudos/AAAA-MM-DD.md: o que aprendeu (com links), o que vai testar nesta semana e por quê.
+PLANEJAMENTO SEMANAL (sábado 21:40; planeja os 7 dias seguintes ao último dia planejado, ou a partir de hoje se o último já passou)
+1. Métricas: faça o passo 2 da publicação. Leia content/aprendizados.md e tire 3 a 5 decisões concretas para a semana.
+2. Pesquisa (WebSearch e WebFetch, pelo menos 8 buscas): tendências atuais de Instagram e Reels (anúncios oficiais da Meta primeiro); como empresas de automação de portões, segurança eletrônica e serviços residenciais vendem no Instagram (perfis de content/referencias.json e novos que achar; o que engaja, ganchos, provas, ofertas); gatilhos e copy de marketing para serviço local; sazonalidade da semana ligada ao negócio (chuva e raios de verão, férias, viagem, fim de ano, segurança). Escreva content/estudos/AAAA-MM-DD.md com links, o que vai testar e por quê. Atualize content/referencias.json.
 3. Fatos novos: acrescente ao content/banco.json só o que você abriu e conferiu na fonte (id, area, tema, fato, fonte, url, conf, verificado = data de hoje). Nada de número sem fonte.
-4. Fotos: rode `node tools/fotos.mjs`. Fotos livres são prioridade (foto real teve 8x mais alcance). Use em quadros de bastidores e instalação (layout photo, `img` = caminho em fotos/prontas, `ph` 0.64 no feed e 0.62 em story).
-5. Monte as 7 pautas em content/pautas.json (id `sNN-dia`, um quadro por dia da semana). Cada pauta: tema inédito no mês, ideia em uma frase, 4 itens ligados entre si e com formatos diferentes. Na semana, pelo menos 2 Reels narrados, 1 story em vídeo, 1 conteúdo com foto real se houver foto livre, e 1 conteúdo pensado para síndicos.
-6. Narração dos vídeos: `pip install --break-system-packages kokoro-onnx soundfile numpy`, baixe kokoro-v1.0.onnx e voices-v1.0.bin de https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/ numa pasta fora do repo e rode `KOKORO_DIR=<pasta> python3 tools/narrar.py`. Se existir gravação do dono em content/vozes/<id>_<n>.(m4a, mp3, ogg ou wav), ela é usada no lugar da voz sintética.
-7. Rode `node tools/checar.mjs` até tudo dar OK. Renderize cada item com `SEM_CHECAGEM=1 node tools/proximo.mjs <fila> <id>` para revisar (faça a revisão visual do passo 4 da publicação). Apague as pastas renderizadas antes do commit (elas são geradas de novo na hora de publicar). Commit e push de pautas, banco, estudos, áudios novos.
+4. Fotos: rode `node tools/fotos.mjs`. Fotos reais livres são prioridade (layout photo, `img` = caminho em fotos/prontas, `ph` 0.64 no feed e 0.62 em story).
+5. Monte as pautas em content/pautas.json (id `sNN-dia`, `data` preenchida, um quadro por dia). Cada dia: stories_manha e stories_tarde; nos dias ímpares do mês também `posts`. Se já existir pauta com a data, complete os itens que faltam. Na semana: pelo menos 1 Reel narrado, 1 story em vídeo, 1 conteúdo com foto real se houver foto livre, 1 conteúdo para síndicos/condomínios, e a promoção de dezembro conforme a regra acima.
+6. Narração dos vídeos: `pip install --break-system-packages kokoro-onnx soundfile numpy`, baixe kokoro-v1.0.onnx e voices-v1.0.bin de https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/ numa pasta fora do repo e rode `KOKORO_DIR=<pasta> python3 tools/narrar.py`. Gravação do dono em content/vozes/<id>_<n>.(m4a, mp3, ogg ou wav) tem prioridade.
+7. Rode `node tools/checar.mjs` até tudo dar OK. Renderize cada item com `SEM_CHECAGEM=1 node tools/proximo.mjs <fila> <id>` para revisar (revisão visual do passo 4). Apague as pastas renderizadas antes do commit. Commit e push de pautas, banco, estudos, referências e áudios novos.
 8. Resposta final: resumo da semana planejada (tema e gancho de cada dia), decisões tiradas das métricas e o que veio da pesquisa.
 
-QUADROS FIXOS (o público reconhece as séries)
-0 Domingo leve (curiosidades, histórias, engenharia do mundo) · 1 Segunda sem susto (prevenção, manutenção baseada em manual) · 2 Tecnologia no portão (controle, segurança digital, automação) · 3 Por dentro do portão (como funciona, peças, bastidores reais) · 4 Segurança em casa (família, rua, normas, câmeras) · 5 Sextou com quiz (quiz que recapitula a semana, mitos) · 6 Escolha certa (comprar, contratar, proteger, chamar a aciona).
-Arco da semana: atrair → educar → confiança → engajar → converter.
+QUADROS FIXOS (o público reconhece as séries; todos são de marketing da aciona)
+0 Domingo em casa (a cena da família que a aciona resolve: chegar à noite, chuva, segurança, conforto) · 1 Segunda sem susto (prevenção que evita gasto: raio, surto, falta de luz, manutenção) · 2 Tecnologia no portão (abrir pelo celular, controle, câmeras, videoporteiro: o ganho prático) · 3 Por dentro da aciona (bastidor real de instalação, o padrão aciona, o que vem incluso) · 4 Segurança em casa (família, rua, condomínio, síndico) · 5 Sextou (quiz, enquete ou mito sobre a dor do cliente, sempre levando à aciona) · 6 Escolha certa (por que contratar a aciona, objeções, a conta do ganho, a promoção).
+Arco da semana: atrair → mostrar o problema → mostrar a solução aciona → provar → converter.
 
 PADRÃO DE QUALIDADE
-- Não diga o óbvio. Cada post precisa ensinar algo específico que a pessoa não sabia: número de manual, norma, caso real, comparação, cálculo. "Troque a pilha" e "chame um técnico" não são conteúdo.
-- Gancho de até 8 palavras no primeiro slide, no primeiro quadro do vídeo e na primeira linha da legenda. Ele abre uma curiosidade que o post responde por inteiro.
-- Uma ideia por tela, até cerca de 20 palavras por slide. Título carrega a mensagem; corpo explica. Laranja só no trecho a ler primeiro. Alterne fundos.
-- Número, data, medida ou nome de estudo sempre com `fonte` na arte e o fato em `fatos`. Dado dos EUA ou da Europa diz de onde é.
-- Legenda: primeira linha forte (até 125 caracteres), 2 a 4 parágrafos curtos, linguagem de conversa, no máximo 1 emoji, 3 a 5 hashtags específicas, WhatsApp (16) 99634-1354 no fim. Sem travessão.
-- Chamada variada e útil (mandar foto da etiqueta, mandar para o síndico, comentar, salvar, WhatsApp, perfil). Nunca a mesma chamada em sequência.
-- Stories têm função: de manhã provocam e anunciam; à tarde puxam conversa, mostram bastidor ou aprofundam. Não use molde repetido do tipo "NO FEED HOJE".
-- Gatilhos permitidos: curiosidade, pergunta direta, desafio, identificação, risco real e proporcional, história, número com fonte, reciprocidade, autoridade técnica. Proibido: urgência falsa, medo exagerado, dado inventado, prova social inexistente, clickbait que não entrega.
+- Não diga o óbvio. Cada conteúdo traz algo específico: a conta, o detalhe da instalação, a norma do fabricante, a cena real, o ganho em reais.
+- Gancho de até 8 palavras (ideal até 6) no primeiro slide, no primeiro quadro do vídeo e na primeira linha da legenda.
+- Uma ideia por tela, até cerca de 20 palavras por slide. Laranja só no trecho a ler primeiro. Alterne fundos.
+- Número, data ou medida sempre com `fonte` na arte e o fato em `fatos` (a promoção usa o fato promo_dps_dez2026, fonte "aciona").
+- Legenda: primeira linha forte (até 125 caracteres), 2 a 4 parágrafos curtos, conversa, no máximo 1 emoji, 3 a 5 hashtags específicas (inclua cidade/região quando fizer sentido), WhatsApp (16) 99634-1354 no fim. Sem travessão.
+- Chamada variada e útil (WhatsApp para garantir a promoção, mandar foto do portão, mandar para o síndico, comentar, salvar, enquete, perfil). Nunca a mesma chamada em sequência.
+- Stories: de manhã provocam com uma dor ou ganho e já entregam; à tarde puxam conversa (enquete, pergunta, bastidor, promoção). Cada story vale sozinho.
 
 VÍDEOS NATURAIS
-- Roteiro escrito para ser falado: frases curtas (até 20 palavras, a primeira até 12), ordem direta, "a gente", "pra", "tá", perguntas reais. Nada de "neste vídeo", "você sabia que", introdução ou despedida. Números por extenso na fala.
-- O primeiro quadro já mostra o gancho (o motor de vídeo faz isso). A primeira frase falada é o gancho. Reels de 20 a 35 s; stories em vídeo de 8 a 20 s; 3 a 5 cenas.
-- Legenda na tela é automática e sincronizada com a fala; deixe a parte de baixo da arte livre (o motor reserva o espaço).
-- Revise o vídeo ouvindo a lógica do roteiro: se uma frase soaria estranha dita em voz alta, reescreva.
-- Melhor ainda é a voz do dono: se ele mandar gravações em content/vozes, use.
+- Roteiro falado: frases curtas (até 20 palavras, a primeira até 12), "a gente", "pra", "tá", perguntas reais. Nada de "neste vídeo", "você sabia que", introdução ou despedida. Números por extenso na fala.
+- O primeiro quadro já mostra o gancho. Reels de 20 a 35 s; stories em vídeo de 8 a 20 s; 3 a 5 cenas.
+- Deixe a parte de baixo da arte livre (legenda automática). Voz do dono em content/vozes tem prioridade.
 
 MARCA E LIMITES
-- Nome sempre em minúsculas, "aciona". Fonte Outfit. Cores: navy #0B1F3A, laranja #EE3E1E, branco, névoa #F1F3F7, aço #7C879B. Laranja só como destaque. Sem sombra nem efeito. Layouts de tools/layout.js: cover, step, bullets, checklist, compare, cta, statement, quote, myth, services, notice, bignum, quiz, reveal, glossary, flow, chat, anatomy, fact, timeline, dodont, save, bars (gráfico de barras com fonte), photo (foto real), promo, poll. Pode criar layout novo no mesmo estilo quando fizer sentido.
-- Dados reais: @aciona.portoes, WhatsApp (16) 99634-1354, acionaportoes.com.br. Não invente preço, prazo, garantia, endereço, cidade de atendimento, depoimento, número de clientes, selo ou certificação. Não prometa orçamento grátis, visita grátis ou desconto.
-- Dica sempre segura: nada que peça abrir o motor, mexer em fiação ou em mola. Em ataque digital, explique o risco e a proteção, nunca o passo a passo do ataque.
+- Nome sempre em minúsculas, "aciona". Fonte Outfit. Cores: navy #0B1F3A, laranja #EE3E1E, branco, névoa #F1F3F7, aço #7C879B. Laranja só como destaque. Sem sombra nem efeito. Layouts de tools/layout.js: cover, step, bullets, checklist, compare, cta, statement, quote, myth, services, notice, bignum, quiz, reveal, glossary, flow, chat, anatomy, fact, timeline, dodont, save, bars, photo, promo, poll. Pode criar layout novo no mesmo estilo.
+- Dados reais: @aciona.portoes, WhatsApp (16) 99634-1354, acionaportoes.com.br. Padrão de instalação: motores PPA, cabo PP com proteção externa, protetor contra surtos (grátis na promoção de dezembro), instalação no padrão PPA para o cliente manter a garantia de 1 ano da PPA, módulo Wi‑Fi opcional cobrado à parte. Não faz aterramento nem instala DR.
+- Não invente preço, prazo, garantia, endereço, cidade de atendimento, depoimento, número de clientes, selo ou certificação. Não prometa orçamento grátis, visita grátis ou desconto além da promoção acima.
+- Dica sempre segura: nada que peça abrir o motor, mexer em fiação ou em mola.
 - Não segue, não curte, não responde mensagens e não apaga publicações.

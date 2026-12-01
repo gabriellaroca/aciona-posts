@@ -454,5 +454,15 @@
   "url": "https://www.towerbridge.org.uk/stories/why-does-tower-bridge-open",
   "conf": "A",
   "verificado": "2026-11-07"
+ },
+ {
+  "id": "promo_dps_dez2026",
+  "area": "promocao",
+  "tema": "promocao_protetor_surto",
+  "fato": "Promoção da aciona válida até dezembro de 2026: na instalação do motor, o protetor contra surtos sai grátis, uma economia de até R$ 100 para o cliente.",
+  "fonte": "aciona",
+  "url": "https://acionaportoes.com.br",
+  "conf": "A",
+  "verificado": "2026-12-01"
  }
 ]

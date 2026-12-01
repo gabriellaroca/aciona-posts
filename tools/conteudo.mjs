@@ -73,6 +73,7 @@ export function carregar() {
 }
 
 const PROIBIDAS = ["no mundo de hoje", "nos dias de hoje", "fique ligado", "não perca", "garanta já", "garanta o seu", "imperdível", "revolucionário", "incrível", "tudo o que você precisa saber", "descubra agora", "clique no link", "entre em contato conosco", "confira!", "venha conferir", "solução completa", "qualidade e confiança", "seu portão merece", "não deixe para depois", "mais do que nunca", "vale lembrar que", "é importante ressaltar", "em suma", "além disso,", "sendo assim"];
+const TEASER = /(no pr[óo]ximo (story|post|v[íi]deo)|nos pr[óo]ximos stories|no feed (hoje|logo|mais tarde|[àa]s)|ao meio-dia|mais tarde (eu |a gente )?(te )?(conto|mostro|explico)|j[áa] j[áa] (eu |a gente )?(te )?(conto|mostro)|(eu |a gente )?(te )?conto (amanh[ãa]|depois|mais tarde|no)|amanh[ãa] (eu |a gente )?(te )?(conto|mostro|revelo)|fica de olho|aguarde|spoiler)/i;
 const NUM = /(\d+([.,]\d+)?\s?(%|mil\b|milh|bilh|kg|kgf|km|anos\b|N\b|ciclos|rpm|µF|MHz|mW|m\/min|TB|GB|segundos|\bs\b|toneladas|metros|\bm\b|graus|°C))|\b(1[0-9]{3}|20[0-9]{2})\b/i;
 
 export function checar(alvo, ctx, { data } = {}) {
@@ -89,6 +90,7 @@ export function checar(alvo, ctx, { data } = {}) {
   if (!it.ref && g > 8) erros.push(`gancho com ${g} palavras (máx. 8): "${alvo.gancho}"`);
   const low = (txt + " " + (it.legenda || "")).toLowerCase();
   for (const p of PROIBIDAS) if (low.includes(p)) erros.push(`frase gasta/artificial: "${p}"`);
+  if (TEASER.test(low)) erros.push("teaser proibido (\"no próximo story\", \"ao meio-dia\", \"já já eu conto\"...): entregue tudo no próprio conteúdo");
   for (const f of [it.legenda || "", ...falas(it)]) if (/[—–]/.test(f)) erros.push("travessão (—) na legenda ou na fala: soa artificial, reescreva");
   if (alvo.feed) {
     const tags = (String(it.legenda || "").match(/#\w+/g) || []).length;
