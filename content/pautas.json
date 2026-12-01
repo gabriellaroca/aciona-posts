@@ -2692,6 +2692,23 @@
      "sub": "A aciona instala no padrão do fabricante PPA, pra você manter a garantia e não ter dor de cabeça depois.",
      "format": "story"
     }
+   },
+   "stories_tarde": {
+    "id": "s46_ter_t",
+    "tema": "enquete_protetor_surto",
+    "gancho": "Seu portão tem protetor de raio?",
+    "fatos": [
+     "promo_dps_dez2026"
+    ],
+    "spec": {
+     "layout": "poll",
+     "theme": "dark",
+     "tag": "PROTETOR GRÁTIS EM DEZEMBRO",
+     "title": "Seu portão tem protetor de raio?",
+     "o1": "Tem",
+     "o2": "Nem sei",
+     "format": "story"
+    }
    }
   },
   "data": "2026-12-01"
