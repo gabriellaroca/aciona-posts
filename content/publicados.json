@@ -1290,5 +1290,20 @@
   "data": "2026-12-01",
   "hora": "01:09",
   "media_id": "17969624049210513"
+ },
+ {
+  "id": "s46_ter_m2",
+  "tipo": "stories",
+  "fila": "stories_manha",
+  "quadro": "Tecnologia no portão",
+  "tema": "garantia_padrao_fabricante",
+  "ideia": "Um controle perdido continua abrindo o portão até o código sair da memória do receptor, que guarda centenas de controles e, em muitos modelos, só apaga tudo de uma vez.",
+  "gancho": "Garantia do motor começa no instalador.",
+  "cta": null,
+  "fatos": [],
+  "estrutura": "statement",
+  "data": "2026-12-01",
+  "hora": "08:22",
+  "media_id": "18189202588423444"
  }
 ]
