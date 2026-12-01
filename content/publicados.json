@@ -1322,5 +1322,25 @@
   "data": "2026-12-01",
   "hora": "17:51",
   "media_id": "18122367611082960"
+ },
+ {
+  "id": "s46_ter_p",
+  "tipo": "posts",
+  "fila": "posts",
+  "quadro": "Tecnologia no portão",
+  "tema": "presente_fim_de_ano_protetor",
+  "ideia": "Em dezembro, quem instala o motor com a aciona ganha o protetor contra surtos: o ganho em reais e a tranquilidade na chuva de verão.",
+  "gancho": "Instalou em dezembro? Ganha o protetor.",
+  "cta": {
+   "tipo": "whatsapp",
+   "texto": "Chama no WhatsApp e garanta o protetor"
+  },
+  "fatos": [
+   "promo_dps_dez2026"
+  ],
+  "estrutura": "photo",
+  "data": "2026-12-01",
+  "hora": "19:12",
+  "media_id": "18121302566130490"
  }
 ]
