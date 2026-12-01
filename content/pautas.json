@@ -2674,33 +2674,22 @@
     ]
    },
    "stories_manha": {
-    "id": "s46_ter_m",
-    "tema": "protetor_raio_chuva",
-    "gancho": "Chuva de raio? Protetor grátis.",
-    "fatos": [
-     "promo_dps_dez2026"
-    ],
+    "id": "s46_ter_m2",
+    "tema": "garantia_padrao_fabricante",
+    "gancho": "Garantia do motor começa no instalador.",
+    "fatos": [],
     "spec": {
-     "layout": "promo",
-     "theme": "dark",
-     "tag": "PROMOÇÃO DE DEZEMBRO",
+     "layout": "statement",
+     "theme": "white",
+     "tag": "POR DENTRO DA ACIONA",
      "lines": [
-      "Chuva de raio?"
+      "Garantia do motor"
      ],
      "accent": [
-      "Protetor grátis."
+      "começa no",
+      "instalador."
      ],
-     "big": "R$ 100",
-     "offer": [
-      "de economia",
-      "máxima"
-     ],
-     "giftLabel": "ELE SEGURA O PICO QUE QUEIMA A PLACA",
-     "gifts": [
-      "Protetor|contra surtos"
-     ],
-     "fine": "Na instalação do motor. Válida até dezembro de 2026.",
-     "fonte": "aciona",
+     "sub": "A aciona instala no padrão do fabricante PPA, pra você manter a garantia e não ter dor de cabeça depois.",
      "format": "story"
     }
    }
