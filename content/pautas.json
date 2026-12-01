@@ -2672,6 +2672,37 @@
       "format": "4x5"
      }
     ]
+   },
+   "stories_manha": {
+    "id": "s46_ter_m",
+    "tema": "protetor_raio_chuva",
+    "gancho": "Chuva de raio? Protetor grátis.",
+    "fatos": [
+     "promo_dps_dez2026"
+    ],
+    "spec": {
+     "layout": "promo",
+     "theme": "dark",
+     "tag": "PROMOÇÃO DE DEZEMBRO",
+     "lines": [
+      "Chuva de raio?"
+     ],
+     "accent": [
+      "Protetor grátis."
+     ],
+     "big": "R$ 100",
+     "offer": [
+      "de economia",
+      "máxima"
+     ],
+     "giftLabel": "ELE SEGURA O PICO QUE QUEIMA A PLACA",
+     "gifts": [
+      "Protetor|contra surtos"
+     ],
+     "fine": "Na instalação do motor. Válida até dezembro de 2026.",
+     "fonte": "aciona",
+     "format": "story"
+    }
    }
   },
   "data": "2026-12-01"
