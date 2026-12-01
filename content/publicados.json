@@ -1305,5 +1305,22 @@
   "data": "2026-12-01",
   "hora": "08:22",
   "media_id": "18189202588423444"
+ },
+ {
+  "id": "s46_ter_t",
+  "tipo": "stories",
+  "fila": "stories_tarde",
+  "quadro": "Tecnologia no portão",
+  "tema": "enquete_protetor_surto",
+  "ideia": "Um controle perdido continua abrindo o portão até o código sair da memória do receptor, que guarda centenas de controles e, em muitos modelos, só apaga tudo de uma vez.",
+  "gancho": "Seu portão tem protetor de raio?",
+  "cta": null,
+  "fatos": [
+   "promo_dps_dez2026"
+  ],
+  "estrutura": "poll",
+  "data": "2026-12-01",
+  "hora": "17:51",
+  "media_id": "18122367611082960"
  }
 ]
