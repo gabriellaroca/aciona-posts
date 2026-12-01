@@ -1253,5 +1253,25 @@
   "data": "2026-11-08",
   "hora": "12:13",
   "media_id": "18571173874078178"
+ },
+ {
+  "id": "s46_ter_c",
+  "tipo": "carrosseis",
+  "fila": "carrosseis",
+  "quadro": "Tecnologia no portão",
+  "tema": "controle_perdido",
+  "ideia": "Um controle perdido continua abrindo o portão até o código sair da memória do receptor, que guarda centenas de controles e, em muitos modelos, só apaga tudo de uma vez.",
+  "gancho": "Controle perdido continua abrindo o portão.",
+  "cta": {
+   "tipo": "salvar",
+   "texto": "Salve para o dia em que sumir um controle"
+  },
+  "fatos": [
+   "ppa_receptor_500"
+  ],
+  "estrutura": "cover>notice>bignum>fact>checklist>save",
+  "data": "2026-12-01",
+  "hora": "01:02",
+  "media_id": "18122247407049289"
  }
 ]
