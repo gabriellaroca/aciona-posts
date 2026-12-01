@@ -2709,6 +2709,30 @@
      "o2": "Nem sei",
      "format": "story"
     }
+   },
+   "posts": {
+    "id": "s46_ter_p",
+    "tema": "presente_fim_de_ano_protetor",
+    "ideia": "Em dezembro, quem instala o motor com a aciona ganha o protetor contra surtos: o ganho em reais e a tranquilidade na chuva de verão.",
+    "gancho": "Instalou em dezembro? Ganha o protetor.",
+    "fatos": [
+     "promo_dps_dez2026"
+    ],
+    "cta": {
+     "tipo": "whatsapp",
+     "texto": "Chama no WhatsApp e garanta o protetor"
+    },
+    "legenda": "Instalou o motor em dezembro? O protetor contra surtos sai de graça, uma economia de até R$ 100.\n\nEle segura o pico de energia que queima a placa do motor quando cai raio perto. Com a chuva de verão chegando, é a peça que deixa o portão funcionando e o seu bolso em paz.\n\nA aciona instala no padrão da PPA, então você ainda mantém a garantia de 1 ano do fabricante. Tranquilidade de ponta a ponta.\n\nChama no WhatsApp e garanta o protetor na promoção de dezembro.\n\nWhatsApp: (16) 99634-1354\n\n#portaoautomatico #motordeportao #protetorcontrasurtos #automacaodeportoes",
+    "spec": {
+     "layout": "photo",
+     "theme": "dark",
+     "img": "fotos/prontas/motor_jetflex_instalado_4x5.jpg",
+     "ph": 0.6,
+     "format": "4x5",
+     "title": "Instalou em dezembro? Ganha o protetor.",
+     "sub": "Ele segura o pico de energia que queima a placa do motor. Você economiza até R$ 100.",
+     "fonte": "aciona"
+    }
    }
   },
   "data": "2026-12-01"
