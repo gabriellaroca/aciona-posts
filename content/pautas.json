@@ -2736,5 +2736,34 @@
    }
   },
   "data": "2026-12-01"
+ },
+ {
+  "id": "s46-qua",
+  "data": "2026-12-02",
+  "dia": 3,
+  "quadro": "Por dentro da aciona",
+  "tema": "o_que_vem_na_instalacao",
+  "ideia": "A conta do ganho na instalação de dezembro: protetor contra surtos grátis (até R$ 100) e instalação no padrão PPA que preserva a garantia.",
+  "itens": {
+   "stories_manha": {
+    "id": "s46_qua_m",
+    "tema": "o_que_vem_na_instalacao",
+    "gancho": "Até R$ 100 a menos na instalação",
+    "fatos": [
+     "promo_dps_dez2026"
+    ],
+    "spec": {
+     "layout": "bignum",
+     "theme": "dark",
+     "tag": "POR DENTRO DA ACIONA",
+     "big": "até R$ 100",
+     "title": "a menos na instalação do seu motor.",
+     "sub": "Em dezembro o protetor contra surtos sai grátis: ele segura o pico de energia que queima a placa. E a instalação no padrão PPA mantém a sua garantia.",
+     "fonte": "aciona",
+     "format": "story"
+    },
+    "recap": true
+   }
+  }
  }
 ]
