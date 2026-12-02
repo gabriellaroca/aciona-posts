@@ -2763,6 +2763,80 @@
      "format": "story"
     },
     "recap": true
+   },
+   "posts": {
+    "id": "s46_qua_p",
+    "tema": "instalacao_comum_x_aciona",
+    "ideia": "Comparação para quem vai instalar motor: o que uma instalação comum costuma deixar de fora e o que a aciona entrega no mesmo serviço, com a garantia do fabricante preservada.",
+    "gancho": "Instalação barata sai caro na chuva.",
+    "fatos": [],
+    "cta": {
+     "tipo": "mensagem",
+     "texto": "Mande a foto do seu portão no WhatsApp"
+    },
+    "legenda": "Instalação barata sai caro no primeiro temporal.\n\nNa aciona o serviço já vem completo: motor PPA, cabo PP com proteção externa e instalação no padrão do fabricante, para você manter a garantia de 1 ano da PPA.\n\nDe quebra, em dezembro o protetor contra surtos sai grátis. Pense nisso como um seguro de brinde para a placa do motor.\n\nMande a foto do seu portão no WhatsApp e veja o que entra no seu caso.\n\nWhatsApp: (16) 99634-1354\n\n#portaoautomatico #motordeportao #protetorcontrasurtos #automacaodeportoes",
+    "slides": [
+     {
+      "layout": "photo",
+      "theme": "dark",
+      "img": "fotos/prontas/motor_jetflex_detalhe_4x5.jpg",
+      "ph": 0.64,
+      "format": "4x5",
+      "title": "Instalação barata sai caro na chuva.",
+      "sub": "Veja o que a aciona já deixa pronto no seu portão.",
+      "fonte": "aciona"
+     },
+     {
+      "layout": "compare",
+      "theme": "white",
+      "title": "Mesmo motor, duas instalações",
+      "aT": "Só ligar e ir embora",
+      "aB": "Cabo sem proteção, sem protetor contra surtos, garantia em risco.",
+      "bT": "Instalação aciona",
+      "bB": "Cabo PP com proteção externa, protetor contra surtos e padrão do fabricante.",
+      "fonte": "aciona",
+      "format": "4x5"
+     },
+     {
+      "layout": "checklist",
+      "theme": "light",
+      "title": "O que vem na instalação aciona",
+      "items": [
+       "Motor PPA no seu portão",
+       "Cabo PP com proteção externa",
+       "Protetor contra surtos",
+       "Padrão PPA: garantia de 1 ano mantida"
+      ],
+      "fonte": "aciona",
+      "format": "4x5"
+     },
+     {
+      "layout": "statement",
+      "theme": "dark",
+      "tag": "PRESENTE DE DEZEMBRO",
+      "lines": [
+       "O protetor"
+      ],
+      "accent": [
+       "sai de graça",
+       "em dezembro."
+      ],
+      "sub": "É a peça que segura o pico de energia que queima a placa do motor.",
+      "format": "4x5"
+     },
+     {
+      "layout": "cta",
+      "theme": "orange",
+      "lines": [
+       "Mande a foto",
+       "do seu portão."
+      ],
+      "accent": [
+       "Chame no WhatsApp."
+      ],
+      "format": "4x5"
+     }
+    ]
    }
   }
  }
