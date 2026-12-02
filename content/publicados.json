@@ -1377,5 +1377,20 @@
   "data": "2026-12-02",
   "hora": "14:20",
   "media_id": "18120197183022190"
+ },
+ {
+  "id": "s46_qua_t",
+  "tipo": "stories",
+  "fila": "stories_tarde",
+  "quadro": "Por dentro da aciona",
+  "tema": "tecnico_duas_vezes",
+  "ideia": "A conta do ganho na instalação de dezembro: protetor contra surtos grátis (até R$ 100) e instalação no padrão PPA que preserva a garantia.",
+  "gancho": "Chamou técnico duas vezes?",
+  "cta": null,
+  "fatos": [],
+  "estrutura": "statement",
+  "data": "2026-12-02",
+  "hora": "17:52",
+  "media_id": "17946096894099108"
  }
 ]
