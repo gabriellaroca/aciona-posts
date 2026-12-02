@@ -2837,6 +2837,26 @@
       "format": "4x5"
      }
     ]
+   },
+   "stories_tarde": {
+    "id": "s46_qua_t",
+    "tema": "tecnico_duas_vezes",
+    "gancho": "Chamou técnico duas vezes?",
+    "fatos": [],
+    "spec": {
+     "layout": "statement",
+     "theme": "dark",
+     "tag": "RESPONDE AQUI",
+     "lines": [
+      "Chamou o técnico"
+     ],
+     "accent": [
+      "duas vezes",
+      "pro mesmo portão?"
+     ],
+     "sub": "Instalação aciona: padrão PPA, cabo PP com proteção externa e garantia de 1 ano mantida. Menos dor de cabeça.",
+     "format": "story"
+    }
    }
   }
  }
