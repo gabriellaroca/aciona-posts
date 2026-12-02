@@ -1342,5 +1342,22 @@
   "data": "2026-12-01",
   "hora": "19:12",
   "media_id": "18121302566130490"
+ },
+ {
+  "id": "s46_qua_m",
+  "tipo": "stories",
+  "fila": "stories_manha",
+  "quadro": "Por dentro da aciona",
+  "tema": "o_que_vem_na_instalacao",
+  "ideia": "A conta do ganho na instalação de dezembro: protetor contra surtos grátis (até R$ 100) e instalação no padrão PPA que preserva a garantia.",
+  "gancho": "Até R$ 100 a menos na instalação",
+  "cta": null,
+  "fatos": [
+   "promo_dps_dez2026"
+  ],
+  "estrutura": "bignum",
+  "data": "2026-12-02",
+  "hora": "08:22",
+  "media_id": "18447718975183320"
  }
 ]
