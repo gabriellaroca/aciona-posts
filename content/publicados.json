@@ -1359,5 +1359,23 @@
   "data": "2026-12-02",
   "hora": "08:22",
   "media_id": "18447718975183320"
+ },
+ {
+  "id": "s46_qua_p",
+  "tipo": "carrosseis",
+  "fila": "posts",
+  "quadro": "Por dentro da aciona",
+  "tema": "instalacao_comum_x_aciona",
+  "ideia": "Comparação para quem vai instalar motor: o que uma instalação comum costuma deixar de fora e o que a aciona entrega no mesmo serviço, com a garantia do fabricante preservada.",
+  "gancho": "Instalação barata sai caro na chuva.",
+  "cta": {
+   "tipo": "mensagem",
+   "texto": "Mande a foto do seu portão no WhatsApp"
+  },
+  "fatos": [],
+  "estrutura": "photo>compare>checklist>statement>cta",
+  "data": "2026-12-02",
+  "hora": "14:20",
+  "media_id": "18120197183022190"
  }
 ]
