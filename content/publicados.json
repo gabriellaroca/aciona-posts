@@ -1392,5 +1392,22 @@
   "data": "2026-12-02",
   "hora": "17:52",
   "media_id": "17946096894099108"
+ },
+ {
+  "id": "s46_qui_m",
+  "tipo": "stories",
+  "fila": "stories_manha",
+  "quadro": "Segurança em casa",
+  "tema": "chegar_noite_chuva_portao",
+  "ideia": "A cena da família chegando de noite sob chuva de verão com o portão parado: o protetor contra surtos grátis em dezembro evita o motor queimado e a espera na rua.",
+  "gancho": "Chegou de noite e o portão não abriu?",
+  "cta": null,
+  "fatos": [
+   "promo_dps_dez2026"
+  ],
+  "estrutura": "statement",
+  "data": "2026-12-03",
+  "hora": "08:22",
+  "media_id": "17979744426158395"
  }
 ]
