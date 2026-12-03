@@ -1409,5 +1409,20 @@
   "data": "2026-12-03",
   "hora": "08:22",
   "media_id": "17979744426158395"
+ },
+ {
+  "id": "s46_qui_t",
+  "tipo": "stories",
+  "fila": "stories_tarde",
+  "quadro": "Segurança em casa",
+  "tema": "enquete_motor_queimado_raio",
+  "ideia": "A cena da família chegando de noite sob chuva de verão com o portão parado: o protetor contra surtos grátis em dezembro evita o motor queimado e a espera na rua.",
+  "gancho": "Já pagou conserto de motor queimado?",
+  "cta": null,
+  "fatos": [],
+  "estrutura": "poll",
+  "data": "2026-12-03",
+  "hora": "17:51",
+  "media_id": "17918207028518170"
  }
 ]
