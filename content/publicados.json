@@ -1424,5 +1424,23 @@
   "data": "2026-12-03",
   "hora": "17:51",
   "media_id": "17918207028518170"
+ },
+ {
+  "id": "s46_qui_p",
+  "tipo": "posts",
+  "fila": "posts",
+  "quadro": "Segurança em casa",
+  "tema": "conta_do_protetor_zero",
+  "ideia": "Conta simples de dezembro para quem pesa o preço da instalação: o que a pessoa deixa de gastar quando o protetor contra surtos vem de graça junto com o motor.",
+  "gancho": "Pague R$ 0 pelo protetor.",
+  "cta": {
+   "tipo": "mensagem",
+   "texto": "Manda o modelo do seu portão no WhatsApp"
+  },
+  "fatos": [],
+  "estrutura": "bignum",
+  "data": "2026-12-03",
+  "hora": "19:12",
+  "media_id": "17970305475219839"
  }
 ]
