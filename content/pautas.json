@@ -2859,5 +2859,40 @@
     }
    }
   }
+ },
+ {
+  "id": "s46-qui",
+  "data": "2026-12-03",
+  "dia": 4,
+  "quadro": "Segurança em casa",
+  "tema": "chegar_noite_chuva_portao",
+  "ideia": "A cena da família chegando de noite sob chuva de verão com o portão parado: o protetor contra surtos grátis em dezembro evita o motor queimado e a espera na rua.",
+  "itens": {
+   "stories_manha": {
+    "id": "s46_qui_m",
+    "tema": "chegar_noite_chuva_portao",
+    "gancho": "Chegou de noite e o portão não abriu?",
+    "fatos": [
+     "promo_dps_dez2026"
+    ],
+    "spec": {
+     "layout": "statement",
+     "theme": "dark",
+     "tag": "SEGURANÇA EM CASA",
+     "lines": [
+      "Chegou de noite,",
+      "com chuva,"
+     ],
+     "accent": [
+      "e o portão",
+      "não abriu?"
+     ],
+     "sub": "Raio de verão não avisa: a placa queima e a família fica na calçada. Quem instala motor em dezembro leva o protetor contra surtos de presente. Ele segura o pico de energia. Até R$ 100 que ficam no seu bolso.",
+     "fonte": "aciona",
+     "format": "story"
+    },
+    "recap": true
+   }
+  }
  }
 ]
