@@ -1,7 +1,7 @@
-Aprendizados do Instagram @aciona.portoes. Gerado por tools/desempenho.mjs em 2026-12-03 com 52 publicações do feed. Leia antes de planejar.
+Aprendizados do Instagram @aciona.portoes. Gerado por tools/desempenho.mjs em 2026-12-04 com 53 publicações do feed. Leia antes de planejar.
 
 ## Conclusões
-- Posts com foto real tiveram alcance médio 2.7x o dos posts só com arte (3 contra 49 posts).
+- Posts com foto real tiveram alcance médio 2.8x o dos posts só com arte (3 contra 50 posts).
 - Reels: 76% pulam nos 3 primeiros segundos e o tempo médio assistido é 6.7 s. Meta: pulos abaixo de 50%.
 - Formato com maior alcance médio: reel (17.0).
 
@@ -13,54 +13,54 @@ Aprendizados do Instagram @aciona.portoes. Gerado por tools/desempenho.mjs em 20
 - 2026-11-02 s45_seg_r (reel, Segunda sem susto): alcance 32, interação 6%
 
 ## Piores por alcance
+- 2026-12-03 s46_qui_p (imagem, Segurança em casa): alcance 6
 - 2026-12-01 s46_ter_c (carrossel, Tecnologia no portão): alcance 6
 - 2026-11-01 s44_dom_c (carrossel, Domingo leve): alcance 6
 - 2026-10-22 c16_anatomia_do_portao_de_correr (carrossel, sem quadro): alcance 6
 - 2026-10-19 c05_mitos_e_verdades (carrossel, sem quadro): alcance 6
-- 2026-10-19 p25_faca_evite (imagem, sem quadro): alcance 6
 
 ### Por formato
 | Grupo | Posts | Alcance médio | Interação por alcance |
 |---|---|---|---|
 | reel | 8 | 17.0 | 3.6% |
 | carrossel | 28 | 15.0 | 17.7% |
-| imagem | 16 | 11.4 | 24.2% |
+| imagem | 17 | 11.2 | 22.5% |
 
 ### Por quadro
 | Grupo | Posts | Alcance médio | Interação por alcance |
 |---|---|---|---|
+| Tecnologia no portão | 6 | 16.8 | 10.8% |
 | Segunda sem susto | 4 | 16.8 | 7.8% |
-| Tecnologia no portão | 6 | 16.7 | 11.4% |
 | sem quadro | 23 | 15.6 | 30.5% |
 | Sextou com quiz | 4 | 14.5 | 1.0% |
 | Domingo leve | 4 | 12.8 | 12.5% |
 | Escolha certa | 5 | 10.4 | 9.8% |
 | Por dentro do portão | 3 | 9.3 | 2.8% |
-| Segurança em casa | 2 | 8.5 | 0.0% |
+| Segurança em casa | 3 | 7.7 | 0.0% |
 | Por dentro da aciona | 1 | 7.0 | 0.0% |
 
 ### Por layout da capa
 | Grupo | Posts | Alcance médio | Interação por alcance |
 |---|---|---|---|
 | fact | 1 | 56.0 | 17.9% |
-| photo | 3 | 35.3 | 19.3% |
+| photo | 3 | 35.7 | 18.1% |
 | statement | 11 | 14.2 | 17.7% |
 | cover | 24 | 12.5 | 18.7% |
 | ? | 2 | 11.0 | 9.2% |
 | poll | 1 | 11.0 | 0.0% |
 | myth | 2 | 10.0 | 25.0% |
 | glossary | 1 | 10.0 | 40.0% |
-| bignum | 2 | 9.5 | 16.7% |
 | checklist | 1 | 9.0 | 0.0% |
 | dodont | 2 | 8.5 | 25.0% |
+| bignum | 3 | 8.3 | 11.1% |
 | compare | 1 | 8.0 | 0.0% |
 | services | 1 | 6.0 | 0.0% |
 
 ### Foto real x só arte
 | Grupo | Posts | Alcance médio | Interação por alcance |
 |---|---|---|---|
-| true | 3 | 35.3 | 19.3% |
-| false | 49 | 12.9 | 17.4% |
+| true | 3 | 35.7 | 18.1% |
+| false | 50 | 12.8 | 17.1% |
 
 ### Reels
 | Data | Id | Alcance | Pulam em 3 s | Assistido |
