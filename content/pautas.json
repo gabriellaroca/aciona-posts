@@ -2968,6 +2968,21 @@
      "fonte": "aciona",
      "format": "story"
     }
+   },
+   "stories_tarde": {
+    "id": "s46_sex_t",
+    "tema": "objecao_preco_tranquilidade",
+    "gancho": "Preço baixo ou sem dor de cabeça?",
+    "fatos": [],
+    "spec": {
+     "layout": "poll",
+     "theme": "light",
+     "tag": "SEXTOU NA ACIONA",
+     "title": "Preço baixo ou sem dor de cabeça?",
+     "o1": "Preço baixo",
+     "o2": "Sem dor de cabeça",
+     "format": "story"
+    }
    }
   }
  }
