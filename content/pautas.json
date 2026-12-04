@@ -2931,5 +2931,44 @@
     }
    }
   }
+ },
+ {
+  "id": "s46-sex",
+  "data": "2026-12-04",
+  "dia": 5,
+  "quadro": "Sextou",
+  "tema": "presente_fim_de_ano_casa",
+  "ideia": "Sextou: o presente de fim de ano para a casa é o protetor contra surtos grátis na instalação do motor, economia de até R$ 100 e portão tranquilo na chuva de verão.",
+  "itens": {
+   "stories_manha": {
+    "id": "s46_sex_m",
+    "tema": "presente_fim_de_ano_casa",
+    "gancho": "Presente de fim de ano pra sua casa.",
+    "fatos": [],
+    "spec": {
+     "layout": "promo",
+     "theme": "dark",
+     "tag": "SEXTOU COM PRESENTE",
+     "lines": [
+      "Presente de fim"
+     ],
+     "accent": [
+      "de ano pra casa"
+     ],
+     "big": "R$ 0",
+     "offer": [
+      "pelo protetor",
+      "na instalação"
+     ],
+     "giftLabel": "PARA O MOTOR INSTALADO EM DEZEMBRO",
+     "gifts": [
+      "Protetor|contra surtos"
+     ],
+     "fine": "Economia de até R$ 100. Promoção da aciona em dezembro.",
+     "fonte": "aciona",
+     "format": "story"
+    }
+   }
+  }
  }
 ]
