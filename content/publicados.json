@@ -1472,5 +1472,20 @@
   "data": "2026-12-04",
   "hora": "17:51",
   "media_id": "17917078620586238"
+ },
+ {
+  "id": "s46_sab_m",
+  "tipo": "stories",
+  "fila": "stories_manha",
+  "quadro": "Escolha certa",
+  "tema": "cabo_protegido_acabamento_limpo",
+  "ideia": "Escolha certa: o cabo do motor vai com proteção externa até o portão, sem fio solto na parede, acabamento limpo que o cliente vê todo dia; em dezembro o protetor contra surtos vem grátis.",
+  "gancho": "Sem fio solto no seu portão.",
+  "cta": null,
+  "fatos": [],
+  "estrutura": "statement",
+  "data": "2026-12-05",
+  "hora": "08:21",
+  "media_id": "18660075010045522"
  }
 ]
