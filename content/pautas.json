@@ -3044,6 +3044,31 @@
      "fonte": "aciona",
      "format": "story"
     }
+   },
+   "posts": {
+    "id": "s46_sab_p",
+    "tema": "chuva_verao_casa_tranquila",
+    "estrutura": "foto",
+    "ideia": "Foto real de portão molhado pela chuva: em dezembro quem instala o motor com a aciona leva o protetor contra surtos grátis, economiza até R$ 100 e dorme tranquilo no temporal de verão.",
+    "gancho": "Chuva forte, casa tranquila.",
+    "fatos": [],
+    "cta": {
+     "tipo": "compartilhar",
+     "texto": "Mande para quem vai instalar motor neste fim de ano"
+    },
+    "legenda": "Chuva forte, casa tranquila. Em dezembro o protetor contra surtos sai grátis na instalação do seu motor.\n\nEle segura o pico de energia que queima a placa do motor num temporal de verão. Você economiza até R$ 100 e evita ficar na calçada esperando conserto.\n\nE o serviço vem completo: instalação no padrão PPA, para você manter a garantia de 1 ano do fabricante.\n\nMande este post para quem vai instalar motor neste fim de ano.\n\nWhatsApp: (16) 99634-1354\n\n#portaoautomatico #protetorcontrasurtos #automacaodeportoes #motordeportao",
+    "slides": [
+     {
+      "layout": "photo",
+      "theme": "dark",
+      "img": "fotos/prontas/trava_eletrica_4x5.jpg",
+      "ph": 0.64,
+      "format": "4x5",
+      "title": "Chuva forte, casa tranquila.",
+      "sub": "Protetor contra surtos grátis: economize até R$ 100.",
+      "fonte": "aciona"
+     }
+    ]
    }
   }
  }
