@@ -1487,5 +1487,20 @@
   "data": "2026-12-05",
   "hora": "08:21",
   "media_id": "18660075010045522"
+ },
+ {
+  "id": "s46_sab_t",
+  "tipo": "stories",
+  "fila": "stories_tarde",
+  "quadro": "Escolha certa",
+  "tema": "conversa_o_que_eu_ganho_protetor",
+  "ideia": "Escolha certa: o cabo do motor vai com proteção externa até o portão, sem fio solto na parede, acabamento limpo que o cliente vê todo dia; em dezembro o protetor contra surtos vem grátis.",
+  "gancho": "O que eu ganho com o protetor?",
+  "cta": null,
+  "fatos": [],
+  "estrutura": "chat",
+  "data": "2026-12-05",
+  "hora": "17:51",
+  "media_id": "18215101774371441"
  }
 ]
