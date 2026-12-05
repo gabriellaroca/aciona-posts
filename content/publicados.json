@@ -1502,5 +1502,23 @@
   "data": "2026-12-05",
   "hora": "17:51",
   "media_id": "18215101774371441"
+ },
+ {
+  "id": "s46_sab_p",
+  "tipo": "posts",
+  "fila": "posts",
+  "quadro": "Escolha certa",
+  "tema": "chuva_verao_casa_tranquila",
+  "ideia": "Foto real de portão molhado pela chuva: em dezembro quem instala o motor com a aciona leva o protetor contra surtos grátis, economiza até R$ 100 e dorme tranquilo no temporal de verão.",
+  "gancho": "Chuva forte, casa tranquila.",
+  "cta": {
+   "tipo": "compartilhar",
+   "texto": "Mande para quem vai instalar motor neste fim de ano"
+  },
+  "fatos": [],
+  "estrutura": "photo",
+  "data": "2026-12-05",
+  "hora": "19:11",
+  "media_id": "18122903960095243"
  }
 ]
