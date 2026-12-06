@@ -1537,5 +1537,20 @@
   "data": "2026-12-06",
   "hora": "08:22",
   "media_id": "17918961315492958"
+ },
+ {
+  "id": "s47_dom_t",
+  "tipo": "stories",
+  "fila": "stories_tarde",
+  "quadro": "Domingo em casa",
+  "tema": "enquete_quem_abre_portao_visita",
+  "ideia": "Dezembro é casa cheia: a família chega para as festas e o portão precisa abrir para cada visita, mesmo com chuva de verão. A instalação aciona deixa isso garantido e, em dezembro, com protetor contra surtos de presente.",
+  "gancho": "Visita chegou. Quem abre o portão?",
+  "cta": null,
+  "fatos": [],
+  "estrutura": "poll",
+  "data": "2026-12-06",
+  "hora": "17:51",
+  "media_id": "18655858837041685"
  }
 ]
