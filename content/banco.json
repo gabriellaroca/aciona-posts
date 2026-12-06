@@ -464,5 +464,55 @@
   "url": "https://acionaportoes.com.br",
   "conf": "A",
   "verificado": "2026-12-01"
+ },
+ {
+  "id": "se_dps_surto",
+  "area": "protecao",
+  "tema": "dps_surto",
+  "fato": "O DPS detecta e desvia sobretensões transitórias na rede elétrica; o surto é um aumento repentino e de curta duração da tensão, causado por descargas atmosféricas, manobras na rede elétrica, operação de equipamentos de alta potência ou falhas internas. Protege principalmente eletrônicos e eletrodomésticos.",
+  "fonte": "Schneider Electric, O que é DPS",
+  "url": "https://www.se.com/br/pt/work/local-content/dps-dispositivo-protecao-contra-surtos",
+  "conf": "A",
+  "verificado": "2026-12-05"
+ },
+ {
+  "id": "climatempo_dez2026",
+  "area": "clima",
+  "tema": "previsao_dezembro_2026",
+  "fato": "Previsão da Climatempo (24/11/2026) para dezembro de 2026: chuva acima da média em todas as áreas do estado de São Paulo e risco elevado de temporais localizados em todos os estados do Sudeste.",
+  "fonte": "Climatempo, 24/11/2026",
+  "url": "https://www.climatempo.com.br/noticia/primavera/el-nino-influencia-o-clima-no-brasil-em-dezembro-de-2026",
+  "conf": "B",
+  "verificado": "2026-12-05"
+ },
+ {
+  "id": "sindiconet_portao_condominio",
+  "area": "condominio",
+  "tema": "portao_condominio_quebra",
+  "fato": "SíndicoNet: alguns portões de condomínio abrem e fecham mais de mil vezes ao dia; o maior causador de problemas é o motor subdimensionado; o contrato deve prever 1 a 2 visitas preventivas por mês; não é normal o portão precisar de conserto todo mês; controles perdidos devem ser excluídos do sistema na hora; vale conferir se o seguro cobre dano ao portão por raio ou queda de energia.",
+  "fonte": "SíndicoNet, Portões automáticos: por que quebram tanto",
+  "url": "https://www.sindiconet.com.br/informese/portoes-automaticos-por-que-quebram-tanto-manutencao-portoes-automaticos",
+  "conf": "B",
+  "verificado": "2026-12-05"
+ },
+ {
+  "id": "ppa_contatto_wifi",
+  "area": "tecnologia",
+  "tema": "modulo_wifi_ppa",
+  "fato": "Manual do PPA Contatto Wi-Fi: permite acionar a central de alarme, o automatizador de portão ou a cerca elétrica de qualquer lugar via aplicativo (precisa estar conectado à internet) e envia notificações de status ao celular, em Android e iOS.",
+  "fonte": "Manual PPA Contatto Wi-Fi rev. 6",
+  "url": "https://media.ppa.com.br/files/P06809_MANUAL_CONTATTO_WI-FI_REV6_1782152594574.pdf",
+  "conf": "A",
+  "verificado": "2026-12-05"
+ },
+ {
+  "id": "idec_viagem_casa",
+  "area": "seguranca",
+  "tema": "casa_vazia_viagem",
+  "fato": "Idec, dicas para a casa enquanto viaja: conferir fechaduras de portas, janelas e sacadas; suspender entregas ou pedir a um vizinho de confiança que recolha a correspondência; manter o jardim cuidado; não comentar a viagem perto de estranhos e pedir a alguém de confiança que olhe a casa; conferir o seguro residencial.",
+  "fonte": "Idec, Saiba como deixar sua casa mais segura enquanto viaja",
+  "url": "https://idec.org.br/consultas/dicas-e-direitos/saiba-como-deixar-sua-casa-mais-segura-enquanto-viaja",
+  "conf": "B",
+  "verificado": "2026-12-05"
  }
 ]

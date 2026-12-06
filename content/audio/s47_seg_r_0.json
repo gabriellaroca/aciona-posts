@@ -1,0 +1,21 @@
+{
+ "hash": "11a81cf43577ab39ecf3a625db8c8cc4",
+ "voz": "pf_dora",
+ "frases": [
+  {
+   "t0": 0.06,
+   "t1": 2.283,
+   "texto": "Esse motor aguenta o próximo temporal?"
+  },
+  {
+   "t0": 2.75,
+   "t1": 3.668,
+   "texto": "Aguenta."
+  },
+  {
+   "t0": 4.002,
+   "t1": 5.431,
+   "texto": "E eu te mostro por quê."
+  }
+ ]
+}

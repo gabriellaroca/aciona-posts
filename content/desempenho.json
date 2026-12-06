@@ -777,7 +777,7 @@
   "media_shares": 0,
   "media_follows": 0,
   "media_profile_visits": 0,
-  "atualizado": "2026-12-05",
+  "atualizado": "2026-12-06",
   "media_reel_avg_watch_time": null,
   "media_reel_skip_rate": null
  },
@@ -796,7 +796,7 @@
   "media_profile_visits": null,
   "media_reel_avg_watch_time": 1729,
   "media_reel_skip_rate": 0.885,
-  "atualizado": "2026-12-05"
+  "atualizado": "2026-12-06"
  },
  "18000499343825005": {
   "media_id": "18000499343825005",
@@ -813,7 +813,7 @@
   "media_reel_avg_watch_time": null,
   "media_reel_skip_rate": null,
   "media_product_type": "FEED",
-  "atualizado": "2026-12-05"
+  "atualizado": "2026-12-06"
  },
  "18109407149195498": {
   "media_id": "18109407149195498",
@@ -830,7 +830,7 @@
   "media_reel_avg_watch_time": null,
   "media_reel_skip_rate": null,
   "media_product_type": "FEED",
-  "atualizado": "2026-12-05"
+  "atualizado": "2026-12-06"
  },
  "18121302566130490": {
   "media_id": "18121302566130490",
@@ -847,7 +847,7 @@
   "media_profile_visits": 0,
   "media_reel_avg_watch_time": null,
   "media_reel_skip_rate": null,
-  "atualizado": "2026-12-05"
+  "atualizado": "2026-12-06"
  },
  "18122247407049289": {
   "media_id": "18122247407049289",
@@ -864,7 +864,7 @@
   "media_profile_visits": 0,
   "media_reel_avg_watch_time": null,
   "media_reel_skip_rate": null,
-  "atualizado": "2026-12-05"
+  "atualizado": "2026-12-06"
  },
  "18120197183022190": {
   "media_id": "18120197183022190",
@@ -872,7 +872,7 @@
   "media_type": "CAROUSEL_ALBUM",
   "media_product_type": "FEED",
   "media_reach": 7,
-  "media_views": 26,
+  "media_views": 27,
   "media_like_count": 0,
   "media_comments_count": 0,
   "media_saved": 0,
@@ -881,7 +881,7 @@
   "media_profile_visits": 0,
   "media_reel_avg_watch_time": null,
   "media_reel_skip_rate": null,
-  "atualizado": "2026-12-05"
+  "atualizado": "2026-12-06"
  },
  "17970305475219839": {
   "media_id": "17970305475219839",
@@ -889,7 +889,7 @@
   "media_type": "IMAGE",
   "media_product_type": "FEED",
   "media_reach": 6,
-  "media_views": 11,
+  "media_views": 15,
   "media_like_count": 0,
   "media_comments_count": 0,
   "media_saved": 0,
@@ -898,6 +898,21 @@
   "media_profile_visits": 0,
   "media_reel_avg_watch_time": null,
   "media_reel_skip_rate": null,
-  "atualizado": "2026-12-05"
+  "atualizado": "2026-12-06"
+ },
+ "18122903960095243": {
+  "media_id": "18122903960095243",
+  "date": "2026-12-05",
+  "media_type": "IMAGE",
+  "media_product_type": "FEED",
+  "media_reach": 3,
+  "media_views": 13,
+  "media_like_count": 0,
+  "media_comments_count": 0,
+  "media_saved": 0,
+  "media_shares": 0,
+  "media_follows": 0,
+  "media_profile_visits": 0,
+  "atualizado": "2026-12-06"
  }
 }
