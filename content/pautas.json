@@ -3107,15 +3107,15 @@
    "stories_tarde": {
     "id": "s47_dom_t",
     "tema": "enquete_quem_abre_portao_visita",
-    "gancho": "Quem abre o portão pras visitas?",
+    "gancho": "Visita chegou. Quem abre o portão?",
     "fatos": [],
     "spec": {
      "layout": "poll",
      "theme": "dark",
-     "tag": "DOMINGO EM CASA",
-     "title": "Quem abre o portão pras visitas?",
-     "o1": "Eu, no controle",
-     "o2": "Alguém desce",
+     "tag": "DEZEMBRO: PROTETOR GRÁTIS",
+     "title": "Visita chegou. Quem abre o portão?",
+     "o1": "Eu, pelo controle",
+     "o2": "Alguém desce correndo",
      "format": "story"
     }
    }
