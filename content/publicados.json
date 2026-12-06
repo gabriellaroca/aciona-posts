@@ -1520,5 +1520,22 @@
   "data": "2026-12-05",
   "hora": "19:11",
   "media_id": "18122903960095243"
+ },
+ {
+  "id": "s47_dom_m",
+  "tipo": "stories",
+  "fila": "stories_manha",
+  "quadro": "Domingo em casa",
+  "tema": "casa_cheia_fim_de_ano",
+  "ideia": "Dezembro é casa cheia: a família chega para as festas e o portão precisa abrir para cada visita, mesmo com chuva de verão. A instalação aciona deixa isso garantido e, em dezembro, com protetor contra surtos de presente.",
+  "gancho": "Família chegando e o portão travado?",
+  "cta": null,
+  "fatos": [
+   "promo_dps_dez2026"
+  ],
+  "estrutura": "statement",
+  "data": "2026-12-06",
+  "hora": "08:22",
+  "media_id": "17918961315492958"
  }
 ]
