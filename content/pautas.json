@@ -3156,92 +3156,103 @@
      "title": "Raio já queimou algo na sua casa?",
      "o1": "Já queimou",
      "o2": "Ainda não",
-      "sub": "Responde aqui. Em dezembro, instalando o motor com a aciona, você ganha o protetor contra surtos. Ele segura o pico que queima a placa.",
+     "sub": "Responde aqui. Em dezembro, instalando o motor com a aciona, você ganha o protetor contra surtos. Ele segura o pico que queima a placa.",
      "format": "story"
     }
    },
    "posts": {
-    "id": "s47_seg_r",
-    "tema": "reel_temporal_motor_protegido",
-    "estrutura": "reel_foto",
-    "ideia": "Reel com foto real de motor instalado pela aciona no primeiro quadro: a previsão de temporal em dezembro, o que o pico de energia faz com a placa e o protetor contra surtos que sai grátis na instalação.",
-    "gancho": "Esse motor aguenta o próximo temporal?",
-    "fatos": [
-     "climatempo_dez2026",
-     "promo_dps_dez2026"
-    ],
-    "recap": true,
+    "id": "s47_seg_c",
+    "tema": "730_paradas_no_portao",
+    "estrutura": "carrossel_cena",
+    "ideia": "A conta que ninguém faz: quem abre o portão na mão para na frente dele 730 vezes por ano (sair e voltar uma vez por dia). Cenas reais dessa parada (saída dobrada, noite, temporal) e o alívio do motor instalado pela aciona no portão que a pessoa já tem.",
+    "gancho": "Você desce do carro 730 vezes por ano",
+    "fatos": [],
     "cta": {
-     "tipo": "whatsapp",
-     "texto": "Manda PROTETOR no WhatsApp"
+     "tipo": "marcar_e_whatsapp",
+     "texto": "Marca quem ainda desce pra abrir o portão"
     },
-    "legenda": "Esse motor aguenta o próximo temporal? Este aguenta, porque saiu daqui protegido.\n\nA previsão da Climatempo para dezembro é de chuva acima da média em todo o estado de São Paulo. Cada raio por perto pode mandar um pico de energia pela rede, e quem paga a conta é a placa do motor.\n\nEm dezembro, quem instala o motor com a aciona leva o protetor contra surtos de graça. Ele segura esse pico. São até R$ 100 que ficam com você.\n\nManda PROTETOR no WhatsApp e a gente te explica como fica no seu portão.\n\nWhatsApp: (16) 99634-1354\n\n#guariba #portaoautomatico #protetorcontrasurtos #chuvadeverao",
-    "cenas": [
+    "legenda": "Você desce do carro 730 vezes por ano só pra abrir o portão.\n\nA conta é simples: sair e voltar de carro uma vez por dia são duas paradas na frente do portão. Vezes 365, dá 730. Na chuva, à noite, atrasado pra escola.\n\nE na saída é dobrado: desce pra abrir, tira o carro e desce de novo pra fechar.\n\nCom motor, você aperta o controle ainda na esquina e entra sem soltar o volante. A aciona avalia e automatiza o portão que você já tem: deslizante, basculante ou pivotante.\n\nMarca aqui quem ainda desce pra abrir o portão. Ou manda a foto do seu no WhatsApp que a gente te diz qual motor serve.\n\nWhatsApp: (16) 99634-1354\n\n#portaoautomatico #automacaodeportoes #motordeportao #portaoeletronico",
+    "slides": [
      {
-      "spec": {
-       "layout": "photo",
-       "theme": "dark",
-       "img": "fotos/prontas/motor_jetflex_instalado_story.jpg",
-       "ph": 0.62,
-       "title": "Esse motor aguenta o próximo temporal?",
-       "sub": "Instalação feita pela aciona."
-      },
-      "fala": "Esse motor aguenta o próximo temporal? Aguenta. E eu te mostro por quê."
+      "layout": "statement",
+      "theme": "dark",
+      "tag": "FAZ A CONTA",
+      "size": 150,
+      "lines": [
+       "Você desce",
+       "do carro"
+      ],
+      "accent": [
+       "730 vezes",
+       "por ano."
+      ],
+      "sub": "Só pra abrir o portão.",
+      "format": "4x5"
      },
      {
-      "spec": {
-       "layout": "bignum",
-       "theme": "dark",
-       "tag": "PREVISÃO",
-       "big": "Dezembro",
-       "title": "com chuva acima da média em São Paulo.",
-       "fonte": "Climatempo, 24/11/2026"
-      },
-      "fala": "A previsão pra dezembro é de chuva acima da média no estado todo."
+      "layout": "bignum",
+      "theme": "light",
+      "big": "2 × 365",
+      "title": "Sair e voltar de carro uma vez por dia: 2 paradas no portão. No ano, 730.",
+      "fonte": "conta da aciona",
+      "format": "4x5"
      },
      {
-      "spec": {
-       "layout": "statement",
-       "theme": "white",
-       "tag": "O RISCO",
-       "lines": [
-        "Raio perto"
-       ],
-       "accent": [
-        "queima a placa."
-       ],
-       "sub": "O pico de energia vem pela rede e chega no motor."
-      },
-      "fala": "Raio por perto manda um pico de energia pela rede. E quem sofre é a placa do motor."
+      "layout": "statement",
+      "theme": "white",
+      "lines": [
+       "Na saída,"
+      ],
+      "accent": [
+       "é dobrado."
+      ],
+      "sub": "Desce pra abrir, tira o carro e desce de novo pra fechar. Tudo com o carro ligado na rua.",
+      "format": "4x5"
      },
      {
-      "spec": {
-       "layout": "statement",
-       "theme": "orange",
-       "tag": "DEZEMBRO NA ACIONA",
-       "lines": [
-        "Protetor contra surtos"
-       ],
-       "accent": [
-        "de graça."
-       ],
-       "sub": "Na instalação do motor. Economia de até R$ 100.",
-       "fonte": "aciona"
-      },
-      "fala": "Por isso, em dezembro, o protetor contra surtos vai de graça na instalação. Até cem reais no seu bolso."
+      "layout": "statement",
+      "theme": "dark",
+      "lines": [
+       "À noite,"
+      ],
+      "accent": [
+       "de costas pra rua."
+      ],
+      "sub": "Farol aceso, porta aberta e você mexendo no cadeado, sem ver quem vem atrás.",
+      "format": "4x5"
      },
      {
-      "spec": {
-       "layout": "cta",
-       "theme": "dark",
-       "lines": [
-        "Manda PROTETOR"
-       ],
-       "accent": [
-        "no WhatsApp."
-       ]
-      },
-      "fala": "Manda protetor no WhatsApp que a gente te explica."
+      "layout": "statement",
+      "theme": "light",
+      "lines": [
+       "No temporal,"
+      ],
+      "accent": [
+       "encharcado."
+      ],
+      "sub": "Cabelo, roupa do trabalho e o banco do carro. Tudo pra abrir um portão.",
+      "format": "4x5"
+     },
+     {
+      "layout": "photo",
+      "theme": "dark",
+      "img": "fotos/prontas/motor_jetflex_instalado_4x5.jpg",
+      "ph": 0.6,
+      "title": "Com motor, ele abre antes de você chegar.",
+      "sub": "Um toque no controle ainda na esquina. Você entra sem soltar o volante.",
+      "format": "4x5"
+     },
+     {
+      "layout": "cta",
+      "theme": "dark",
+      "lines": [
+       "Seu portão já existe.",
+       "A gente automatiza."
+      ],
+      "accent": [
+       "Manda uma foto dele."
+      ],
+      "format": "4x5"
      }
     ]
    }
@@ -3277,56 +3288,6 @@
      "fonte": "manual PPA Contatto Wi-Fi",
      "format": "story"
     }
-   },
-   "stories_tarde": {
-    "id": "s47_ter_tv",
-    "tema": "video_motor_novo_dezembro",
-    "gancho": "Motor novo em dezembro?",
-    "fatos": [
-     "promo_dps_dez2026"
-    ],
-    "recap": true,
-    "cenas": [
-     {
-      "spec": {
-       "layout": "statement",
-       "theme": "dark",
-       "tag": "DEZEMBRO NA ACIONA",
-       "lines": [
-        "Motor novo"
-       ],
-       "accent": [
-        "em dezembro?"
-       ]
-      },
-      "fala": "Vai colocar motor no portão ainda este mês?"
-     },
-     {
-      "spec": {
-       "layout": "statement",
-       "theme": "white",
-       "tag": "VEM DE PRESENTE",
-       "lines": [
-        "Um protetor"
-       ],
-       "accent": [
-        "sem custo."
-       ],
-       "sub": "Protetor contra surtos, instalado junto com o motor."
-      },
-      "fala": "Leva um presente: o protetor contra surtos, instalado junto, sem custo."
-     },
-     {
-      "spec": {
-       "layout": "bignum",
-       "theme": "orange",
-       "big": "R$ 100",
-       "title": "é o máximo que você deixa de gastar.",
-       "fonte": "aciona"
-      },
-      "fala": "São até cem reais a menos na conta. Chama a gente no WhatsApp."
-     }
-    ]
    }
   }
  },
@@ -3352,102 +3313,6 @@
      "title": "Visita chegou? Libera daí mesmo.",
      "sub": "Trava elétrica no portão social, instalada pela aciona. Um toque no interfone e o portão destrava."
     }
-   },
-   "stories_tarde": {
-    "id": "s47_qua_t",
-    "tema": "escassez_promo_so_dezembro",
-    "gancho": "Protetor grátis só em dezembro.",
-    "fatos": [
-     "promo_dps_dez2026"
-    ],
-    "recap": true,
-    "spec": {
-     "layout": "statement",
-     "theme": "dark",
-     "tag": "PROMOÇÃO DE DEZEMBRO",
-     "lines": [
-      "Protetor grátis"
-     ],
-     "accent": [
-      "só em",
-      "dezembro."
-     ],
-     "sub": "Janeiro chega e a promoção acaba. Quem instala o motor agora sai com a placa protegida e até R$ 100 a mais no bolso.",
-     "fonte": "aciona",
-     "format": "story"
-    }
-   },
-   "posts": {
-    "id": "s47_qua_p",
-    "tema": "trava_eletrica_portao_social",
-    "ideia": "Carrossel com foto real da trava elétrica instalada pela aciona: o que ela faz no portão de pedestre, a diferença na rotina de quem recebe visita e o lembrete do protetor grátis para quem instala o motor em dezembro.",
-    "gancho": "Ninguém mais desce pra abrir o portão.",
-    "fatos": [
-     "promo_dps_dez2026"
-    ],
-    "recap": true,
-    "cta": {
-     "tipo": "compartilhar",
-     "texto": "Manda pra quem vive descendo pra abrir o portão"
-    },
-    "legenda": "Ninguém mais desce pra abrir o portão. Nem com chuva, nem no meio do almoço.\n\nNa foto, uma trava elétrica que a gente instalou no portão social. Ligada ao interfone ou ao videoporteiro, ela destrava o portão de pedestre de dentro de casa: você vê quem é e libera a entrada.\n\nVai automatizar o portão da garagem também? Em dezembro, o motor instalado pela aciona leva o protetor contra surtos de graça.\n\nManda pra quem vive descendo pra abrir o portão.\n\nWhatsApp: (16) 99634-1354\n\n#guariba #travaeletrica #videoporteiro #portaoautomatico",
-    "slides": [
-     {
-      "layout": "photo",
-      "theme": "dark",
-      "img": "fotos/prontas/trava_eletrica_4x5.jpg",
-      "ph": 0.64,
-      "format": "4x5",
-      "title": "Ninguém mais desce pra abrir o portão.",
-      "sub": "Trava elétrica instalada pela aciona no portão social."
-     },
-     {
-      "layout": "notice",
-      "theme": "light",
-      "tag": "COMO FUNCIONA",
-      "title": "Um toque, e o portão destrava.",
-      "body": "A trava fica no portão de pedestre. Ligada ao interfone ou ao videoporteiro, ela libera a entrada de dentro de casa.",
-      "format": "4x5"
-     },
-     {
-      "layout": "compare",
-      "theme": "white",
-      "title": "Chegou visita",
-      "aT": "Sem trava",
-      "aB": "Alguém pega a chave e sai, com chuva ou sem.",
-      "bT": "Com trava aciona",
-      "bB": "Você vê quem é no videoporteiro e libera do sofá.",
-      "format": "4x5"
-     },
-     {
-      "layout": "statement",
-      "theme": "dark",
-      "tag": "DEZEMBRO NA ACIONA",
-      "lines": [
-       "E na garagem?"
-      ],
-      "accent": [
-       "Protetor grátis",
-       "no motor."
-      ],
-      "sub": "Ele segura o pico de energia que queima a placa. Economia de até R$ 100.",
-      "fonte": "aciona",
-      "format": "4x5"
-     },
-     {
-      "layout": "save",
-      "theme": "orange",
-      "lines": [
-       "Manda pra quem"
-      ],
-      "accent": [
-       "vive descendo",
-       "pra abrir o portão."
-      ],
-      "sub": "E chama a aciona no WhatsApp.",
-      "format": "4x5"
-     }
-    ]
    }
   }
  },
@@ -3457,7 +3322,7 @@
   "dia": 4,
   "quadro": "Segurança em casa",
   "tema": "sindico_portao_condominio",
-  "ideia": "Para síndicos: portão de condomínio que abre mais de mil vezes por dia pede motor dimensionado e preventiva no contrato; e o seguro do prédio precisa cobrir dano por raio. A aciona instala no padrão PPA e, em dezembro, com protetor contra surtos grátis.",
+  "ideia": "Para síndicos: portão de condomínio que abre mais de mil vezes por dia pede motor dimensionado e preventiva no contrato. Morador reclamando de portão parado é problema do síndico; a aciona instala no padrão do fabricante e cuida da manutenção.",
   "itens": {
    "stories_manha": {
     "id": "s47_qui_m",
@@ -3474,31 +3339,6 @@
      "title": "aberturas por dia em alguns portões de condomínio.",
      "sub": "Motor pequeno pro peso e pro uso é conserto todo mês. Conserto todo mês não é normal: é motor errado.",
      "fonte": "SíndicoNet",
-     "format": "story"
-    }
-   },
-   "stories_tarde": {
-    "id": "s47_qui_t",
-    "tema": "sindico_seguro_raio",
-    "gancho": "Raio queimou o portão do prédio?",
-    "fatos": [
-     "sindiconet_portao_condominio",
-     "promo_dps_dez2026"
-    ],
-    "recap": true,
-    "spec": {
-     "layout": "statement",
-     "theme": "dark",
-     "tag": "MANDA PRO SÍNDICO",
-     "lines": [
-      "Raio queimou"
-     ],
-     "accent": [
-      "o portão",
-      "do prédio?"
-     ],
-     "sub": "Confira se o seguro do condomínio cobre dano por raio. E em dezembro, motor instalado pela aciona leva o protetor contra surtos de graça.",
-     "fonte": "SíndicoNet e aciona",
      "format": "story"
     }
    }
@@ -3530,36 +3370,6 @@
       "Viagem fora das conversas"
      ],
      "fonte": "Idec e aciona",
-     "format": "story"
-    }
-   },
-   "stories_tarde": {
-    "id": "s47_sex_t",
-    "tema": "conversa_vale_instalar_no_natal",
-    "gancho": "Vale instalar motor perto do Natal?",
-    "fatos": [
-     "promo_dps_dez2026"
-    ],
-    "recap": true,
-    "spec": {
-     "layout": "chat",
-     "theme": "white",
-     "tag": "SEXTOU NA ACIONA",
-     "msgs": [
-      {
-       "w": "cli",
-       "t": "Vale instalar motor agora, perto do Natal?"
-      },
-      {
-       "w": "us",
-       "t": "Vale muito. Em dezembro o protetor contra surtos vai de graça."
-      },
-      {
-       "w": "us",
-       "t": "Você chega das festas com o carro cheio e o portão abre. Até R$ 100 que ficam com você."
-      }
-     ],
-     "fonte": "aciona",
      "format": "story"
     }
    },
@@ -3660,32 +3470,8 @@
   "dia": 6,
   "quadro": "Escolha certa",
   "tema": "objecao_motor_caro_conta",
-  "ideia": "Objeção de preço respondida com a conta do ganho: placa queimada, visita técnica e dia sem portão custam mais que instalar certo. Na aciona: cabo PP protegido, padrão PPA com garantia de 1 ano mantida e, em dezembro, protetor contra surtos grátis.",
+  "ideia": "Objeção de preço respondida com a conta do ganho: placa queimada, visita técnica repetida e dia sem portão custam mais que instalar certo. Na aciona: cabo PP protegido e instalação no padrão PPA, com a garantia de 1 ano do fabricante mantida.",
   "itens": {
-   "stories_manha": {
-    "id": "s47_sab_m",
-    "tema": "objecao_motor_caro_conta",
-    "gancho": "Motor caro? Faça a conta do conserto.",
-    "fatos": [
-     "promo_dps_dez2026"
-    ],
-    "recap": true,
-    "spec": {
-     "layout": "statement",
-     "theme": "dark",
-     "tag": "ESCOLHA CERTA",
-     "lines": [
-      "Motor caro?"
-     ],
-     "accent": [
-      "Faça a conta",
-      "do conserto."
-     ],
-     "sub": "Placa queimada, visita do técnico, dia sem portão. Na aciona: cabo PP protegido, padrão PPA com garantia de 1 ano e, em dezembro, protetor contra surtos de graça.",
-     "fonte": "aciona",
-     "format": "story"
-    }
-   },
    "stories_tarde": {
     "id": "s47_sab_t",
     "tema": "enquete_quem_instalou_motor",

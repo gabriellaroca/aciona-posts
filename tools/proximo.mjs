@@ -31,6 +31,7 @@ if (!id && fs.existsSync(pf)) {
   if (pauta) {
     if (!pauta.data) { pauta.data = hoje; fs.writeFileSync(pf, JSON.stringify(P, null, 1)); }
     const it = pauta.itens[fila];
+    if (it && done.has(it.id) && pauta.data === hoje) { console.log(JSON.stringify({ feito: true, id: it.id })); process.exit(0); }
     if (it && !done.has(it.id) && !falhas.includes(it.id)) doDia = it;
   }
 }
