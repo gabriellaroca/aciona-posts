@@ -1552,5 +1552,20 @@
   "data": "2026-12-06",
   "hora": "17:51",
   "media_id": "18655858837041685"
+ },
+ {
+  "id": "s47_seg_m",
+  "tipo": "stories",
+  "fila": "stories_manha",
+  "quadro": "Segunda sem susto",
+  "tema": "raio_caiu_perto_portao_abre",
+  "ideia": "A previsão para dezembro é de chuva acima da média em todo o estado de São Paulo e temporais frequentes: quem instala o motor agora com a aciona deixa a placa protegida com o protetor contra surtos grátis e não perde dinheiro no primeiro raio.",
+  "gancho": "Raio caiu perto. O portão abre?",
+  "cta": null,
+  "fatos": [],
+  "estrutura": "bignum",
+  "data": "2026-12-07",
+  "hora": "08:21",
+  "media_id": "18216783826329803"
  }
 ]
