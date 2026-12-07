@@ -1582,5 +1582,23 @@
   "data": "2026-12-07",
   "hora": "17:51",
   "media_id": "18110045753142840"
+ },
+ {
+  "id": "s47_seg_c",
+  "tipo": "carrosseis",
+  "fila": "posts",
+  "quadro": "Segunda sem susto",
+  "tema": "730_paradas_no_portao",
+  "ideia": "A conta que ninguém faz: quem abre o portão na mão para na frente dele 730 vezes por ano (sair e voltar uma vez por dia). Cenas reais dessa parada (saída dobrada, noite, temporal) e o alívio do motor instalado pela aciona no portão que a pessoa já tem.",
+  "gancho": "Você desce do carro 730 vezes por ano",
+  "cta": {
+   "tipo": "marcar_e_whatsapp",
+   "texto": "Marca quem ainda desce pra abrir o portão"
+  },
+  "fatos": [],
+  "estrutura": "statement>bignum>statement>statement>statement>photo>cta",
+  "data": "2026-12-07",
+  "hora": "18:03",
+  "media_id": "18149876959584874"
  }
 ]
