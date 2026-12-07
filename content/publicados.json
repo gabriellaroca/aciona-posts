@@ -1567,5 +1567,20 @@
   "data": "2026-12-07",
   "hora": "08:21",
   "media_id": "18216783826329803"
+ },
+ {
+  "id": "s47_seg_t",
+  "tipo": "stories",
+  "fila": "stories_tarde",
+  "quadro": "Segunda sem susto",
+  "tema": "enquete_raio_queimou_aparelho",
+  "ideia": "A previsão para dezembro é de chuva acima da média em todo o estado de São Paulo e temporais frequentes: quem instala o motor agora com a aciona deixa a placa protegida com o protetor contra surtos grátis e não perde dinheiro no primeiro raio.",
+  "gancho": "Raio já queimou algo na sua casa?",
+  "cta": null,
+  "fatos": [],
+  "estrutura": "poll",
+  "data": "2026-12-07",
+  "hora": "17:51",
+  "media_id": "18110045753142840"
  }
 ]
