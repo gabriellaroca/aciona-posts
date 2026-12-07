@@ -3156,6 +3156,7 @@
      "title": "Raio já queimou algo na sua casa?",
      "o1": "Já queimou",
      "o2": "Ainda não",
+      "sub": "Responde aqui. Em dezembro, instalando o motor com a aciona, você ganha o protetor contra surtos. Ele segura o pico que queima a placa.",
      "format": "story"
     }
    },
