@@ -3131,19 +3131,16 @@
   "itens": {
    "stories_manha": {
     "id": "s47_seg_m",
-    "tema": "previsao_chuva_dezembro",
-    "gancho": "Dezembro com chuva acima da média.",
-    "fatos": [
-     "climatempo_dez2026"
-    ],
+    "tema": "raio_caiu_perto_portao_abre",
+    "gancho": "Raio caiu perto. O portão abre?",
+    "fatos": [],
     "spec": {
      "layout": "bignum",
      "theme": "dark",
      "tag": "SEGUNDA SEM SUSTO",
-     "big": "Dezembro",
-     "title": "com chuva acima da média em todo o estado de São Paulo.",
-     "sub": "Mais temporal, mais pico de energia na rede. Motor protegido é dinheiro que fica no seu bolso.",
-     "fonte": "Climatempo, 24/11/2026",
+     "big": "Raio",
+     "title": "caiu perto e o seu portão segue abrindo.",
+     "sub": "Em dezembro, o protetor contra surtos vai de graça na instalação do motor. Ele segura o pico de energia que queima a placa.",
      "format": "story"
     }
    },
