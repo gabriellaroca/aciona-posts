@@ -1600,5 +1600,22 @@
   "data": "2026-12-07",
   "hora": "18:03",
   "media_id": "18149876959584874"
+ },
+ {
+  "id": "s47_ter_m",
+  "tipo": "stories",
+  "fila": "stories_manha",
+  "quadro": "Tecnologia no portão",
+  "tema": "portao_pelo_celular_na_viagem",
+  "ideia": "Viajou no fim de ano e alguém precisa entrar para cuidar da casa: com o módulo Wi-Fi da PPA, opcional na instalação aciona, você aciona o portão pelo app de qualquer lugar com internet, sem emprestar controle.",
+  "gancho": "Na praia, abrindo o portão de casa.",
+  "cta": null,
+  "fatos": [
+   "ppa_contatto_wifi"
+  ],
+  "estrutura": "chat",
+  "data": "2026-12-08",
+  "hora": "08:21",
+  "media_id": "17918494989579124"
  }
 ]
