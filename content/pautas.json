@@ -3274,17 +3274,24 @@
      "ppa_contatto_wifi"
     ],
     "spec": {
-     "layout": "statement",
+     "layout": "chat",
      "theme": "dark",
-     "tag": "TECNOLOGIA NO PORTÃO",
-     "lines": [
-      "Na praia,"
+     "tag": "VIAGEM DE FIM DE ANO",
+     "title": "Na praia, abrindo o portão de casa.",
+     "size": 100,
+     "them": "vizinha",
+     "us": "você, da praia",
+     "msgs": [
+      {
+       "w": "them",
+       "t": "Vim molhar as plantas. E o controle?"
+      },
+      {
+       "w": "us",
+       "t": "Nem precisa. Abrindo pelo celular."
+      }
      ],
-     "accent": [
-      "abrindo o portão",
-      "de casa."
-     ],
-     "sub": "Com o módulo Wi-Fi da PPA, você aciona o portão pelo app de qualquer lugar com internet. A vizinha entra pra molhar as plantas e ninguém precisa levar controle. Opcional na instalação aciona.",
+     "sub": "Módulo Wi-Fi opcional, cobrado à parte. Quer no seu? WhatsApp (16) 99634-1354",
      "fonte": "manual PPA Contatto Wi-Fi",
      "format": "story"
     }

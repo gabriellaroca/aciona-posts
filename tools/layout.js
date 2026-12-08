@@ -113,13 +113,14 @@ o+='<circle cx="'+(M+44)+'" cy="'+cy+'" r="46" fill="'+th.pill+'"/>'+T(M+44,cy+1
 o+=T(M+130,cy-2,p[0],54,th.fg,SB)+T(M+130,cy+44,p[1]||"",38,th.mu,MD);y+=176});
 return {s:o,h:y-86}};
 LAY.chat=function(s,f,th){var o=pill(M,0,s.tag||"DÚVIDA COMUM",th),y=110,cf=cfg(th),dark=th.bg===N;
-if(s.title){var t=blk(M,y,s.title,SB,64,th.fg,900,1.15);o+=t.s;y+=t.h+30}
+if(s.title){var t=blk(M,y,s.title,SB,s.size||64,th.fg,900,1.15);o+=t.s;y+=t.h+30}
 var last="";arr(s.msgs).forEach(function(m){var us=m.w==="us",ls=wrap(m.t,MD,40,600),w=0;
 ls.forEach(function(l){w=Math.max(w,tw(l,MD,40))});w+=70;var h=ls.length*54+46,x=us?M+900-w:M;
-if(m.w!==last){o+=T(us?M+900:M,y+22,us?"aciona":"cliente",26,th.mu,SB,us?"end":0,2);y+=44;last=m.w}
+if(m.w!==last){o+=T(us?M+900:M,y+22,us?(s.us||"aciona"):(s.them||"cliente"),26,th.mu,SB,us?"end":0,2);y+=44;last=m.w}
 var bf=us?(dark?O:N):th.card,tf=us?(dark?N:W):cf;
 o+='<rect x="'+x.toFixed(0)+'" y="'+y+'" width="'+w.toFixed(0)+'" height="'+h+'" rx="36" fill="'+bf+'"'+(us?"":' stroke="'+th.line+'" stroke-width="3"')+'/>';
 ls.forEach(function(l,i){o+=T(x+35,y+23+40*0.8+i*54+6,l,40,tf,MD)});y+=h+20});
+if(s.sub){y+=36;var b=blk(M,y,s.sub,MD,40,th.fg,900,1.35);o+=b.s;y+=b.h}
 return {s:o,h:y}};
 LAY.anatomy=function(s,f,th){var o="",y=0,t=blk(M,y,s.title,SB,66,th.fg,900,1.12);o+=t.s;y+=t.h+36;var g="",fg=th.fg;
 g+='<rect x="0" y="70" width="70" height="262" fill="'+th.card+'" stroke="'+th.line+'" stroke-width="3"/><rect x="830" y="70" width="70" height="262" fill="'+th.card+'" stroke="'+th.line+'" stroke-width="3"/>';
