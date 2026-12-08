@@ -1617,5 +1617,22 @@
   "data": "2026-12-08",
   "hora": "08:21",
   "media_id": "17918494989579124"
+ },
+ {
+  "id": "s47_ter_t",
+  "tipo": "stories",
+  "fila": "stories_tarde",
+  "quadro": "Tecnologia no portão",
+  "tema": "enquete_controle_emprestado",
+  "ideia": "Viajou no fim de ano e alguém precisa entrar para cuidar da casa: com o módulo Wi-Fi da PPA, opcional na instalação aciona, você aciona o portão pelo app de qualquer lugar com internet, sem emprestar controle.",
+  "gancho": "Emprestou o controle. Ele voltou?",
+  "cta": null,
+  "fatos": [
+   "ppa_contatto_wifi"
+  ],
+  "estrutura": "poll",
+  "data": "2026-12-08",
+  "hora": "17:51",
+  "media_id": "18119889911098995"
  }
 ]
