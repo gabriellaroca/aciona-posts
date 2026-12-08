@@ -3295,6 +3295,27 @@
      "fonte": "manual PPA Contatto Wi-Fi",
      "format": "story"
     }
+   },
+   "stories_tarde": {
+    "id": "s47_ter_t",
+    "tema": "enquete_controle_emprestado",
+    "gancho": "Emprestou o controle. Ele voltou?",
+    "fatos": [
+     "ppa_contatto_wifi"
+    ],
+    "spec": {
+     "layout": "poll",
+     "theme": "dark",
+     "tag": "CONFESSA AÍ",
+     "title": "Emprestou o controle.",
+     "o1": "Voltou",
+     "o2": "Tá sumido até hoje",
+     "sub": "Com módulo Wi-Fi opcional, cobrado à parte, você abre pelo celular pra quem chegar. Responde: voltou ou sumiu?",
+     "fonte": "manual PPA Contatto Wi-Fi",
+     "format": "story",
+     "size": 108,
+     "accent": "Ele voltou?"
+    }
    }
   }
  },

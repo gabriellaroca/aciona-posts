@@ -67,7 +67,7 @@ LAY.myth=function(s,f,th){var l=s.label||"MITO",o='<rect x="'+M+'" y="0" width="
 var b=blk(M,y,s.title,SB,96,th.fg,900,1.1);o+=b.s;y+=b.h+30;o+='<rect x="'+M+'" y="'+y+'" width="900" height="3" fill="'+th.line+'"/>';y+=50;
 o+=T(M,y+36,s.vlabel||"A verdade",44,th.acc,SB);y+=70;var c=blk(M,y,s.body,RG,46,th.fg,880,1.4);o+=c.s;y+=c.h;return {s:o,h:y}};
 LAY.poll=function(s,f,th){var o="",y=0;if(s.tag){o+=pill(M,0,s.tag,th);y=110}
-var b=blk(M,y,s.title,SB,92,th.fg,900,1.12);o+=b.s;y+=b.h+70;
+var z=s.size||92,b=blk(M,y,s.title,SB,z,th.fg,900,1.12);o+=b.s;y+=b.h;if(s.accent){var a=blk(M,y,s.accent,SB,z,th.acc,900,1.12);o+=a.s;y+=a.h}y+=70;
 [s.o1,s.o2].forEach(function(l,k){o+='<rect x="'+M+'" y="'+y+'" width="900" height="140" rx="70" fill="'+(k?th.card:N)+'" stroke="'+th.line+'" stroke-width="3"/>'+T(540,y+92,l,56,k?(th.card===N||th.card==="#16305A"?W:N):W,SB,"middle");y+=170});y-=30;
 if(s.sub){y+=60;var c=blk(M,y,s.sub,MD,46,th.fg,900,1.4);o+=c.s;y+=c.h}
 return {s:o,h:y}};
