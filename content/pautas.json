@@ -3362,6 +3362,94 @@
      "format": "story",
      "accent": "instalado assim?"
     }
+   },
+   "posts": {
+    "id": "s47_qua_c",
+    "tema": "quem_atende_o_portao_na_chuva",
+    "ideia": "Carrossel de cena doméstica com foto real: ninguém quer levantar para atender a visita no temporal, e a trava elétrica no portão social ligada ao interfone resolve do sofá.",
+    "gancho": "Tocou o interfone. Quem pega chuva?",
+    "fatos": [],
+    "cta": {
+     "tipo": "compartilhar",
+     "texto": "Manda pra quem sempre finge que não ouviu"
+    },
+    "legenda": "Tocou o interfone e tá chovendo. Quem vai?\n\nTodo mundo conhece a cena: um olha pro outro, alguém finge que não ouviu e sobra pra quem levantar primeiro. Chinelo, chave, garagem molhada, e ainda era só um pacote.\n\nCom trava elétrica no portão social ligada ao interfone, você atende, confirma quem é e destrava sem sair de casa. A da foto foi instalada pela aciona.\n\nManda pra quem sempre finge que não ouviu. E se quiser isso aí, manda uma foto do seu portão no WhatsApp (16) 99634-1354.\n\n#interfone #travaeletrica #portaosocial #segurancaresidencial #casapratica",
+    "slides": [
+     {
+      "layout": "photo",
+      "theme": "dark",
+      "img": "fotos/prontas/trava_eletrica_4x5.jpg",
+      "ph": 0.62,
+      "size": 86,
+      "title": "Tocou o interfone.",
+      "accent": "Quem pega chuva?",
+      "sub": "Na sua casa sempre sobra pra alguém.",
+      "format": "4x5"
+     },
+     {
+      "layout": "statement",
+      "theme": "light",
+      "tag": "A CENA DE SEMPRE",
+      "lines": [
+       "Todo mundo"
+      ],
+      "accent": [
+       "finge que",
+       "não ouviu."
+      ],
+      "sub": "Até alguém levantar, calçar o chinelo, achar a chave e atravessar a garagem molhada.",
+      "format": "4x5"
+     },
+     {
+      "layout": "flow",
+      "theme": "dark",
+      "title": "Com trava elétrica, do sofá:",
+      "nodes": [
+       "Tocou|o interfone, dentro de casa",
+       "Atendeu|você confirma quem é",
+       "Um toque|o portão social destrava"
+      ],
+      "format": "4x5"
+     },
+     {
+      "layout": "statement",
+      "theme": "white",
+      "tag": "COM VIDEOPORTEIRO",
+      "lines": [
+       "Você vê a cara"
+      ],
+      "accent": [
+       "antes de abrir."
+      ],
+      "sub": "Entregador, parente ou desconhecido: a decisão é sua, lá de dentro.",
+      "format": "4x5"
+     },
+     {
+      "layout": "statement",
+      "theme": "light",
+      "tag": "E A CHAVE?",
+      "lines": [
+       "Continua"
+      ],
+      "accent": [
+       "valendo."
+      ],
+      "sub": "A trava da foto tem fechadura com chave. O botão é um conforto a mais.",
+      "format": "4x5"
+     },
+     {
+      "layout": "cta",
+      "theme": "dark",
+      "lines": [
+       "Alguém aí finge",
+       "que não ouve?"
+      ],
+      "accent": [
+       "Manda pra essa pessoa."
+      ],
+      "format": "4x5"
+     }
+    ]
    }
   }
  },
