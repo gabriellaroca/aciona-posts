@@ -1664,5 +1664,23 @@
   "data": "2026-12-09",
   "hora": "17:51",
   "media_id": "18116406035612107"
+ },
+ {
+  "id": "s47_qua_c",
+  "tipo": "carrosseis",
+  "fila": "posts",
+  "quadro": "Por dentro da aciona",
+  "tema": "quem_atende_o_portao_na_chuva",
+  "ideia": "Carrossel de cena doméstica com foto real: ninguém quer levantar para atender a visita no temporal, e a trava elétrica no portão social ligada ao interfone resolve do sofá.",
+  "gancho": "Tocou o interfone. Quem pega chuva?",
+  "cta": {
+   "tipo": "compartilhar",
+   "texto": "Manda pra quem sempre finge que não ouviu"
+  },
+  "fatos": [],
+  "estrutura": "photo>statement>flow>statement>statement>cta",
+  "data": "2026-12-09",
+  "hora": "19:12",
+  "media_id": "18028281692933306"
  }
 ]
