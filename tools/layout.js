@@ -36,11 +36,12 @@ return {s:o,h:y}};
 LAY.step=function(s,f,th){var o="",y=0;if(s.num){o+=T(M,200,s.num,250,th.acc,SB);y=250}
 var t=blk(M,y,s.title,SB,70,th.fg,900,1.15);o+=t.s;y+=t.h+26;
 var b=blk(M,y,s.body,RG,42,th.fg,880,1.4);o+=b.s;y+=b.h;return {s:o,h:y}};
-function bl(s,f,th,chk){var o="",y=0,t=blk(M,y,s.title,SB,76,th.fg,900,1.12);o+=t.s;y+=t.h+60;
+function bl(s,f,th,chk){var o="",y=0,t=blk(M,y,s.title,SB,76,th.fg,900,1.12);o+=t.s;y+=t.h;if(s.accent){var ac=blk(M,y,s.accent,SB,76,th.acc,900,1.12);o+=ac.s;y+=ac.h}y+=60;
 arr(s.items).forEach(function(it){var ls=wrap(it,MD,44,800);
 if(chk)o+='<rect x="'+(M+2)+'" y="'+(y+8)+'" width="40" height="40" rx="10" fill="none" stroke="'+th.acc+'" stroke-width="5"/><path d="M'+(M+12)+" "+(y+29)+"l9 9l16-18"+'" fill="none" stroke="'+th.acc+'" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>';
 else o+='<rect x="'+M+'" y="'+(y+14)+'" width="26" height="26" rx="7" fill="'+th.acc+'"/>';
 ls.forEach(function(l,i){o+=T(M+62,y+36+i*58,l,44,th.fg,MD)});y+=ls.length*58+50});
+if(s.sub){var sb=blk(M,y+10,s.sub,SB,44,th.acc,900,1.35);o+=sb.s;y+=sb.h+10}
 return {s:o,h:y}}
 LAY.bullets=function(s,f,th){return bl(s,f,th,false)};
 LAY.checklist=function(s,f,th){return bl(s,f,th,true)};

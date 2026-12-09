@@ -3341,6 +3341,27 @@
      "title": "Visita chegou? Libera daí mesmo.",
      "sub": "Trava elétrica no portão social, instalada pela aciona. Um toque no interfone e o portão destrava."
     }
+   },
+   "stories_tarde": {
+    "id": "s47_qua_t",
+    "tema": "checklist_o_que_vem_na_instalacao_aciona",
+    "gancho": "Seu portão foi instalado assim?",
+    "fatos": [],
+    "spec": {
+     "layout": "checklist",
+     "theme": "dark",
+     "title": "Seu portão foi",
+     "items": [
+      "Motor PPA, com garantia de 1 ano",
+      "Cabo PP com proteção externa",
+      "Protetor contra surtos no motor",
+      "Instalação no padrão do fabricante"
+     ],
+     "sub": "Manda a foto do seu portão no WhatsApp (16) 99634-1354 e a gente diz qual motor serve.",
+     "fonte": "aciona",
+     "format": "story",
+     "accent": "instalado assim?"
+    }
    }
   }
  },
