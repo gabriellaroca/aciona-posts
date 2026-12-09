@@ -1634,5 +1634,20 @@
   "data": "2026-12-08",
   "hora": "17:51",
   "media_id": "18119889911098995"
+ },
+ {
+  "id": "s47_qua_m",
+  "tipo": "stories",
+  "fila": "stories_manha",
+  "quadro": "Por dentro da aciona",
+  "tema": "foto_trava_eletrica_story",
+  "ideia": "Bastidor com foto real: a trava elétrica que a aciona instalou no portão social. Ligada ao interfone ou ao videoporteiro, ela libera a visita de dentro de casa, sem ninguém sair na chuva com a chave.",
+  "gancho": "Visita chegou? Libera daí mesmo.",
+  "cta": null,
+  "fatos": [],
+  "estrutura": "photo",
+  "data": "2026-12-09",
+  "hora": "08:22",
+  "media_id": "17971592322226319"
  }
 ]
