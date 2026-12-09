@@ -1649,5 +1649,20 @@
   "data": "2026-12-09",
   "hora": "08:22",
   "media_id": "17971592322226319"
+ },
+ {
+  "id": "s47_qua_t",
+  "tipo": "stories",
+  "fila": "stories_tarde",
+  "quadro": "Por dentro da aciona",
+  "tema": "checklist_o_que_vem_na_instalacao_aciona",
+  "ideia": "Bastidor com foto real: a trava elétrica que a aciona instalou no portão social. Ligada ao interfone ou ao videoporteiro, ela libera a visita de dentro de casa, sem ninguém sair na chuva com a chave.",
+  "gancho": "Seu portão foi instalado assim?",
+  "cta": null,
+  "fatos": [],
+  "estrutura": "checklist",
+  "data": "2026-12-09",
+  "hora": "17:51",
+  "media_id": "18116406035612107"
  }
 ]
