@@ -1682,5 +1682,22 @@
   "data": "2026-12-09",
   "hora": "19:12",
   "media_id": "18028281692933306"
+ },
+ {
+  "id": "s47_qui_m",
+  "tipo": "stories",
+  "fila": "stories_manha",
+  "quadro": "Segurança em casa",
+  "tema": "sindico_mil_aberturas",
+  "ideia": "Para síndicos: portão de condomínio que abre mais de mil vezes por dia pede motor dimensionado e preventiva no contrato. Morador reclamando de portão parado é problema do síndico; a aciona instala no padrão do fabricante e cuida da manutenção.",
+  "gancho": "O motor do prédio aguenta?",
+  "cta": null,
+  "fatos": [
+   "sindiconet_portao_condominio"
+  ],
+  "estrutura": "bignum",
+  "data": "2026-12-10",
+  "hora": "08:21",
+  "media_id": "18167947861499427"
  }
 ]
