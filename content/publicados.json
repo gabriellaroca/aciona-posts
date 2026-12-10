@@ -1699,5 +1699,20 @@
   "data": "2026-12-10",
   "hora": "08:21",
   "media_id": "18167947861499427"
+ },
+ {
+  "id": "s47_qui_t",
+  "tipo": "stories",
+  "fila": "stories_tarde",
+  "quadro": "Segurança em casa",
+  "tema": "grupo_do_predio_portao_travado",
+  "ideia": "Para síndicos: portão de condomínio que abre mais de mil vezes por dia pede motor dimensionado e preventiva no contrato. Morador reclamando de portão parado é problema do síndico; a aciona instala no padrão do fabricante e cuida da manutenção.",
+  "gancho": "O portão do prédio travou. E agora?",
+  "cta": null,
+  "fatos": [],
+  "estrutura": "chat",
+  "data": "2026-12-10",
+  "hora": "17:51",
+  "media_id": "18124463672052499"
  }
 ]
