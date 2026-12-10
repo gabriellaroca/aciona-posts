@@ -3464,7 +3464,7 @@
    "stories_manha": {
     "id": "s47_qui_m",
     "tema": "sindico_mil_aberturas",
-    "gancho": "Mais de mil aberturas por dia.",
+    "gancho": "O motor do prédio aguenta?",
     "fatos": [
      "sindiconet_portao_condominio"
     ],
@@ -3473,8 +3473,8 @@
      "theme": "white",
      "tag": "PARA O SÍNDICO",
      "big": "+1.000",
-     "title": "aberturas por dia em alguns portões de condomínio.",
-     "sub": "Motor pequeno pro peso e pro uso é conserto todo mês. Conserto todo mês não é normal: é motor errado.",
+     "title": "aberturas por dia. O motor do prédio aguenta?",
+     "sub": "Alguns portões de condomínio passam disso. Motor certo poupa conserto e reclamação. Manda a foto do portão no WhatsApp da aciona: (16) 99634-1354",
      "fonte": "SíndicoNet",
      "format": "story"
     }
