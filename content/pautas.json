@@ -3478,6 +3478,37 @@
      "fonte": "SíndicoNet",
      "format": "story"
     }
+   },
+   "stories_tarde": {
+    "id": "s47_qui_t",
+    "tema": "grupo_do_predio_portao_travado",
+    "gancho": "O portão do prédio travou. E agora?",
+    "fatos": [],
+    "spec": {
+     "layout": "chat",
+     "theme": "dark",
+     "tag": "GRUPO DO PRÉDIO",
+     "title": "O portão do prédio travou. E agora?",
+     "size": 92,
+     "them": "moradores",
+     "us": "você, síndico",
+     "msgs": [
+      {
+       "w": "them",
+       "t": "Síndico, tô preso na garagem!"
+      },
+      {
+       "w": "them",
+       "t": "E eu tô na rua. Não abre."
+      },
+      {
+       "w": "us",
+       "t": "Calma. Já chamei a aciona."
+      }
+     ],
+     "sub": "Já viveu isso? Responde aqui. A aciona faz manutenção e reparo, e o grupo do prédio volta a ter sossego. WhatsApp: (16) 99634-1354",
+     "format": "story"
+    }
    }
   }
  },
