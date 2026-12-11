@@ -1729,5 +1729,22 @@
   "data": "2026-12-11",
   "hora": "08:22",
   "media_id": "18018787040986885"
+ },
+ {
+  "id": "s47_sex_t",
+  "tipo": "stories",
+  "fila": "stories_tarde",
+  "quadro": "Sextou",
+  "tema": "camera_comum_rosto_6_metros",
+  "ideia": "Sextou com mito: motor novo também queima, porque o pico de energia chega pela rede, por raio ou manobra da concessionária. O protetor contra surtos segura esse pico e, em dezembro, sai grátis na instalação aciona.",
+  "gancho": "Câmera só vê o rosto a 6 m.",
+  "cta": null,
+  "fatos": [
+   "dori_ppm"
+  ],
+  "estrutura": "bignum",
+  "data": "2026-12-11",
+  "hora": "17:51",
+  "media_id": "18036757670885372"
  }
 ]
