@@ -1746,5 +1746,25 @@
   "data": "2026-12-11",
   "hora": "17:51",
   "media_id": "18036757670885372"
+ },
+ {
+  "id": "s47_sex_c",
+  "tipo": "carrosseis",
+  "fila": "posts",
+  "quadro": "Sextou",
+  "tema": "hd_camera_quantos_dias_guarda",
+  "ideia": "Conta que o dono de câmera nunca fez: uma câmera a 4 Mbps grava cerca de 43 GB por dia, então um HD de 1 TB com 4 câmeras guarda só uns 6 dias. Quem viaja dez dias não vê o primeiro dia. A aciona faz a conta antes de instalar.",
+  "gancho": "Câmera grava. O HD aguenta?",
+  "cta": {
+   "tipo": "comentar",
+   "texto": "Comenta quantas câmeras você tem e o tamanho do HD"
+  },
+  "fatos": [
+   "hd_calculo"
+  ],
+  "estrutura": "statement>bignum>bignum>statement>cta",
+  "data": "2026-12-11",
+  "hora": "19:12",
+  "media_id": "17984076693140305"
  }
 ]
