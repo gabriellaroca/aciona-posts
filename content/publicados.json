@@ -1714,5 +1714,20 @@
   "data": "2026-12-10",
   "hora": "17:51",
   "media_id": "18124463672052499"
+ },
+ {
+  "id": "s47_sex_m",
+  "tipo": "stories",
+  "fila": "stories_manha",
+  "quadro": "Sextou",
+  "tema": "duvida_portao_fechou_viagem",
+  "ideia": "Sextou com mito: motor novo também queima, porque o pico de energia chega pela rede, por raio ou manobra da concessionária. O protetor contra surtos segura esse pico e, em dezembro, sai grátis na instalação aciona.",
+  "gancho": "O portão fechou mesmo?",
+  "cta": null,
+  "fatos": [],
+  "estrutura": "statement",
+  "data": "2026-12-11",
+  "hora": "08:22",
+  "media_id": "18018787040986885"
  }
 ]
