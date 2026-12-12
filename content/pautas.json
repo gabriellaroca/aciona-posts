@@ -3669,16 +3669,23 @@
    },
    "stories_tarde": {
     "id": "s47_sab_t",
-    "tema": "enquete_quem_instalou_motor",
-    "gancho": "Sabe quem instalou o seu motor?",
+    "tema": "numero_salvo_antes_do_portao_travar",
+    "gancho": "Portão travou. Chama quem?",
     "fatos": [],
     "spec": {
-     "layout": "poll",
+     "layout": "statement",
      "theme": "light",
-     "tag": "ESCOLHA CERTA",
-     "title": "Sabe quem instalou o seu motor?",
-     "o1": "Sei quem foi",
-     "o2": "Nem lembro",
+     "tag": "PERGUNTA SINCERA",
+     "size": 170,
+     "lines": [
+      "Portão",
+      "travou."
+     ],
+     "accent": [
+      "Chama",
+      "quem?"
+     ],
+     "sub": "Tira um print agora. No dia em que o carro ficar preso na garagem, você não sai caçando técnico: a aciona faz manutenção e reparo de portão. WhatsApp: (16) 99634-1354",
      "format": "story"
     }
    }
