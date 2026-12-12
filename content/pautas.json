@@ -3645,6 +3645,28 @@
   "tema": "objecao_motor_caro_conta",
   "ideia": "Objeção de preço respondida com a conta do ganho: placa queimada, visita técnica repetida e dia sem portão custam mais que instalar certo. Na aciona: cabo PP protegido e instalação no padrão PPA, com a garantia de 1 ano do fabricante mantida.",
   "itens": {
+   "stories_manha": {
+    "id": "s47_sab_m",
+    "tema": "objecao_motor_caro_conta",
+    "gancho": "Caro é o portão parado.",
+    "fatos": [],
+    "spec": {
+     "layout": "statement",
+     "theme": "dark",
+     "tag": "ACHA O MOTOR CARO?",
+     "size": 170,
+     "lines": [
+      "Caro é o",
+      "portão"
+     ],
+     "accent": [
+      "parado."
+     ],
+     "sub": "Carro na rua e técnico pago de novo. Na aciona: cabo protegido e instalação no padrão PPA, que mantém sua garantia de 1 ano. Manda a foto do seu portão: (16) 99634-1354.",
+     "fonte": "aciona",
+     "format": "story"
+    }
+   },
    "stories_tarde": {
     "id": "s47_sab_t",
     "tema": "enquete_quem_instalou_motor",
