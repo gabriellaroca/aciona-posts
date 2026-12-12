@@ -1766,5 +1766,20 @@
   "data": "2026-12-11",
   "hora": "19:12",
   "media_id": "17984076693140305"
+ },
+ {
+  "id": "s47_sab_m",
+  "tipo": "stories",
+  "fila": "stories_manha",
+  "quadro": "Escolha certa",
+  "tema": "objecao_motor_caro_conta",
+  "ideia": "Objeção de preço respondida com a conta do ganho: placa queimada, visita técnica repetida e dia sem portão custam mais que instalar certo. Na aciona: cabo PP protegido e instalação no padrão PPA, com a garantia de 1 ano do fabricante mantida.",
+  "gancho": "Caro é o portão parado.",
+  "cta": null,
+  "fatos": [],
+  "estrutura": "statement",
+  "data": "2026-12-12",
+  "hora": "08:22",
+  "media_id": "18132949543905705"
  }
 ]
