@@ -1781,5 +1781,20 @@
   "data": "2026-12-12",
   "hora": "08:22",
   "media_id": "18132949543905705"
+ },
+ {
+  "id": "s47_sab_t",
+  "tipo": "stories",
+  "fila": "stories_tarde",
+  "quadro": "Escolha certa",
+  "tema": "numero_salvo_antes_do_portao_travar",
+  "ideia": "Objeção de preço respondida com a conta do ganho: placa queimada, visita técnica repetida e dia sem portão custam mais que instalar certo. Na aciona: cabo PP protegido e instalação no padrão PPA, com a garantia de 1 ano do fabricante mantida.",
+  "gancho": "Portão travou. Chama quem?",
+  "cta": null,
+  "fatos": [],
+  "estrutura": "statement",
+  "data": "2026-12-12",
+  "hora": "17:51",
+  "media_id": "18475340110185826"
  }
 ]
