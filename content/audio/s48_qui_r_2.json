@@ -1,0 +1,21 @@
+{
+ "hash": "1d4d1b30e5161907b05cf5b88b213635",
+ "voz": "pf_dora",
+ "frases": [
+  {
+   "t0": 0.06,
+   "t1": 1.232,
+   "texto": "A regra é uma só."
+  },
+  {
+   "t0": 1.502,
+   "t1": 4.23,
+   "texto": "Confirma com o morador se a entrega foi pedida."
+  },
+  {
+   "t0": 4.563,
+   "t1": 5.948,
+   "texto": "Nunca pelo uniforme."
+  }
+ ]
+}

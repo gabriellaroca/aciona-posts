@@ -1,1 +1,92 @@
-{"como_usar":"Perfis e fontes para estudar no planejamento semanal. Só registre um @ depois de confirmar que ele existe e é oficial. Anote o que funciona em content/estudos/.","perfis":[{"nome":"PPA (fabricante de motores)","perfil":null,"olhar":"como explicam produto e instalação em vídeo curto"},{"nome":"Garen (fabricante de motores)","perfil":null,"olhar":"formatos de Reels técnicos e ganchos"},{"nome":"Rossi (fabricante de motores)","perfil":null,"olhar":"conteúdo para instaladores e clientes finais"},{"nome":"Intelbras (segurança eletrônica)","perfil":null,"olhar":"carrosséis educativos, linguagem e identidade visual"},{"nome":"Hikvision Brasil (câmeras)","perfil":null,"olhar":"como mostram imagem diurna e noturna"},{"nome":"Instaladores e serralherias com bom engajamento no Brasil","perfil":null,"olhar":"bastidores de instalação, antes e depois, vídeos de obra"},{"nome":"Criadores de manutenção residencial e 'faça você mesmo' seguro","perfil":null,"olhar":"ritmo de fala, cortes e legendas"}],"fontes_tendencias":["Anúncios do Instagram e de Adam Mosseri sobre Reels e algoritmo","Meta for Creators / Instagram for Business","ABESE (mercado de segurança eletrônica)","Notícias da Anatel sobre radiofrequência","Elat/Inpe e Defesa Civil para temporada de raios","SSP-SP para dados de criminalidade (consultar manualmente)"],"fontes_estudo":[{"nome":"Hook Agency, estratégia de redes para serviços residenciais","url":"https://hookagency.com/blog/home-services-social-media-strategy/","olhar":"antes e depois, vídeo de obra, rosto da equipe, oferta em ~10% do conteúdo","visto":"2026-12-05"},{"nome":"SíndicoNet, portões automáticos","url":"https://www.sindiconet.com.br/informese/portoes-automaticos-por-que-quebram-tanto-manutencao-portoes-automaticos","olhar":"dores do síndico para conteúdo de condomínio","visto":"2026-12-05"},{"nome":"Metricool, novidades do Instagram","url":"https://metricool.com/instagram-news/","olhar":"mudanças de recurso e ranking","visto":"2026-12-05"}]}
+{
+ "como_usar": "Perfis e fontes para estudar no planejamento semanal. Só registre um @ depois de confirmar que ele existe e é oficial. Anote o que funciona em content/estudos/.",
+ "perfis": [
+  {
+   "nome": "PPA (fabricante de motores)",
+   "perfil": null,
+   "olhar": "como explicam produto e instalação em vídeo curto"
+  },
+  {
+   "nome": "Garen (fabricante de motores)",
+   "perfil": null,
+   "olhar": "formatos de Reels técnicos e ganchos"
+  },
+  {
+   "nome": "Rossi (fabricante de motores)",
+   "perfil": null,
+   "olhar": "conteúdo para instaladores e clientes finais"
+  },
+  {
+   "nome": "Intelbras (segurança eletrônica)",
+   "perfil": null,
+   "olhar": "carrosséis educativos, linguagem e identidade visual"
+  },
+  {
+   "nome": "Hikvision Brasil (câmeras)",
+   "perfil": null,
+   "olhar": "como mostram imagem diurna e noturna"
+  },
+  {
+   "nome": "Instaladores e serralherias com bom engajamento no Brasil",
+   "perfil": null,
+   "olhar": "bastidores de instalação, antes e depois, vídeos de obra"
+  },
+  {
+   "nome": "Criadores de manutenção residencial e 'faça você mesmo' seguro",
+   "perfil": null,
+   "olhar": "ritmo de fala, cortes e legendas"
+  }
+ ],
+ "fontes_tendencias": [
+  "Anúncios do Instagram e de Adam Mosseri sobre Reels e algoritmo",
+  "Meta for Creators / Instagram for Business",
+  "ABESE (mercado de segurança eletrônica)",
+  "Notícias da Anatel sobre radiofrequência",
+  "Elat/Inpe e Defesa Civil para temporada de raios",
+  "SSP-SP para dados de criminalidade (consultar manualmente)"
+ ],
+ "fontes_estudo": [
+  {
+   "nome": "Hook Agency, estratégia de redes para serviços residenciais",
+   "url": "https://hookagency.com/blog/home-services-social-media-strategy/",
+   "olhar": "antes e depois, vídeo de obra, rosto da equipe, oferta em ~10% do conteúdo",
+   "visto": "2026-12-05"
+  },
+  {
+   "nome": "SíndicoNet, portões automáticos",
+   "url": "https://www.sindiconet.com.br/informese/portoes-automaticos-por-que-quebram-tanto-manutencao-portoes-automaticos",
+   "olhar": "dores do síndico para conteúdo de condomínio",
+   "visto": "2026-12-05"
+  },
+  {
+   "nome": "Metricool, novidades do Instagram",
+   "url": "https://metricool.com/instagram-news/",
+   "olhar": "mudanças de recurso e ranking",
+   "visto": "2026-12-05"
+  },
+  {
+   "nome": "Hook Agency, Trial Reels para prestadores de serviço",
+   "url": "https://hookagency.com/blog/instagram-trial-reels-for-contractors/",
+   "olhar": "testar 2 ganchos no mesmo vídeo, vídeo cru com gancho falado, métricas de conclusão",
+   "visto": "2026-12-12"
+  },
+  {
+   "nome": "Hook Agency, engajamento para serviços residenciais",
+   "url": "https://hookagency.com/blog/social-media-engagement-strategies-home-services/",
+   "olhar": "post ligado ao clima local, carrossel para salvar, enquete nos stories",
+   "visto": "2026-12-12"
+  },
+  {
+   "nome": "CreatorFlow, Instagram para empresas de segurança",
+   "url": "https://creatorflow.so/pt/industries/security-companies",
+   "olhar": "palavra-chave por serviço na chamada, checklist como isca",
+   "visto": "2026-12-12"
+  },
+  {
+   "nome": "Chatplace, mudanças do Instagram em dezembro de 2026",
+   "url": "https://blog.chatplace.io/en/instagram-update-what-changed/",
+   "olhar": "rótulo de IA obrigatório para recomendação desde 2/12/2026",
+   "visto": "2026-12-12"
+  }
+ ]
+}

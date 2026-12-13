@@ -3690,5 +3690,777 @@
     }
    }
   }
+ },
+ {
+  "id": "s48-dom",
+  "data": "2026-12-13",
+  "dia": 0,
+  "quadro": "Domingo em casa",
+  "tema": "chegar_carregado_na_chuva",
+  "ideia": "Fim de ano é chegar em casa carregado de sacola, criança dormindo no banco de trás e chuva de verão. Quem tem motor abre o portão do carro e entra seco; a aciona automatiza o portão que a família já tem.",
+  "itens": {
+   "stories_manha": {
+    "id": "s48_dom_m",
+    "tema": "sacola_na_mao_portao_fechado",
+    "gancho": "Sacola na mão. Portão fechado.",
+    "fatos": [],
+    "spec": {
+     "layout": "statement",
+     "theme": "dark",
+     "tag": "DOMINGO EM CASA",
+     "size": 160,
+     "lines": [
+      "Sacola na mão."
+     ],
+     "accent": [
+      "Portão",
+      "fechado."
+     ],
+     "sub": "Dezembro é chegar carregado. Com motor, você abre ainda no carro e desce já na garagem. Manda a foto do seu portão: (16) 99634-1354",
+     "format": "story"
+    }
+   },
+   "stories_tarde": {
+    "id": "s48_dom_t",
+    "tema": "enquete_chegando_na_chuva",
+    "gancho": "Chovendo e você chegando. E aí?",
+    "fatos": [],
+    "spec": {
+     "layout": "poll",
+     "theme": "white",
+     "tag": "RESPONDE AÍ",
+     "title": "Chovendo e você chegando.",
+     "accent": "E aí?",
+     "o1": "Abro do carro",
+     "o2": "Desço e me molho",
+     "sub": "Se for a segunda, a gente resolve: a aciona automatiza o portão que você já tem.",
+     "format": "story"
+    }
+   },
+   "posts": {
+    "id": "s48_dom_r",
+    "tema": "porta_malas_cheio_chuva_portao",
+    "ideia": "Reel de cena: porta-malas cheio de compras de fim de ano, criança dormindo, chuva, e alguém tem que descer pra abrir o portão. Com motor instalado pela aciona, o portão abre antes do carro parar e ninguém se molha.",
+    "gancho": "Porta-malas cheio. Chovendo. Portão fechado.",
+    "fatos": [],
+    "cta": {
+     "tipo": "whatsapp",
+     "texto": "Manda PORTÃO e uma foto dele no WhatsApp"
+    },
+    "legenda": "Porta-malas cheio, criança dormindo no banco de trás e chovendo. Quem desce pra abrir o portão?\n\nDezembro é assim: mercado, presente, visita. E toda chegada termina do mesmo jeito, alguém saindo do carro na chuva pra destrancar o portão e depois voltar pra fechar.\n\nCom motor, você aperta o controle na esquina, entra direto e o portão fecha atrás de você. A aciona automatiza o portão que você já tem, com motor PPA e instalação no padrão do fabricante.\n\nManda PORTÃO e uma foto dele no WhatsApp que a gente te diz qual motor serve.\n\nWhatsApp: (16) 99634-1354\n\n#portaoautomatico #motordeportao #guariba #automacaodeportoes",
+    "cenas": [
+     {
+      "spec": {
+       "layout": "photo",
+       "theme": "dark",
+       "img": "fotos/prontas/motor_duplo_lado_a_story.jpg",
+       "ph": 0.48,
+       "size": 96,
+       "title": "Porta-malas cheio.",
+       "accent": "Chovendo."
+      },
+      "fala": "Porta-malas cheio, e chovendo."
+     },
+     {
+      "spec": {
+       "layout": "statement",
+       "theme": "light",
+       "lines": [
+        "Criança dormindo"
+       ],
+       "accent": [
+        "no banco",
+        "de trás."
+       ]
+      },
+      "fala": "Criança dormindo atrás. E o portão, fechado."
+     },
+     {
+      "spec": {
+       "layout": "statement",
+       "theme": "white",
+       "tag": "A CENA DE SEMPRE",
+       "lines": [
+        "Alguém desce,"
+       ],
+       "accent": [
+        "se molha",
+        "e destranca."
+       ]
+      },
+      "fala": "Alguém desce, se molha inteiro, destranca. Depois ainda volta pra fechar."
+     },
+     {
+      "spec": {
+       "layout": "statement",
+       "theme": "dark",
+       "lines": [
+        "Com motor,"
+       ],
+       "accent": [
+        "abre antes",
+        "de você parar."
+       ]
+      },
+      "fala": "Com motor, você aperta o controle na esquina e entra direto. Ninguém sai do carro."
+     },
+     {
+      "spec": {
+       "layout": "cta",
+       "theme": "orange",
+       "lines": [
+        "Seu portão já existe."
+       ],
+       "accent": [
+        "Manda a foto."
+       ]
+      },
+      "fala": "A aciona automatiza o portão que você já tem. Manda uma foto dele pra gente."
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "s48-seg",
+  "data": "2026-12-14",
+  "dia": 1,
+  "quadro": "Segunda sem susto",
+  "tema": "barulho_novo_sinal_de_manutencao",
+  "ideia": "Rangido, tranco ou portão mais lento são o aviso antes da pane. Chamar a manutenção da aciona antes das festas custa menos que o carro preso na garagem no dia da viagem.",
+  "itens": {
+   "stories_manha": {
+    "id": "s48_seg_m",
+    "tema": "barulho_novo_no_portao",
+    "gancho": "Barulho novo no portão é aviso.",
+    "fatos": [
+     "nice_reversao_mensal"
+    ],
+    "spec": {
+     "layout": "statement",
+     "theme": "white",
+     "tag": "SEGUNDA SEM SUSTO",
+     "size": 160,
+     "lines": [
+      "Barulho novo"
+     ],
+     "accent": [
+      "é aviso."
+     ],
+     "sub": "Rangido, tranco ou portão mais lento aparecem antes da pane. Chama a manutenção da aciona antes do carro ficar preso, e nada de abrir o motor sozinho.",
+     "fonte": "manual Nice",
+     "format": "story"
+    }
+   },
+   "stories_tarde": {
+    "id": "s48_seg_t",
+    "tema": "enquete_portao_fazendo_barulho",
+    "gancho": "Seu portão anda fazendo barulho?",
+    "fatos": [],
+    "spec": {
+     "layout": "poll",
+     "theme": "dark",
+     "tag": "SEGUNDA SEM SUSTO",
+     "title": "Seu portão anda fazendo barulho?",
+     "o1": "Tá rangendo",
+     "o2": "Silêncio total",
+     "sub": "Rangendo? A aciona faz manutenção e reparo. E se for trocar o motor, em dezembro o protetor contra surtos vai grátis: ele segura o pico de energia que queima a placa.",
+     "format": "story",
+     "size": 84
+    }
+   }
+  }
+ },
+ {
+  "id": "s48-ter",
+  "data": "2026-12-15",
+  "dia": 2,
+  "quadro": "Tecnologia no portão",
+  "tema": "casa_vazia_na_viagem_cameras",
+  "ideia": "Casa vazia no fim de ano: a própria polícia recomenda câmeras, vizinho de confiança, carro na garagem e não postar a viagem. Lista para salvar antes de sair, com a câmera que você confere pelo celular instalada pela aciona.",
+  "itens": {
+   "stories_manha": {
+    "id": "s48_ter_m",
+    "tema": "nao_poste_a_viagem",
+    "gancho": "Postou a praia. A casa ficou sozinha.",
+    "fatos": [
+     "pmdf_viagem_casa"
+    ],
+    "spec": {
+     "layout": "statement",
+     "theme": "dark",
+     "tag": "VAI VIAJAR?",
+     "size": 130,
+     "lines": [
+      "Postou a praia."
+     ],
+     "accent": [
+      "A casa ficou",
+      "sozinha."
+     ],
+     "sub": "Dica da polícia: não poste a viagem em tempo real. Poste na volta. E deixe uma câmera olhando a garagem por você.",
+     "fonte": "PMDF ao Correio Braziliense",
+     "format": "story"
+    }
+   },
+   "stories_tarde": {
+    "id": "s48_ter_t",
+    "tema": "enquete_posta_viagem",
+    "gancho": "Você posta a viagem na hora?",
+    "fatos": [],
+    "spec": {
+     "layout": "poll",
+     "theme": "light",
+     "tag": "CONFESSA",
+     "title": "Você posta a viagem na hora?",
+     "o1": "Posto na hora",
+     "o2": "Só quando volto",
+     "sub": "Quem posta na hora avisa que a casa tá vazia. Quer ver a sua pelo celular? Fala com a aciona: (16) 99634-1354",
+     "format": "story",
+     "size": 88
+    }
+   },
+   "posts": {
+    "id": "s48_ter_c",
+    "tema": "lista_casa_vazia_fim_de_ano",
+    "ideia": "Carrossel para salvar: o que a polícia recomenda antes de deixar a casa vazia no fim de ano (câmeras, vizinho de confiança, carro na garagem, nada de postar a viagem), e como a câmera instalada pela aciona deixa você conferir a garagem de onde estiver.",
+    "gancho": "Vai viajar? A casa fica sozinha.",
+    "fatos": [
+     "pmdf_viagem_casa",
+     "cftv_meta"
+    ],
+    "cta": {
+     "tipo": "salvar",
+     "texto": "Salva a lista e confere antes de pegar a estrada"
+    },
+    "legenda": "Vai viajar no fim de ano? A sua casa vai ficar sozinha uns dias.\n\nA Polícia Militar do DF listou o que mais ajuda: câmeras e alarme, um vizinho de confiança avisado, o carro guardado na garagem, tudo trancado e nada de postar a viagem enquanto você está fora.\n\nA câmera entra nessa lista por um motivo simples: com o gravador ligado na internet, você abre o celular na praia e vê a garagem. A aciona instala e deixa tudo configurado no seu celular.\n\nSalva a lista e confere antes de pegar a estrada. Quer câmera antes de viajar? Manda CÂMERA no WhatsApp.\n\nWhatsApp: (16) 99634-1354\n\n#cameradeseguranca #segurancaresidencial #viagemdefimdeano #guariba",
+    "slides": [
+     {
+      "layout": "statement",
+      "theme": "dark",
+      "tag": "SALVA ANTES DE VIAJAR",
+      "size": 130,
+      "lines": [
+       "Vai viajar?"
+      ],
+      "accent": [
+       "A casa fica",
+       "sozinha."
+      ],
+      "sub": "A lista que a polícia passa pra quem vai viajar.",
+      "format": "4x5"
+     },
+     {
+      "layout": "checklist",
+      "theme": "light",
+      "title": "Antes de sair,",
+      "accent": "a polícia recomenda:",
+      "items": [
+       "Câmeras e alarme funcionando",
+       "Vizinho de confiança avisado",
+       "Carro guardado na garagem",
+       "Portas, portões e janelas trancados"
+      ],
+      "fonte": "PMDF ao Correio Braziliense, 05/12/2025",
+      "format": "4x5",
+      "footer": true
+     },
+     {
+      "layout": "statement",
+      "theme": "white",
+      "tag": "E O MAIS ESQUECIDO",
+      "lines": [
+       "Não poste"
+      ],
+      "accent": [
+       "a viagem",
+       "na hora."
+      ],
+      "sub": "Foto da praia em tempo real avisa que a casa tá vazia. Poste na volta.",
+      "fonte": "PMDF ao Correio Braziliense",
+      "format": "4x5"
+     },
+     {
+      "layout": "statement",
+      "theme": "dark",
+      "tag": "CÂMERA NO CELULAR",
+      "lines": [
+       "Você na praia."
+      ],
+      "accent": [
+       "A garagem",
+       "na sua mão."
+      ],
+      "sub": "Com o gravador na internet, você abre o app e vê a casa ao vivo, de onde estiver.",
+      "format": "4x5"
+     },
+     {
+      "layout": "fact",
+      "theme": "light",
+      "tag": "FUNCIONA?",
+      "big": "40 anos",
+      "bigSize": 220,
+      "title": "de estudos: câmera reduz o crime, e o efeito aparece em áreas residenciais.",
+      "body": "Não faz milagre. Mas ajuda, e você ainda vê o que aconteceu.",
+      "fonte": "revisão de estudos sobre CFTV",
+      "format": "4x5"
+     },
+     {
+      "layout": "cta",
+      "theme": "dark",
+      "lines": [
+       "Vai viajar?"
+      ],
+      "accent": [
+       "Manda CÂMERA",
+       "no WhatsApp."
+      ],
+      "format": "4x5"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "s48-qua",
+  "data": "2026-12-16",
+  "dia": 3,
+  "quadro": "Por dentro da aciona",
+  "tema": "teste_da_mao_antes_do_motor",
+  "ideia": "Bastidor do padrão aciona: antes de instalar o motor, a gente abre e fecha o portão na mão, como o manual da PPA manda. Se pesa ou agarra, acerta antes; motor que não trabalha forçado dura mais e o cliente não paga conserto cedo.",
+  "itens": {
+   "stories_manha": {
+    "id": "s48_qua_m",
+    "tema": "empurra_o_portao_antes_do_motor",
+    "gancho": "Antes do motor, a gente empurra.",
+    "fatos": [
+     "ppa_teste_manual"
+    ],
+    "cenas": [
+     {
+      "spec": {
+       "layout": "statement",
+       "theme": "dark",
+       "tag": "POR DENTRO DA ACIONA",
+       "size": 130,
+       "lines": [
+        "Antes do motor,"
+       ],
+       "accent": [
+        "a gente",
+        "empurra."
+       ]
+      },
+      "fala": "Antes de pôr o motor, a gente empurra seu portão."
+     },
+     {
+      "spec": {
+       "layout": "statement",
+       "theme": "light",
+       "lines": [
+        "Tem que ser leve"
+       ],
+       "accent": [
+        "do começo",
+        "ao fim."
+       ],
+       "fonte": "manual técnico PPA"
+      },
+      "fala": "O manual da PPA manda: na mão, ele tem que correr leve e igual do começo ao fim."
+     },
+     {
+      "spec": {
+       "layout": "statement",
+       "theme": "white",
+       "lines": [
+        "Pesou?"
+       ],
+       "accent": [
+        "A gente acerta",
+        "antes."
+       ],
+       "sub": "Motor que não trabalha forçado dura mais."
+      },
+      "fala": "Pesou ou agarrou? A gente acerta antes. Motor forçado dura menos."
+     }
+    ]
+   },
+   "stories_tarde": {
+    "id": "s48_qua_t",
+    "tema": "enquete_portao_corre_leve",
+    "gancho": "Seu portão corre leve na mão?",
+    "fatos": [],
+    "spec": {
+     "layout": "poll",
+     "theme": "white",
+     "tag": "TESTE DA MÃO",
+     "title": "Seu portão corre leve na mão?",
+     "o1": "Leve, desliza",
+     "o2": "Pesado, agarra",
+     "sub": "Agarra? Antes de qualquer motor, a aciona acerta isso. Manda um vídeo dele correndo: (16) 99634-1354",
+     "format": "story",
+     "size": 88
+    }
+   }
+  }
+ },
+ {
+  "id": "s48-qui",
+  "data": "2026-12-17",
+  "dia": 4,
+  "quadro": "Segurança em casa",
+  "tema": "falso_entregador_condominio",
+  "ideia": "Para síndicos e moradores: no fim de ano chegam mais entregas e o golpe do falso entregador cresce nos condomínios. Uniforme não prova nada; confirmar a entrega antes de liberar é a regra, e interfone e videoporteiro bem instalados pela aciona deixam a confirmação fácil.",
+  "itens": {
+   "stories_manha": {
+    "id": "s48_qui_m",
+    "tema": "uniforme_nao_e_cracha",
+    "gancho": "Uniforme não é crachá.",
+    "fatos": [
+     "golpe_falso_entregador"
+    ],
+    "spec": {
+     "layout": "statement",
+     "theme": "dark",
+     "tag": "PARA O SÍNDICO",
+     "size": 160,
+     "lines": [
+      "Uniforme"
+     ],
+     "accent": [
+      "não é",
+      "crachá."
+     ],
+     "sub": "Golpistas se vestem de entregador pra entrar em condomínio. Regra da portaria: confirma com o morador antes de abrir. Manda pro síndico do seu prédio.",
+     "fonte": "BNews SP, 15/07/2026",
+     "format": "story"
+    }
+   },
+   "stories_tarde": {
+    "id": "s48_qui_t",
+    "tema": "enquete_quem_libera_entrega_predio",
+    "gancho": "No seu prédio, quem libera a entrega?",
+    "fatos": [],
+    "spec": {
+     "layout": "poll",
+     "theme": "light",
+     "tag": "CONDOMÍNIO",
+     "title": "No seu prédio, quem libera a entrega?",
+     "o1": "Portaria confirma",
+     "o2": "Abre pra qualquer um",
+     "sub": "Se for a segunda, fala com o síndico. A aciona instala interfone e videoporteiro: (16) 99634-1354",
+     "format": "story",
+     "size": 80
+    }
+   },
+   "posts": {
+    "id": "s48_qui_r",
+    "tema": "reel_falso_entregador_predio",
+    "ideia": "Reel para síndico e morador: o golpe do falso entregador usa mochila e capacete pra passar pelo portão. A defesa é confirmar a entrega com o morador antes de abrir, e o videoporteiro instalado pela aciona mostra quem está lá fora.",
+    "gancho": "Mochila, capacete e uniforme. Você abre?",
+    "fatos": [
+     "golpe_falso_entregador"
+    ],
+    "cta": {
+     "tipo": "compartilhar",
+     "texto": "Manda esse vídeo pro síndico do seu prédio"
+    },
+    "legenda": "Mochila térmica, capacete e uniforme de aplicativo. Você abriria o portão?\n\nÉ exatamente com isso que o golpe do falso entregador funciona em condomínio: o golpista diz que tem entrega pra um apartamento, pede pra subir e, lá dentro, rouba ou abre pra comparsa.\n\nA regra é simples: confirma com o morador se a entrega foi pedida antes de liberar. Nunca pelo uniforme. Com videoporteiro, o morador vê quem está no portão e decide lá de cima. A aciona instala interfone e videoporteiro.\n\nManda esse vídeo pro síndico do seu prédio. Em dezembro chega entrega todo dia.\n\nWhatsApp: (16) 99634-1354\n\n#condominio #sindico #videoporteiro #segurancaemcondominio",
+    "cenas": [
+     {
+      "spec": {
+       "layout": "statement",
+       "theme": "dark",
+       "tag": "PARA O SÍNDICO",
+       "size": 120,
+       "lines": [
+        "Mochila, capacete"
+       ],
+       "accent": [
+        "e uniforme.",
+        "Você abre?"
+       ]
+      },
+      "fala": "Mochila, capacete, uniforme. Você abre?"
+     },
+     {
+      "spec": {
+       "layout": "statement",
+       "theme": "light",
+       "tag": "O GOLPE",
+       "lines": [
+        "Diz que tem"
+       ],
+       "accent": [
+        "entrega pro",
+        "apartamento."
+       ],
+       "sub": "Pede pra subir. Lá dentro, rouba ou abre pra comparsa.",
+       "fonte": "BNews SP, 15/07/2026"
+      },
+      "fala": "É o golpe do falso entregador. Ele diz que tem entrega, pede pra subir e entra."
+     },
+     {
+      "spec": {
+       "layout": "statement",
+       "theme": "white",
+       "tag": "A REGRA",
+       "lines": [
+        "Confirma"
+       ],
+       "accent": [
+        "antes de",
+        "abrir."
+       ],
+       "sub": "Nunca libere só pelo uniforme.",
+       "fonte": "BNews SP, 15/07/2026"
+      },
+      "fala": "A regra é uma só. Confirma com o morador se a entrega foi pedida. Nunca pelo uniforme."
+     },
+     {
+      "spec": {
+       "layout": "statement",
+       "theme": "dark",
+       "tag": "VIDEOPORTEIRO",
+       "lines": [
+        "O morador vê"
+       ],
+       "accent": [
+        "quem tá",
+        "no portão."
+       ]
+      },
+      "fala": "Com videoporteiro, o morador vê quem tá lá fora e decide lá de cima."
+     },
+     {
+      "spec": {
+       "layout": "cta",
+       "theme": "orange",
+       "lines": [
+        "Manda pro"
+       ],
+       "accent": [
+        "síndico."
+       ]
+      },
+      "fala": "A aciona instala interfone e videoporteiro. Manda esse vídeo pro síndico."
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "s48-sex",
+  "data": "2026-12-18",
+  "dia": 5,
+  "quadro": "Sextou",
+  "tema": "sextou_pijama_e_camera",
+  "ideia": "Sextou leve: a confissão de quem já desceu de pijama pra abrir o portão e o mito da câmera cara, os dois levando ao conforto e à segurança que a aciona instala.",
+  "itens": {
+   "stories_manha": {
+    "id": "s48_sex_m",
+    "tema": "enquete_desceu_de_pijama",
+    "gancho": "Já desceu de pijama pra abrir?",
+    "fatos": [],
+    "spec": {
+     "layout": "poll",
+     "theme": "orange",
+     "tag": "SEXTOU: CONFESSA",
+     "title": "Já desceu de pijama pra abrir o portão?",
+     "o1": "Já, e o vizinho viu",
+     "o2": "Nunca (mentira)",
+     "sub": "Com motor, o pijama fica dentro de casa. A aciona automatiza o seu portão.",
+     "format": "story",
+     "size": 84
+    }
+   },
+   "stories_tarde": {
+    "id": "s48_sex_t",
+    "tema": "mito_camera_boa_e_a_mais_cara",
+    "gancho": "Câmera boa é a mais cara?",
+    "fatos": [],
+    "spec": {
+     "layout": "myth",
+     "theme": "white",
+     "label": "MITO",
+     "title": "Câmera boa é a mais cara.",
+     "body": "O que decide é onde ela fica e a lente certa pra distância. Por isso a aciona vê a sua entrada antes de indicar a câmera. Manda uma foto: (16) 99634-1354",
+     "format": "story"
+    }
+   }
+  }
+ },
+ {
+  "id": "s48-sab",
+  "data": "2026-12-19",
+  "dia": 6,
+  "quadro": "Escolha certa",
+  "tema": "e_se_der_problema_depois",
+  "ideia": "As perguntas que todo mundo faz antes de fechar o motor, respondidas com o que vem na aciona: defeito tem a garantia de 1 ano da PPA mantida pela instalação no padrão; depois disso tem manutenção e reparo; raio tem protetor contra surtos, grátis em dezembro; celular tem módulo Wi-Fi opcional.",
+  "itens": {
+   "stories_manha": {
+    "id": "s48_sab_m",
+    "tema": "caixinha_duvida_antes_de_automatizar",
+    "gancho": "Qual sua dúvida sobre motor de portão?",
+    "fatos": [],
+    "spec": {
+     "layout": "statement",
+     "theme": "light",
+     "tag": "PERGUNTA PRA GENTE",
+     "size": 120,
+     "lines": [
+      "Qual a sua dúvida"
+     ],
+     "accent": [
+      "sobre motor",
+      "de portão?"
+     ],
+     "sub": "Preço, barulho, controle, chuva. Responde aqui no story que a gente responde você, sem compromisso.",
+     "format": "story"
+    }
+   },
+   "stories_tarde": {
+    "id": "s48_sab_t",
+    "tema": "foto_instalacao_feita_pra_durar",
+    "gancho": "Trabalho feito pra não te chamar.",
+    "fatos": [],
+    "spec": {
+     "layout": "photo",
+     "theme": "dark",
+     "img": "fotos/prontas/motor_duplo_lado_b_story.jpg",
+     "ph": 0.62,
+     "format": "story",
+     "size": 70,
+     "title": "Feito pra você esquecer",
+     "accent": "que tem motor.",
+     "sub": "Fio protegido, motor firme e acabamento limpo: nada pra você ficar consertando. Quer assim? Manda a foto do seu portão: (16) 99634-1354"
+    }
+   },
+   "posts": {
+    "id": "s48_sab_c",
+    "tema": "perguntas_antes_de_fechar_motor",
+    "ideia": "Carrossel de objeções em formato de conversa: e se der defeito, e se passar de um ano, e se cair raio, e se eu quiser pelo celular. Cada resposta mostra o que a aciona entrega e o cliente ganha; a promoção do protetor fecha a resposta do raio.",
+    "gancho": "E se der problema depois?",
+    "fatos": [
+     "promo_dps_dez2026"
+    ],
+    "recap": true,
+    "cta": {
+     "tipo": "whatsapp",
+     "texto": "Manda MOTOR no WhatsApp e tira a sua dúvida"
+    },
+    "legenda": "E se der problema depois? É a pergunta que todo mundo faz antes de automatizar o portão.\n\nDefeito no primeiro ano tem a garantia de 1 ano da PPA, que continua valendo porque a aciona instala no padrão do fabricante. Passou de um ano? A gente faz manutenção e reparo, é só chamar o mesmo número.\n\nE o raio? O protetor contra surtos segura o pico de energia que queima a placa. Em dezembro, ele vai de graça na instalação do motor: até R$ 100 que ficam com você.\n\nTem outra dúvida? Manda MOTOR no WhatsApp que a gente responde.\n\nWhatsApp: (16) 99634-1354\n\n#motordeportao #portaoautomatico #ppa #guariba",
+    "slides": [
+     {
+      "layout": "statement",
+      "theme": "dark",
+      "tag": "ESCOLHA CERTA",
+      "size": 140,
+      "lines": [
+       "E se der"
+      ],
+      "accent": [
+       "problema",
+       "depois?"
+      ],
+      "sub": "As 4 perguntas antes de fechar o motor.",
+      "format": "4x5"
+     },
+     {
+      "layout": "chat",
+      "theme": "light",
+      "tag": "PERGUNTA 1",
+      "them": "você",
+      "us": "aciona",
+      "size": 64,
+      "title": "E se der defeito?",
+      "msgs": [
+       {
+        "w": "them",
+        "t": "E se o motor der defeito?"
+       },
+       {
+        "w": "us",
+        "t": "Tem 1 ano de garantia da PPA. E continua valendo porque a gente instala no padrão dela."
+       }
+      ],
+      "fonte": "PPA",
+      "format": "4x5"
+     },
+     {
+      "layout": "chat",
+      "theme": "white",
+      "tag": "PERGUNTA 2",
+      "them": "você",
+      "us": "aciona",
+      "size": 64,
+      "title": "E depois de um ano?",
+      "msgs": [
+       {
+        "w": "them",
+        "t": "E quando a garantia acabar?"
+       },
+       {
+        "w": "us",
+        "t": "A gente faz manutenção e reparo. É só chamar o mesmo número."
+       }
+      ],
+      "format": "4x5"
+     },
+     {
+      "layout": "chat",
+      "theme": "dark",
+      "tag": "PERGUNTA 3",
+      "them": "você",
+      "us": "aciona",
+      "size": 64,
+      "title": "E se cair raio?",
+      "msgs": [
+       {
+        "w": "them",
+        "t": "E o raio, queima a placa?"
+       },
+       {
+        "w": "us",
+        "t": "O protetor contra surtos segura o pico. Em dezembro, vai grátis: até R$ 100 a menos."
+       }
+      ],
+      "fonte": "aciona, válido em dezembro de 2026",
+      "format": "4x5"
+     },
+     {
+      "layout": "chat",
+      "theme": "light",
+      "tag": "PERGUNTA 4",
+      "them": "você",
+      "us": "aciona",
+      "size": 64,
+      "title": "E pelo celular?",
+      "msgs": [
+       {
+        "w": "them",
+        "t": "Dá pra abrir pelo celular?"
+       },
+       {
+        "w": "us",
+        "t": "Dá, com o módulo Wi-Fi. É opcional e cobrado à parte."
+       }
+      ],
+      "format": "4x5"
+     },
+     {
+      "layout": "cta",
+      "theme": "dark",
+      "lines": [
+       "Ficou outra dúvida?"
+      ],
+      "accent": [
+       "Manda MOTOR."
+      ],
+      "format": "4x5"
+     }
+    ]
+   }
+  }
  }
 ]

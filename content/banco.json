@@ -514,5 +514,35 @@
   "url": "https://idec.org.br/consultas/dicas-e-direitos/saiba-como-deixar-sua-casa-mais-segura-enquanto-viaja",
   "conf": "B",
   "verificado": "2026-12-05"
+ },
+ {
+  "id": "pmdf_viagem_casa",
+  "area": "seguranca",
+  "tema": "casa_vazia_viagem",
+  "fato": "Polícia Militar do DF (major Raphael Broocke, ao Correio Braziliense, 05/12/2025), dicas para evitar furto na casa durante a viagem: investir em alarmes, sensores de movimento, câmeras e cercas elétricas; avisar vizinhos de confiança para monitorarem movimentação suspeita; deixar a chave com alguém de confiança; guardar o carro na garagem; trancar portas, portões e janelas; recolher correspondência; não postar a viagem em tempo real nas redes.",
+  "fonte": "Correio Braziliense, com a PMDF (05/12/2025)",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2025/12/amp/7302719-vai-viajar-veja-algumas-dicas-para-evitar-furtos-em-residencias.html",
+  "conf": "B",
+  "verificado": "2026-12-12"
+ },
+ {
+  "id": "golpe_falso_entregador",
+  "area": "condominio",
+  "tema": "falso_entregador",
+  "fato": "Golpe do falso entregador em condomínios de SP (BNews, 15/07/2026): criminosos com mochila térmica, capacete e uniforme de aplicativo dizem ter entrega para um apartamento ou pedem para subir; dentro, roubam moradores ou abrem para comparsas. Recomendação: sempre confirmar se a entrega foi pedida antes de autorizar o acesso e nunca liberar a entrada só pela aparência ou pelo uniforme; quando possível, retirar a encomenda na portaria.",
+  "fonte": "BNews São Paulo (15/07/2026)",
+  "url": "https://www.bnewssaopaulo.com.br/noticias/policia/golpe-do-falso-entregador-preocupa-condominios-e-expoe-falhas-na-seguranca-em-sp.html",
+  "conf": "B",
+  "verificado": "2026-12-12"
+ },
+ {
+  "id": "inmet_dez2026",
+  "area": "clima",
+  "tema": "chuva_dezembro",
+  "fato": "Inmet prevê para dezembro de 2026 chuva acima da média em áreas do estado de São Paulo; a Climatempo estende a projeção a todo o estado (Correio da Manhã, 01/12/2026).",
+  "fonte": "Correio da Manhã, com Inmet e Climatempo (01/12/2026)",
+  "url": "https://www.correiodamanha.com.br/nacional/brasil/2026/12/339578-dezembro-tera-mais-chuva-no-centro-sul-e-calor-acima-da-media-no-norte-e-nordeste.html",
+  "conf": "B",
+  "verificado": "2026-12-12"
  }
 ]
