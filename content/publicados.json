@@ -1796,5 +1796,20 @@
   "data": "2026-12-12",
   "hora": "17:51",
   "media_id": "18475340110185826"
+ },
+ {
+  "id": "s48_dom_m",
+  "tipo": "stories",
+  "fila": "stories_manha",
+  "quadro": "Domingo em casa",
+  "tema": "sacola_na_mao_portao_fechado",
+  "ideia": "Fim de ano é chegar em casa carregado de sacola, criança dormindo no banco de trás e chuva de verão. Quem tem motor abre o portão do carro e entra seco; a aciona automatiza o portão que a família já tem.",
+  "gancho": "Sacola na mão. Portão fechado.",
+  "cta": null,
+  "fatos": [],
+  "estrutura": "statement",
+  "data": "2026-12-13",
+  "hora": "08:21",
+  "media_id": "18153609958601526"
  }
 ]
