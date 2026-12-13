@@ -1,4 +1,4 @@
-Aprendizados do Instagram @aciona.portoes. Gerado por tools/desempenho.mjs em 2026-12-12 com 57 publicações do feed. Leia antes de planejar.
+Aprendizados do Instagram @aciona.portoes. Gerado por tools/desempenho.mjs em 2026-12-13 com 57 publicações do feed. Leia antes de planejar.
 
 ## Conclusões
 - Posts com foto real tiveram alcance médio 1.8x o dos posts só com arte (6 contra 51 posts).
@@ -13,7 +13,7 @@ Aprendizados do Instagram @aciona.portoes. Gerado por tools/desempenho.mjs em 20
 - 2026-11-02 s45_seg_r (reel, Segunda sem susto): alcance 32, interação 6%
 
 ## Piores por alcance
-- 2026-12-11 s47_sex_c (carrossel, Sextou): alcance 4
+- 2026-12-11 s47_sex_c (carrossel, Sextou): alcance 5
 - 2026-12-03 s46_qui_p (imagem, Segurança em casa): alcance 6
 - 2026-11-01 s44_dom_c (carrossel, Domingo leve): alcance 6
 - 2026-10-22 c16_anatomia_do_portao_de_correr (carrossel, sem quadro): alcance 6
@@ -38,14 +38,14 @@ Aprendizados do Instagram @aciona.portoes. Gerado por tools/desempenho.mjs em 20
 | Por dentro do portão | 3 | 9.3 | 2.8% |
 | Por dentro da aciona | 2 | 9.0 | 5.6% |
 | Segurança em casa | 3 | 7.7 | 0.0% |
-| Sextou | 1 | 4.0 | 0.0% |
+| Sextou | 1 | 5.0 | 0.0% |
 
 ### Por layout da capa
 | Grupo | Posts | Alcance médio | Interação por alcance |
 |---|---|---|---|
 | fact | 1 | 56.0 | 17.9% |
 | photo | 5 | 26.0 | 12.1% |
-| statement | 13 | 12.8 | 15.0% |
+| statement | 13 | 12.9 | 15.0% |
 | cover | 24 | 12.5 | 18.7% |
 | ? | 2 | 11.0 | 9.2% |
 | poll | 1 | 11.0 | 0.0% |
