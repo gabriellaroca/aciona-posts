@@ -1826,5 +1826,26 @@
   "data": "2026-12-15",
   "hora": "17:51",
   "media_id": "18117423587462849"
+ },
+ {
+  "id": "s48_ter_c",
+  "tipo": "carrosseis",
+  "fila": "posts",
+  "quadro": "Tecnologia no portão",
+  "tema": "lista_casa_vazia_fim_de_ano",
+  "ideia": "Carrossel para salvar: o que a polícia recomenda antes de deixar a casa vazia no fim de ano (câmeras, vizinho de confiança, carro na garagem, nada de postar a viagem), e como a câmera instalada pela aciona deixa você conferir a garagem de onde estiver.",
+  "gancho": "Vai viajar? A casa fica sozinha.",
+  "cta": {
+   "tipo": "salvar",
+   "texto": "Salva a lista e confere antes de pegar a estrada"
+  },
+  "fatos": [
+   "pmdf_viagem_casa",
+   "cftv_meta"
+  ],
+  "estrutura": "statement>checklist>statement>statement>fact>cta",
+  "data": "2026-12-15",
+  "hora": "19:11",
+  "media_id": "18124533730971363"
  }
 ]
