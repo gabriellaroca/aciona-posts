@@ -1811,5 +1811,20 @@
   "data": "2026-12-13",
   "hora": "08:21",
   "media_id": "18153609958601526"
+ },
+ {
+  "id": "s48_ter_t",
+  "tipo": "stories",
+  "fila": "stories_tarde",
+  "quadro": "Tecnologia no portão",
+  "tema": "enquete_posta_viagem",
+  "ideia": "Casa vazia no fim de ano: a própria polícia recomenda câmeras, vizinho de confiança, carro na garagem e não postar a viagem. Lista para salvar antes de sair, com a câmera que você confere pelo celular instalada pela aciona.",
+  "gancho": "Você posta a viagem na hora?",
+  "cta": null,
+  "fatos": [],
+  "estrutura": "poll",
+  "data": "2026-12-15",
+  "hora": "17:51",
+  "media_id": "18117423587462849"
  }
 ]
