@@ -1,21 +1,21 @@
 {
- "hash": "8047595f2b0c1537daec53f2d144509c",
+ "hash": "0322c6d9dd53181b373a00fbe067eca6",
  "voz": "pf_dora",
  "frases": [
   {
    "t0": 0.06,
-   "t1": 1.327,
-   "texto": "Pesou ou agarrou?"
+   "t1": 0.72,
+   "texto": "Agarrou?"
   },
   {
-   "t0": 1.737,
-   "t1": 3.258,
+   "t0": 1.129,
+   "t1": 2.651,
    "texto": "A gente acerta antes."
   },
   {
-   "t0": 3.608,
-   "t1": 5.343,
-   "texto": "Motor forçado dura menos."
+   "t0": 3.0,
+   "t1": 4.446,
+   "texto": "Seu motor agradece."
   }
  ]
 }

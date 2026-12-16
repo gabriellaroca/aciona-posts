@@ -1,11 +1,16 @@
 {
- "hash": "b3e8f4dd0af78b0de14506e7fa4a596b",
+ "hash": "7a4f852854910c60e560bf7b1297e37b",
  "voz": "pf_dora",
  "frases": [
   {
    "t0": 0.06,
-   "t1": 2.9,
-   "texto": "Antes de pôr o motor, a gente empurra seu portão."
+   "t1": 1.581,
+   "texto": "Seu portão tá pesado?"
+  },
+  {
+   "t0": 2.037,
+   "t1": 3.702,
+   "texto": "Motor não resolve isso."
   }
  ]
 }

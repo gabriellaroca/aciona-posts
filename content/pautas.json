@@ -4032,7 +4032,7 @@
    "stories_manha": {
     "id": "s48_qua_m",
     "tema": "empurra_o_portao_antes_do_motor",
-    "gancho": "Antes do motor, a gente empurra.",
+    "gancho": "Portão pesado? Motor não resolve.",
     "fatos": [
      "ppa_teste_manual"
     ],
@@ -4042,46 +4042,50 @@
        "layout": "statement",
        "theme": "dark",
        "tag": "POR DENTRO DA ACIONA",
-       "size": 130,
+       "size": 150,
        "lines": [
-        "Antes do motor,"
+        "Portão",
+        "pesado?"
        ],
        "accent": [
-        "a gente",
-        "empurra."
+        "Motor não",
+        "resolve."
        ]
       },
-      "fala": "Antes de pôr o motor, a gente empurra seu portão."
+      "fala": "Seu portão tá pesado? Motor não resolve isso."
      },
      {
       "spec": {
        "layout": "statement",
        "theme": "light",
+       "size": 120,
        "lines": [
-        "Tem que ser leve"
+        "Primeiro,"
        ],
        "accent": [
-        "do começo",
-        "ao fim."
+        "a gente testa",
+        "na mão."
        ],
+       "sub": "Tem que correr leve do começo ao fim.",
        "fonte": "manual técnico PPA"
       },
-      "fala": "O manual da PPA manda: na mão, ele tem que correr leve e igual do começo ao fim."
+      "fala": "A gente abre e fecha na mão, como o manual da PPA manda."
      },
      {
       "spec": {
        "layout": "statement",
        "theme": "white",
+       "size": 120,
        "lines": [
-        "Pesou?"
+        "Agarrou?"
        ],
        "accent": [
-        "A gente acerta",
-        "antes."
+        "Acerta antes,",
+        "dura mais."
        ],
-       "sub": "Motor que não trabalha forçado dura mais."
+       "sub": "Chama a aciona: (16) 99634-1354"
       },
-      "fala": "Pesou ou agarrou? A gente acerta antes. Motor forçado dura menos."
+      "fala": "Agarrou? A gente acerta antes. Seu motor agradece."
      }
     ]
    },
