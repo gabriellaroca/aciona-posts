@@ -1864,5 +1864,20 @@
   "data": "2026-12-16",
   "hora": "08:24",
   "media_id": "18405626674200511"
+ },
+ {
+  "id": "s48_qua_t",
+  "tipo": "stories",
+  "fila": "stories_tarde",
+  "quadro": "Por dentro da aciona",
+  "tema": "enquete_portao_corre_leve",
+  "ideia": "Bastidor do padrão aciona: antes de instalar o motor, a gente abre e fecha o portão na mão, como o manual da PPA manda. Se pesa ou agarra, acerta antes; motor que não trabalha forçado dura mais e o cliente não paga conserto cedo.",
+  "gancho": "Seu portão corre leve na mão?",
+  "cta": null,
+  "fatos": [],
+  "estrutura": "poll",
+  "data": "2026-12-16",
+  "hora": "17:51",
+  "media_id": "18023064149990748"
  }
 ]
