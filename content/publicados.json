@@ -1847,5 +1847,22 @@
   "data": "2026-12-15",
   "hora": "19:11",
   "media_id": "18124533730971363"
+ },
+ {
+  "id": "s48_qua_m",
+  "tipo": "stories",
+  "fila": "stories_manha",
+  "quadro": "Por dentro da aciona",
+  "tema": "empurra_o_portao_antes_do_motor",
+  "ideia": "Bastidor do padrão aciona: antes de instalar o motor, a gente abre e fecha o portão na mão, como o manual da PPA manda. Se pesa ou agarra, acerta antes; motor que não trabalha forçado dura mais e o cliente não paga conserto cedo.",
+  "gancho": "Portão pesado? Motor não resolve.",
+  "cta": null,
+  "fatos": [
+   "ppa_teste_manual"
+  ],
+  "estrutura": "statement>statement>statement|video",
+  "data": "2026-12-16",
+  "hora": "08:24",
+  "media_id": "18405626674200511"
  }
 ]
