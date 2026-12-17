@@ -1896,5 +1896,25 @@
   "data": "2026-12-17",
   "hora": "08:21",
   "media_id": "17878609404649983"
+ },
+ {
+  "id": "s48_qui_r",
+  "tipo": "reels",
+  "fila": "posts",
+  "quadro": "Segurança em casa",
+  "tema": "reel_falso_entregador_predio",
+  "ideia": "Reel para síndico e morador: o golpe do falso entregador usa mochila e capacete pra passar pelo portão. A defesa é confirmar a entrega com o morador antes de abrir, e o videoporteiro instalado pela aciona mostra quem está lá fora.",
+  "gancho": "Mochila, capacete e uniforme. Você abre?",
+  "cta": {
+   "tipo": "compartilhar",
+   "texto": "Manda esse vídeo pro síndico do seu prédio"
+  },
+  "fatos": [
+   "golpe_falso_entregador"
+  ],
+  "estrutura": "statement>statement>statement>statement>cta|video",
+  "data": "2026-12-17",
+  "hora": "19:12",
+  "media_id": "18117143060074635"
  }
 ]
