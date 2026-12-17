@@ -1879,5 +1879,22 @@
   "data": "2026-12-16",
   "hora": "17:51",
   "media_id": "18023064149990748"
+ },
+ {
+  "id": "s48_qui_m",
+  "tipo": "stories",
+  "fila": "stories_manha",
+  "quadro": "Segurança em casa",
+  "tema": "uniforme_nao_e_cracha",
+  "ideia": "Para síndicos e moradores: no fim de ano chegam mais entregas e o golpe do falso entregador cresce nos condomínios. Uniforme não prova nada; confirmar a entrega antes de liberar é a regra, e interfone e videoporteiro bem instalados pela aciona deixam a confirmação fácil.",
+  "gancho": "Uniforme não é crachá.",
+  "cta": null,
+  "fatos": [
+   "golpe_falso_entregador"
+  ],
+  "estrutura": "statement",
+  "data": "2026-12-17",
+  "hora": "08:21",
+  "media_id": "17878609404649983"
  }
 ]
