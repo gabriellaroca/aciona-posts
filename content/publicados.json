@@ -1916,5 +1916,20 @@
   "data": "2026-12-17",
   "hora": "19:12",
   "media_id": "18117143060074635"
+ },
+ {
+  "id": "s48_sex_m",
+  "tipo": "stories",
+  "fila": "stories_manha",
+  "quadro": "Sextou",
+  "tema": "enquete_desceu_de_pijama",
+  "ideia": "Sextou leve: a confissão de quem já desceu de pijama pra abrir o portão e o mito da câmera cara, os dois levando ao conforto e à segurança que a aciona instala.",
+  "gancho": "Já desceu de pijama pra abrir?",
+  "cta": null,
+  "fatos": [],
+  "estrutura": "poll",
+  "data": "2026-12-18",
+  "hora": "08:22",
+  "media_id": "18198457579395925"
  }
 ]
