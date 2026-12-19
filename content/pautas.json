@@ -4345,7 +4345,7 @@
         "id": "s48_sab_c",
         "tema": "perguntas_antes_de_fechar_motor",
         "ideia": "Carrossel de objeções em formato de conversa: e se der defeito, e se passar de um ano, e se cair raio, e se eu quiser pelo celular. Cada resposta mostra o que a aciona entrega e o cliente ganha; a promoção do protetor fecha a resposta do raio.",
-        "gancho": "E se der problema depois?",
+        "gancho": "Motor parou. Quem você chama?",
         "fatos": [
           "promo_dps_dez2026"
         ],
@@ -4354,7 +4354,7 @@
           "tipo": "whatsapp",
           "texto": "Manda MOTOR no WhatsApp e tira a sua dúvida"
         },
-        "legenda": "E se der problema depois? É a pergunta que todo mundo faz antes de automatizar o portão.\n\nDefeito no primeiro ano tem a garantia de 1 ano da PPA, que continua valendo porque a aciona instala no padrão do fabricante. Passou de um ano? A gente faz manutenção e reparo, é só chamar o mesmo número.\n\nE o raio? O protetor contra surtos segura o pico de energia que queima a placa. Em dezembro, ele vai de graça na instalação do motor: até R$ 100 que ficam com você.\n\nTem outra dúvida? Manda MOTOR no WhatsApp que a gente responde.\n\nWhatsApp: (16) 99634-1354\n\n#motordeportao #portaoautomatico #ppa #guariba",
+        "legenda": "Motor parou. Quem você chama? Pergunte isso antes de fechar o seu.\n\nDefeito no primeiro ano tem a garantia de 1 ano da PPA, que continua valendo porque a aciona instala no padrão do fabricante. Passou de um ano? A gente faz manutenção e reparo, é só chamar o mesmo número.\n\nE o raio? O protetor contra surtos segura o pico de energia que queima a placa. Em dezembro, ele vai de graça na instalação do motor: até R$ 100 que ficam com você.\n\nTem outra dúvida? Manda MOTOR no WhatsApp que a gente responde.\n\nWhatsApp: (16) 99634-1354\n\n#motordeportao #portaoautomatico #ppa #guariba",
         "slides": [
           {
             "layout": "statement",
@@ -4362,13 +4362,13 @@
             "tag": "ESCOLHA CERTA",
             "size": 140,
             "lines": [
-              "E se der"
+              "Motor parou."
             ],
             "accent": [
-              "problema",
-              "depois?"
+              "Quem você",
+              "chama?"
             ],
-            "sub": "As 4 perguntas antes de fechar o motor.",
+            "sub": "4 perguntas pra fazer antes de fechar o motor.",
             "format": "4x5"
           },
           {
