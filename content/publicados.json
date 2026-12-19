@@ -1961,5 +1961,25 @@
   "data": "2026-12-19",
   "hora": "17:51",
   "media_id": "17885308215543794"
+ },
+ {
+  "id": "s48_sab_c",
+  "tipo": "carrosseis",
+  "fila": "posts",
+  "quadro": "Escolha certa",
+  "tema": "perguntas_antes_de_fechar_motor",
+  "ideia": "Carrossel de objeções em formato de conversa: e se der defeito, e se passar de um ano, e se cair raio, e se eu quiser pelo celular. Cada resposta mostra o que a aciona entrega e o cliente ganha; a promoção do protetor fecha a resposta do raio.",
+  "gancho": "Motor parou. Quem você chama?",
+  "cta": {
+   "tipo": "whatsapp",
+   "texto": "Manda MOTOR no WhatsApp e tira a sua dúvida"
+  },
+  "fatos": [
+   "promo_dps_dez2026"
+  ],
+  "estrutura": "statement>chat>chat>chat>chat>cta",
+  "data": "2026-12-19",
+  "hora": "19:12",
+  "media_id": "18063041945571736"
  }
 ]
