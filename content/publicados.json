@@ -1946,5 +1946,20 @@
   "data": "2026-12-19",
   "hora": "08:22",
   "media_id": "18144949891759518"
+ },
+ {
+  "id": "s48_sab_t",
+  "tipo": "stories",
+  "fila": "stories_tarde",
+  "quadro": "Escolha certa",
+  "tema": "foto_instalacao_feita_pra_durar",
+  "ideia": "As perguntas que todo mundo faz antes de fechar o motor, respondidas com o que vem na aciona: defeito tem a garantia de 1 ano da PPA mantida pela instalação no padrão; depois disso tem manutenção e reparo; raio tem protetor contra surtos, grátis em dezembro; celular tem módulo Wi-Fi opcional.",
+  "gancho": "Trabalho feito pra não te chamar.",
+  "cta": null,
+  "fatos": [],
+  "estrutura": "photo",
+  "data": "2026-12-19",
+  "hora": "17:51",
+  "media_id": "17885308215543794"
  }
 ]
