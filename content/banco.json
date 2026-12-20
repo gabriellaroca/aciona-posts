@@ -544,5 +544,25 @@
   "url": "https://www.correiodamanha.com.br/nacional/brasil/2026/12/339578-dezembro-tera-mais-chuva-no-centro-sul-e-calor-acima-da-media-no-norte-e-nordeste.html",
   "conf": "B",
   "verificado": "2026-12-12"
+ },
+ {
+  "id": "climatempo_natal2026",
+  "area": "clima",
+  "tema": "previsao_natal",
+  "fato": "Previsão da Climatempo (15/12/2026) para o Natal no estado de SP: em 24 e 25/12, sol, calor acima de 30 °C em quase todo o estado e pancadas de chuva à tarde e à noite; as nuvens podem provocar raios e ventos fortes, com rajadas em torno de 70 km/h.",
+  "fonte": "Climatempo, Josélia Pegorim, 15/12/2026",
+  "url": "https://www.climatempo.com.br/noticia/sudeste/natal-2026-em-sp-previsao-do-tempo-de-24-a-27-de-dezembro",
+  "conf": "B",
+  "verificado": "2026-12-19"
+ },
+ {
+  "id": "intelbras_condominio_viagem",
+  "area": "condominio",
+  "tema": "condominio_fim_de_ano",
+  "fato": "Blog da Intelbras sobre segurança de condomínio no fim de ano (30/11/2021): moradores que viajam devem avisar o síndico, o porteiro e os vizinhos próximos com antecedência; o condomínio deve ter controle de acesso de pessoas e veículos bem estruturado, regras de recebimento de entregas e câmeras de segurança.",
+  "fonte": "Intelbras, blog, 30/11/2021",
+  "url": "https://www.intelbras.com/pt-br/blog/condominio-fim-de-ano-seguranca",
+  "conf": "B",
+  "verificado": "2026-12-19"
  }
 ]
