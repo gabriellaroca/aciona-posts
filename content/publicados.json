@@ -1981,5 +1981,20 @@
   "data": "2026-12-19",
   "hora": "19:12",
   "media_id": "18063041945571736"
+ },
+ {
+  "id": "s49_dom_m",
+  "tipo": "stories",
+  "fila": "stories_manha",
+  "quadro": "Domingo em casa",
+  "tema": "buzinou_quem_levanta_da_mesa",
+  "ideia": "Natal é casa cheia: tio, avó e primo chegando de carro um atrás do outro, e alguém levantando da ceia a cada buzina pra abrir o portão. Com motor instalado pela aciona, quem abre é o controle e ninguém sai da mesa.",
+  "gancho": "Buzinou de novo. Quem levanta da mesa?",
+  "cta": null,
+  "fatos": [],
+  "estrutura": "statement",
+  "data": "2026-12-20",
+  "hora": "08:21",
+  "media_id": "18124117151321439"
  }
 ]
