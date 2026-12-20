@@ -1996,5 +1996,20 @@
   "data": "2026-12-20",
   "hora": "08:21",
   "media_id": "18124117151321439"
+ },
+ {
+  "id": "s49_dom_t",
+  "tipo": "stories",
+  "fila": "stories_tarde",
+  "quadro": "Domingo em casa",
+  "tema": "enquete_quem_abre_pra_visita_natal",
+  "ideia": "Natal é casa cheia: tio, avó e primo chegando de carro um atrás do outro, e alguém levantando da ceia a cada buzina pra abrir o portão. Com motor instalado pela aciona, quem abre é o controle e ninguém sai da mesa.",
+  "gancho": "Ceia servida. Visita buzinando. Quem vai?",
+  "cta": null,
+  "fatos": [],
+  "estrutura": "poll",
+  "data": "2026-12-20",
+  "hora": "17:51",
+  "media_id": "17900010999653730"
  }
 ]
