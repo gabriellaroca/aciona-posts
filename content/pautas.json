@@ -4528,23 +4528,22 @@
    "stories_manha": {
     "id": "s49_seg_m",
     "tema": "graxa_no_portao_manual_diz_nao",
-    "gancho": "Graxa no portão? O manual diz não.",
+    "gancho": "Larga essa lata de graxa.",
     "fatos": [
      "nice_sem_graxa"
     ],
     "spec": {
      "layout": "statement",
-     "theme": "white",
+     "theme": "dark",
      "tag": "SEGUNDA SEM SUSTO",
-     "size": 130,
+     "size": 122,
      "lines": [
-      "Graxa no portão?"
+      "Larga essa"
      ],
      "accent": [
-      "O manual",
-      "diz não."
+      "lata de graxa."
      ],
-     "sub": "Parece cuidado, mas o manual da Nice proíbe óleo e graxa na cremalheira e na engrenagem. Portão pesado ou barulhento? Chama a manutenção da aciona: (16) 99634-1354",
+     "sub": "No portão deslizante, o manual da Nice proíbe graxa na cremalheira. Sábado livre e mão limpa: a manutenção é com a aciona. Chama no WhatsApp (16) 99634-1354",
      "fonte": "manual de instalação Nice",
      "format": "story"
     }
