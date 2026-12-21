@@ -2011,5 +2011,22 @@
   "data": "2026-12-20",
   "hora": "17:51",
   "media_id": "17900010999653730"
+ },
+ {
+  "id": "s49_seg_m",
+  "tipo": "stories",
+  "fila": "stories_manha",
+  "quadro": "Segunda sem susto",
+  "tema": "graxa_no_portao_manual_diz_nao",
+  "ideia": "A previsão do Natal no estado tem calor, pancadas à tarde e à noite e raios. O pico de energia do raio corre pelo fio e queima a placa do motor, e para-raios não protege aparelho. A aciona instala protetor contra surtos junto com o motor, e a manutenção certa evita portão travado com a família chegando.",
+  "gancho": "Larga essa lata de graxa.",
+  "cta": null,
+  "fatos": [
+   "nice_sem_graxa"
+  ],
+  "estrutura": "statement",
+  "data": "2026-12-21",
+  "hora": "08:21",
+  "media_id": "17956077306345731"
  }
 ]
