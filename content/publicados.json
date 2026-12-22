@@ -2028,5 +2028,20 @@
   "data": "2026-12-21",
   "hora": "08:21",
   "media_id": "17956077306345731"
+ },
+ {
+  "id": "s49_ter_m",
+  "tipo": "stories",
+  "fila": "stories_manha",
+  "quadro": "Tecnologia no portão",
+  "tema": "visita_no_portao_voce_no_mercado",
+  "ideia": "No feriado ninguém fica parado em casa: com o módulo Wi-Fi opcional você abre o portão pelo celular pra visita que chegou antes de você, e com a câmera no app você vê a garagem de onde estiver. O ganho é não voltar correndo.",
+  "gancho": "Visita no portão. Você no mercado.",
+  "cta": null,
+  "fatos": [],
+  "estrutura": "statement",
+  "data": "2026-12-22",
+  "hora": "08:22",
+  "media_id": "18110366129208702"
  }
 ]
