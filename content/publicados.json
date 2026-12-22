@@ -2043,5 +2043,20 @@
   "data": "2026-12-22",
   "hora": "08:22",
   "media_id": "18110366129208702"
+ },
+ {
+  "id": "s49_ter_t",
+  "tipo": "stories",
+  "fila": "stories_tarde",
+  "quadro": "Tecnologia no portão",
+  "tema": "enquete_confere_camera_fora_de_casa",
+  "ideia": "No feriado ninguém fica parado em casa: com o módulo Wi-Fi opcional você abre o portão pelo celular pra visita que chegou antes de você, e com a câmera no app você vê a garagem de onde estiver. O ganho é não voltar correndo.",
+  "gancho": "Saiu de casa. Você confere a câmera?",
+  "cta": null,
+  "fatos": [],
+  "estrutura": "poll",
+  "data": "2026-12-22",
+  "hora": "17:51",
+  "media_id": "18368547604216562"
  }
 ]
