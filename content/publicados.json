@@ -2058,5 +2058,20 @@
   "data": "2026-12-22",
   "hora": "17:51",
   "media_id": "18368547604216562"
+ },
+ {
+  "id": "s49_qua_m",
+  "tipo": "stories",
+  "fila": "stories_manha",
+  "quadro": "Por dentro da aciona",
+  "tema": "foto_fio_protegido_nao_vira_conserto",
+  "ideia": "Bastidor do padrão aciona com foto real: o que fica escondido na instalação e decide se o cliente vai chamar técnico de novo. Cabo PP com proteção externa, motor PPA instalado como o manual manda (garantia de 1 ano da PPA mantida) e acabamento sem improviso. Vira lista para conferir na hora de orçar.",
+  "gancho": "Fio protegido não vira conserto.",
+  "cta": null,
+  "fatos": [],
+  "estrutura": "photo",
+  "data": "2026-12-23",
+  "hora": "08:21",
+  "media_id": "18147244081620844"
  }
 ]
