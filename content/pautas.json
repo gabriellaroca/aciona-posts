@@ -4755,23 +4755,23 @@
     "id": "s49_qua_c",
     "tema": "carrossel_o_que_ninguem_ve_na_instalacao",
     "ideia": "Carrossel com foto real da instalação: três detalhes que o cliente não vê e que decidem quanto o motor dura (cabo protegido, padrão do fabricante com garantia mantida, motor firme e acabamento limpo), fechando com a lista para conferir ao orçar.",
-    "gancho": "O que ninguém vê decide quanto dura.",
+    "gancho": "Portão parado com você na rua?",
     "fatos": [],
     "cta": {
      "tipo": "salvar",
      "texto": "Salva e confere essa lista na hora de orçar o seu motor"
     },
-    "legenda": "O que ninguém vê na instalação do motor é o que decide se você vai chamar técnico de novo.\n\nNa aciona, o fio do motor vai em cabo PP com proteção externa, protegido do sol e da chuva. O motor é PPA, instalado do jeito que o manual do fabricante manda, e por isso a garantia de 1 ano da PPA continua valendo.\n\nResultado: você aperta o controle e esquece que tem motor. Sem fio solto, sem improviso, sem conserto cedo.\n\nSalva e confere essa lista na hora de orçar o seu motor. Quer assim no seu portão? Chama a gente.\n\nWhatsApp: (16) 99634-1354\n\n#motordeportao #instalacaodemotor #ppa #guariba",
+    "legenda": "Portão parado e você esperando na rua? O que evita isso fica escondido na instalação.\n\nNa aciona, o fio do motor vai em cabo PP com proteção externa, protegido do sol e da chuva. O motor é PPA, instalado do jeito que o manual do fabricante manda, e por isso a garantia de 1 ano da PPA continua valendo.\n\nResultado: você aperta o controle e esquece que tem motor. Sem fio solto, sem improviso, sem conserto cedo.\n\nSalva e confere essa lista na hora de orçar o seu motor. Quer assim no seu portão? Chama a gente.\n\nWhatsApp: (16) 99634-1354\n\n#motordeportao #instalacaodemotor #ppa #guariba",
     "slides": [
      {
       "layout": "photo",
       "theme": "dark",
-      "img": "fotos/prontas/motor_duplo_lado_a_4x5.jpg",
+      "img": "fotos/prontas/motor_duplo_lado_b_4x5.jpg",
       "ph": 0.64,
       "size": 70,
-      "title": "O que ninguém vê",
-      "accent": "decide quanto dura.",
-      "sub": "3 detalhes da instalação da aciona.",
+      "title": "Portão parado",
+      "accent": "com você na rua?",
+      "sub": "O que evita isso fica escondido na instalação. 3 detalhes da aciona.",
       "format": "4x5"
      },
      {
@@ -4802,7 +4802,7 @@
      {
       "layout": "photo",
       "theme": "dark",
-      "img": "fotos/prontas/motor_duplo_lado_b_4x5.jpg",
+      "img": "fotos/prontas/motor_duplo_lado_b_story.jpg",
       "ph": 0.64,
       "size": 66,
       "title": "Detalhe 3: motor firme,",
