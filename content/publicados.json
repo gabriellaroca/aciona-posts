@@ -2073,5 +2073,23 @@
   "data": "2026-12-23",
   "hora": "08:21",
   "media_id": "18147244081620844"
+ },
+ {
+  "id": "s49_qua_c",
+  "tipo": "carrosseis",
+  "fila": "posts",
+  "quadro": "Por dentro da aciona",
+  "tema": "carrossel_o_que_ninguem_ve_na_instalacao",
+  "ideia": "Carrossel com foto real da instalação: três detalhes que o cliente não vê e que decidem quanto o motor dura (cabo protegido, padrão do fabricante com garantia mantida, motor firme e acabamento limpo), fechando com a lista para conferir ao orçar.",
+  "gancho": "Portão parado com você na rua?",
+  "cta": {
+   "tipo": "salvar",
+   "texto": "Salva e confere essa lista na hora de orçar o seu motor"
+  },
+  "fatos": [],
+  "estrutura": "photo>compare>statement>photo>checklist>cta",
+  "data": "2026-12-23",
+  "hora": "19:12",
+  "media_id": "18115170155191406"
  }
 ]
