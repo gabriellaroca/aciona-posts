@@ -4905,7 +4905,7 @@
    "stories_tarde": {
     "id": "s49_qui_t",
     "tema": "enquete_avisa_portaria_antes_de_viajar",
-    "gancho": "Vai viajar? Você avisa a portaria?",
+    "gancho": "Vai viajar? Avisa a portaria?",
     "fatos": [
      "intelbras_condominio_viagem"
     ],
@@ -4913,13 +4913,14 @@
      "layout": "poll",
      "theme": "light",
      "tag": "CONDOMÍNIO",
-     "title": "Vai viajar no feriado. Você avisa a portaria?",
+     "title": "Vai viajar no feriado?",
      "o1": "Aviso sempre",
      "o2": "Nunca lembrei",
-     "sub": "Quem viaja deve avisar síndico, porteiro e vizinhos. E câmera na entrada ajuda a portaria a ver quem chega: a aciona instala.",
+     "sub": "Portaria avisada e câmera na entrada: você viaja com a cabeça tranquila. A câmera, a aciona instala.",
      "fonte": "Intelbras",
      "format": "story",
-     "size": 80
+     "size": 92,
+     "accent": "Avisa a portaria?"
     }
    }
   }
