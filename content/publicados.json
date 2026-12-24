@@ -2091,5 +2091,22 @@
   "data": "2026-12-23",
   "hora": "19:12",
   "media_id": "18115170155191406"
+ },
+ {
+  "id": "s49_qui_t",
+  "tipo": "stories",
+  "fila": "stories_tarde",
+  "quadro": "Segurança em casa",
+  "tema": "enquete_avisa_portaria_antes_de_viajar",
+  "ideia": "Para síndicos e moradores: na noite de Natal a visita chega e o interfone não toca, ou chia e ninguém entende. Testar interfone e videoporteiro antes da festa evita gente presa no portão, e a aciona conserta e instala. Quem viaja avisa síndico, porteiro e vizinhos.",
+  "gancho": "Vai viajar? Avisa a portaria?",
+  "cta": null,
+  "fatos": [
+   "intelbras_condominio_viagem"
+  ],
+  "estrutura": "poll",
+  "data": "2026-12-24",
+  "hora": "17:51",
+  "media_id": "18152295118500040"
  }
 ]
