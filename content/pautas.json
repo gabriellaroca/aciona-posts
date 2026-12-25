@@ -4935,19 +4935,23 @@
   "itens": {
    "stories_manha": {
     "id": "s49_sex_m",
-    "tema": "enquete_presente_que_usa_todo_dia",
-    "gancho": "Presente de Natal que você usa todo dia?",
+    "tema": "presente_de_natal_pai_sem_descer_do_carro",
+    "gancho": "Dê de presente: pai sem descer.",
     "fatos": [],
     "spec": {
-     "layout": "poll",
-     "theme": "orange",
-     "tag": "SEXTOU DE NATAL",
-     "title": "Presente que você usa todo dia:",
-     "o1": "Controle do portão",
-     "o2": "Meia, de novo",
-     "sub": "Se a sua foi a meia, a aciona dá um jeito no portão. (16) 99634-1354",
-     "format": "story",
-     "size": 88
+     "layout": "statement",
+     "theme": "dark",
+     "tag": "PRESENTE DE NATAL",
+     "size": 120,
+     "lines": [
+      "Presente pro pai:"
+     ],
+     "accent": [
+      "não descer do",
+      "carro na chuva."
+     ],
+     "sub": "Motor no portão dos seus pais: chegou, o portão abre, ninguém molha o Natal. Manda a foto do portão deles que a gente diz se recebe motor. (16) 99634-1354",
+     "format": "story"
     }
    },
    "stories_tarde": {
