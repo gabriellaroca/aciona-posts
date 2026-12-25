@@ -5044,7 +5044,7 @@
           {
             "spec": {
               "layout": "cta",
-              "theme": "orange",
+              "theme": "dark",
               "lines": [
                 "Divide com"
               ],
