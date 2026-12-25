@@ -1,7 +1,7 @@
-Aprendizados do Instagram @aciona.portoes. Gerado por tools/desempenho.mjs em 2026-12-23 com 60 publicações do feed. Leia antes de planejar.
+Aprendizados do Instagram @aciona.portoes. Gerado por tools/desempenho.mjs em 2026-12-25 com 61 publicações do feed. Leia antes de planejar.
 
 ## Conclusões
-- Posts com foto real tiveram alcance médio 1.9x o dos posts só com arte (6 contra 54 posts).
+- Posts com foto real tiveram alcance médio 1.8x o dos posts só com arte (7 contra 54 posts).
 - Reels: 76% pulam nos 3 primeiros segundos e o tempo médio assistido é 7.2 s. Meta: pulos abaixo de 50%.
 - Formato com maior alcance médio: reel (16.0).
 
@@ -23,7 +23,7 @@ Aprendizados do Instagram @aciona.portoes. Gerado por tools/desempenho.mjs em 20
 | Grupo | Posts | Alcance médio | Interação por alcance |
 |---|---|---|---|
 | reel | 9 | 16.0 | 3.2% |
-| carrossel | 33 | 14.0 | 15.4% |
+| carrossel | 34 | 13.9 | 15.5% |
 | imagem | 18 | 11.4 | 20.8% |
 
 ### Por quadro
@@ -34,7 +34,7 @@ Aprendizados do Instagram @aciona.portoes. Gerado por tools/desempenho.mjs em 20
 | Segunda sem susto | 5 | 15.0 | 6.3% |
 | Sextou com quiz | 4 | 14.5 | 1.0% |
 | Domingo leve | 4 | 12.8 | 12.5% |
-| Por dentro da aciona | 2 | 11.0 | 5.6% |
+| Por dentro da aciona | 3 | 11.0 | 9.8% |
 | Escolha certa | 7 | 9.9 | 7.0% |
 | Por dentro do portão | 3 | 9.3 | 2.8% |
 | Segurança em casa | 4 | 8.0 | 0.0% |
@@ -44,7 +44,7 @@ Aprendizados do Instagram @aciona.portoes. Gerado por tools/desempenho.mjs em 20
 | Grupo | Posts | Alcance médio | Interação por alcance |
 |---|---|---|---|
 | fact | 1 | 56.0 | 17.9% |
-| photo | 5 | 27.2 | 11.4% |
+| photo | 6 | 24.5 | 12.6% |
 | cover | 24 | 12.5 | 18.7% |
 | statement | 16 | 11.9 | 12.2% |
 | ? | 2 | 11.0 | 9.2% |
@@ -60,7 +60,7 @@ Aprendizados do Instagram @aciona.portoes. Gerado por tools/desempenho.mjs em 20
 ### Foto real x só arte
 | Grupo | Posts | Alcance médio | Interação por alcance |
 |---|---|---|---|
-| true | 6 | 24.0 | 9.5% |
+| true | 7 | 22.1 | 10.8% |
 | false | 54 | 12.4 | 15.8% |
 
 ### Reels

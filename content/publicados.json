@@ -2108,5 +2108,20 @@
   "data": "2026-12-24",
   "hora": "17:51",
   "media_id": "18152295118500040"
+ },
+ {
+  "id": "s49_sex_m",
+  "tipo": "stories",
+  "fila": "stories_manha",
+  "quadro": "Sextou",
+  "tema": "presente_de_natal_pai_sem_descer_do_carro",
+  "ideia": "Natal em tom leve: o presente que a família usa todo dia é o pai e a mãe nunca mais descerem do carro pra abrir o portão. Reel de identificação que leva a automatizar o portão dos pais com a aciona e pede pra dividir o presente com os irmãos.",
+  "gancho": "Dê de presente: pai sem descer.",
+  "cta": null,
+  "fatos": [],
+  "estrutura": "statement",
+  "data": "2026-12-25",
+  "hora": "08:22",
+  "media_id": "18117014891266839"
  }
 ]
