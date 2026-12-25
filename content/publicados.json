@@ -2123,5 +2123,20 @@
   "data": "2026-12-25",
   "hora": "08:22",
   "media_id": "18117014891266839"
+ },
+ {
+  "id": "s49_sex_t",
+  "tipo": "stories",
+  "fila": "stories_tarde",
+  "quadro": "Sextou",
+  "tema": "enquete_natal_quem_corre_pro_portao",
+  "ideia": "Natal em tom leve: o presente que a família usa todo dia é o pai e a mãe nunca mais descerem do carro pra abrir o portão. Reel de identificação que leva a automatizar o portão dos pais com a aciona e pede pra dividir o presente com os irmãos.",
+  "gancho": "Visita chegando: quem corre pro portão?",
+  "cta": null,
+  "fatos": [],
+  "estrutura": "poll",
+  "data": "2026-12-25",
+  "hora": "17:51",
+  "media_id": "17893977039479625"
  }
 ]
