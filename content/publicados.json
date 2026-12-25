@@ -2138,5 +2138,23 @@
   "data": "2026-12-25",
   "hora": "17:51",
   "media_id": "17893977039479625"
+ },
+ {
+  "id": "s49_sex_r",
+  "tipo": "reels",
+  "fila": "posts",
+  "quadro": "Sextou",
+  "tema": "reel_pai_ainda_desce_pra_abrir",
+  "ideia": "Reel de Natal só com texto forte no primeiro quadro: o pai que desce, abre, volta pro carro e desce de novo pra fechar, todo dia. O presente é um controle no bolso; a aciona automatiza o portão que os pais já têm.",
+  "gancho": "Seu pai ainda desce pra abrir o portão?",
+  "cta": {
+   "tipo": "compartilhar",
+   "texto": "Manda pro seu irmão e dividam o presente dos pais"
+  },
+  "fatos": [],
+  "estrutura": "statement>statement>statement>statement>cta|video",
+  "data": "2026-12-25",
+  "hora": "19:13",
+  "media_id": "18137601199907435"
  }
 ]
