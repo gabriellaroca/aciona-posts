@@ -2171,5 +2171,22 @@
   "data": "2026-12-26",
   "hora": "08:21",
   "media_id": "17923465236554370"
+ },
+ {
+  "id": "s49_sab_t",
+  "tipo": "stories",
+  "fila": "stories_tarde",
+  "quadro": "Escolha certa",
+  "tema": "foto_portao_de_sempre_agora_com_motor",
+  "ideia": "Objeção que trava muita gente: achar que precisa trocar o portão pra ter motor. A aciona olha o portão que a pessoa já tem e diz se ele recebe motor; basta mandar a foto. A promoção de dezembro fecha a tarde como bônus para quem fecha ainda este mês.",
+  "gancho": "Portão antigo, motor novo.",
+  "cta": null,
+  "fatos": [
+   "promo_dps_dez2026"
+  ],
+  "estrutura": "photo",
+  "data": "2026-12-26",
+  "hora": "17:51",
+  "media_id": "17881623009583309"
  }
 ]
