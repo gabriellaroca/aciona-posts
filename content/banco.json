@@ -564,5 +564,15 @@
   "url": "https://www.intelbras.com/pt-br/blog/condominio-fim-de-ano-seguranca",
   "conf": "B",
   "verificado": "2026-12-19"
+ },
+ {
+  "id": "defesacivil_verao2026",
+  "area": "clima",
+  "tema": "previsao_verao",
+  "fato": "Defesa Civil do Estado de SP (previsão divulgada em 20/12/2026): o verão 2026/2027 deve ser mais quente e com chuvas mais intensas que a média histórica do estado, com pancadas de moderada a forte intensidade que podem vir com descargas elétricas, rajadas de vento e granizo, e períodos prolongados de calor intenso, especialmente no interior.",
+  "fonte": "Defesa Civil SP, via Agência Brasil (O Povo, 21/12/2026)",
+  "url": "https://www.opovo.com.br/noticias/brasil/2026/12/21/amp/sp-tera-verao-mais-quente-e-chuvoso-que-a-media-historica.html",
+  "conf": "B",
+  "verificado": "2026-12-26"
  }
 ]

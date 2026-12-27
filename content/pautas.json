@@ -5114,5 +5114,656 @@
     "recap": true
    }
   }
+ },
+ {
+  "id": "s50-dom",
+  "data": "2026-12-27",
+  "dia": 0,
+  "quadro": "Domingo em casa",
+  "tema": "filho_chegando_tarde_ninguem_espera_acordado",
+  "ideia": "Domingo à noite o filho sai e vai voltar tarde, e alguém fica acordado no sofá só pra descer e abrir o portão. Com motor instalado pela aciona e um controle pra cada um da casa, ele entra sozinho e a família dorme.",
+  "itens": {
+   "stories_manha": {
+    "id": "s50_dom_m",
+    "tema": "esperando_filho_acordado_pra_abrir",
+    "gancho": "Acordado só pra abrir o portão?",
+    "fatos": [],
+    "spec": {
+     "layout": "statement",
+     "theme": "dark",
+     "tag": "DOMINGO EM CASA",
+     "size": 122,
+     "lines": [
+      "Acordado"
+     ],
+     "accent": [
+      "só pra abrir",
+      "o portão?"
+     ],
+     "sub": "Filho chegando tarde e você no sofá esperando. Com motor, ele tem o controle dele e entra sozinho. A aciona instala: (16) 99634-1354",
+     "format": "story"
+    }
+   },
+   "stories_tarde": {
+    "id": "s50_dom_t",
+    "tema": "enquete_filho_tarde_quem_abre",
+    "gancho": "Filho chegando tarde. Quem abre?",
+    "fatos": [],
+    "spec": {
+     "layout": "poll",
+     "theme": "white",
+     "tag": "RESPONDE AÍ",
+     "title": "Filho chegando tarde.",
+     "accent": "Quem abre o portão?",
+     "o1": "Eu, esperando acordado",
+     "o2": "Ele, com o controle",
+     "sub": "Se é você, a aciona resolve: motor no portão que você já tem e um controle pra cada um da casa.",
+     "format": "story",
+     "size": 88
+    }
+   },
+   "posts": {
+    "id": "s50_dom_r",
+    "tema": "reel_filho_de_madrugada_voce_no_sofa",
+    "ideia": "Reel com foto real de portão no primeiro quadro: o filho vai chegar de madrugada e alguém espera acordado no sofá só pra abrir o portão. Com motor PPA instalado pela aciona e um controle cadastrado pra cada um da casa, ele entra sozinho e todo mundo dorme. Chamada para mandar a foto do portão.",
+    "gancho": "Filho na rua. Você no sofá.",
+    "fatos": [],
+    "cta": {
+     "tipo": "whatsapp",
+     "texto": "Manda a foto do seu portão no WhatsApp e a gente diz qual motor serve"
+    },
+    "legenda": "Filho na rua, e você no sofá esperando só pra abrir o portão.\n\nUma da manhã, duas, o celular na mão, o olho fechando. Tudo pra descer, abrir, esperar o carro entrar e fechar de novo.\n\nCom motor, ele tem o controle dele. Aperta ainda na rua, entra e fecha. A aciona instala motor PPA no portão que você já tem e cadastra um controle pra cada um da casa.\n\nManda a foto do seu portão no WhatsApp que a gente diz qual motor serve. E vai dormir.\n\nWhatsApp: (16) 99634-1354\n\n#motordeportao #portaoautomatico #guariba #familia",
+    "cenas": [
+     {
+      "spec": {
+       "layout": "photo",
+       "theme": "dark",
+       "img": "fotos/prontas/motor_jetflex_instalado_story.jpg",
+       "ph": 0.55,
+       "size": 124,
+       "title": "Filho na rua.",
+       "accent": "Você no sofá."
+      },
+      "fala": "Seu filho vai chegar de madrugada."
+     },
+     {
+      "spec": {
+       "layout": "statement",
+       "theme": "light",
+       "tag": "A CENA",
+       "lines": [
+        "Acordado"
+       ],
+       "accent": [
+        "só pra abrir",
+        "o portão."
+       ]
+      },
+      "fala": "E você fica acordado no sofá, só pra descer e abrir o portão."
+     },
+     {
+      "spec": {
+       "layout": "statement",
+       "theme": "white",
+       "tag": "COM MOTOR",
+       "lines": [
+        "O controle"
+       ],
+       "accent": [
+        "é dele."
+       ]
+      },
+      "fala": "Com motor, ele tem o controle dele. Aperta na rua, entra e fecha."
+     },
+     {
+      "spec": {
+       "layout": "photo",
+       "theme": "dark",
+       "img": "fotos/prontas/motor_duplo_lado_b_story.jpg",
+       "ph": 0.5,
+       "size": 84,
+       "title": "Um controle",
+       "accent": "pra cada um."
+      },
+      "fala": "A aciona instala motor PPA no portão que você já tem, com um controle pra cada um da casa."
+     },
+     {
+      "spec": {
+       "layout": "cta",
+       "theme": "orange",
+       "lines": [
+        "E você"
+       ],
+       "accent": [
+        "vai dormir."
+       ]
+      },
+      "fala": "Manda a foto do seu portão no WhatsApp. E vai dormir."
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "s50-seg",
+  "data": "2026-12-28",
+  "dia": 1,
+  "quadro": "Segunda sem susto",
+  "tema": "verao_mais_chuvoso_motor_revisado",
+  "ideia": "A Defesa Civil de SP prevê um verão mais quente e com chuva mais intensa que a média, com raios e rajadas. Portão que já range ou trava é o primeiro a parar no temporal: revisar agora com a aciona custa menos dor de cabeça do que chamar técnico com o portão aberto na chuva.",
+  "itens": {
+   "stories_manha": {
+    "id": "s50_seg_m",
+    "tema": "defesa_civil_verao_acima_da_media",
+    "gancho": "Verão vem com mais temporal.",
+    "fatos": [
+     "defesacivil_verao2026"
+    ],
+    "spec": {
+     "layout": "photo",
+     "theme": "dark",
+     "img": "fotos/prontas/motor_jetflex_instalado_story.jpg",
+     "ph": 0.62,
+     "format": "story",
+     "size": 76,
+     "title": "Verão vem com",
+     "accent": "mais temporal.",
+     "sub": "A Defesa Civil prevê chuva mais intensa que a média, com raios. Portão revisado não te deixa na rua. Revisão com a aciona: (16) 99634-1354",
+     "fonte": "Defesa Civil SP, 20/12/2026"
+    }
+   },
+   "stories_tarde": {
+    "id": "s50_seg_t",
+    "tema": "enquete_portao_ja_travou_em_temporal",
+    "gancho": "Seu portão já travou em temporal?",
+    "fatos": [],
+    "spec": {
+     "layout": "poll",
+     "theme": "dark",
+     "tag": "SEGUNDA SEM SUSTO",
+     "title": "Seu portão já travou em temporal?",
+     "o1": "Já, foi um sufoco",
+     "o2": "Nunca travou",
+     "sub": "Se já travou, ele avisou antes: barulho, tranco, portão lento. A aciona faz o reparo e deixa ele pronto pro verão.",
+     "format": "story",
+     "size": 84
+    }
+   }
+  }
+ },
+ {
+  "id": "s50-ter",
+  "data": "2026-12-29",
+  "dia": 2,
+  "quadro": "Tecnologia no portão",
+  "tema": "ferias_de_olho_na_casa_pelo_celular",
+  "ideia": "Férias tiram a família de casa, e a cabeça fica no portão. Com câmera instalada pela aciona e o app no celular, você confere a garagem ao vivo de onde estiver, em vez de ligar pro vizinho. O ganho é viajar sem aquela pulga atrás da orelha.",
+  "itens": {
+   "stories_manha": {
+    "id": "s50_ter_m",
+    "tema": "na_praia_de_olho_na_garagem",
+    "gancho": "Na praia, de olho na garagem.",
+    "fatos": [],
+    "spec": {
+     "layout": "statement",
+     "theme": "dark",
+     "tag": "TECNOLOGIA NO PORTÃO",
+     "size": 124,
+     "lines": [
+      "Na praia,"
+     ],
+     "accent": [
+      "de olho na",
+      "garagem."
+     ],
+     "sub": "Câmera instalada pela aciona fica no app do seu celular. Você vê a casa ao vivo de onde estiver. (16) 99634-1354",
+     "format": "story"
+    }
+   },
+   "stories_tarde": {
+    "id": "s50_ter_t",
+    "tema": "mito_raio_so_queima_se_cair_em_cima",
+    "gancho": "Raio só queima se cair em cima?",
+    "fatos": [
+     "promo_dps_dez2026",
+     "se_dps_surto"
+    ],
+    "recap": true,
+    "spec": {
+     "layout": "myth",
+     "theme": "white",
+     "label": "MITO",
+     "title": "Raio só queima o motor se cair em cima da casa.",
+     "body": "O surto vem pela rede elétrica e chega na placa do motor. Quem segura é o protetor contra surtos. Motor instalado pela aciona até 31/12 leva o protetor grátis.",
+     "fonte": "aciona",
+     "format": "story"
+    }
+   },
+   "posts": {
+    "id": "s50_ter_c",
+    "tema": "carrossel_viajou_quem_olha_sua_casa",
+    "ideia": "Carrossel de férias: quem viaja passa o tempo pensando na casa. Mostra a diferença entre ligar pro vizinho pra saber se está tudo bem e abrir o app da câmera instalada pela aciona, e o que a pessoa ganha: ver a garagem ao vivo, conferir quem passou e viajar tranquila.",
+    "gancho": "Viajou e a cabeça ficou em casa?",
+    "fatos": [],
+    "cta": {
+     "tipo": "comentar",
+     "texto": "Comenta onde você vai passar a virada: praia, sítio ou em casa"
+    },
+    "legenda": "Viajou e a cabeça ficou no portão de casa? Dá pra resolver isso pelo celular.\n\nSem câmera, o jeito é ligar pro vizinho e torcer pra ele ter passado na frente. Com câmera instalada pela aciona, você abre o app e vê a garagem ao vivo, de onde estiver.\n\nA gente instala a câmera e deixa o app pronto no seu celular. Você viaja e aproveita.\n\nE você, vai passar a virada onde? Comenta aí: praia, sítio ou em casa.\n\nWhatsApp: (16) 99634-1354\n\n#cameradeseguranca #segurancaresidencial #guariba #ferias",
+    "slides": [
+     {
+      "layout": "statement",
+      "theme": "dark",
+      "tag": "FÉRIAS",
+      "size": 116,
+      "lines": [
+       "Viajou e a"
+      ],
+      "accent": [
+       "cabeça ficou",
+       "em casa?"
+      ],
+      "format": "4x5"
+     },
+     {
+      "layout": "compare",
+      "theme": "light",
+      "title": "Bateu a dúvida na viagem",
+      "aT": "Sem câmera",
+      "aB": "Liga pro vizinho e torce pra ele ter passado na frente.",
+      "bT": "Com câmera aciona",
+      "bB": "Abre o app e vê a garagem ao vivo.",
+      "format": "4x5"
+     },
+     {
+      "layout": "checklist",
+      "theme": "white",
+      "title": "No app,",
+      "accent": "de onde estiver:",
+      "items": [
+       "Ver o portão ao vivo",
+       "Rever a gravação do dia",
+       "Conferir se a entrega chegou",
+       "Dormir tranquilo no hotel"
+      ],
+      "format": "4x5"
+     },
+     {
+      "layout": "statement",
+      "theme": "light",
+      "tag": "PADRÃO ACIONA",
+      "lines": [
+       "A gente instala"
+      ],
+      "accent": [
+       "e deixa no",
+       "seu celular."
+      ],
+      "sub": "Câmera no lugar certo e app pronto. Você só abre e olha.",
+      "format": "4x5"
+     },
+     {
+      "layout": "cta",
+      "theme": "orange",
+      "lines": [
+       "Viaja e"
+      ],
+      "accent": [
+       "aproveita."
+      ],
+      "format": "4x5"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "s50-qua",
+  "data": "2026-12-30",
+  "dia": 3,
+  "quadro": "Por dentro da aciona",
+  "tema": "o_que_vem_junto_na_instalacao_aciona",
+  "ideia": "Bastidor do que vem na instalação da aciona e o que cada coisa evita: motor PPA instalado no padrão do fabricante (garantia de 1 ano da PPA mantida), cabo PP com proteção externa e acabamento sem fio solto. O cliente não paga duas vezes pelo mesmo portão.",
+  "itens": {
+   "stories_manha": {
+    "id": "s50_qua_m",
+    "tema": "foto_detalhe_cabo_sem_gambiarra",
+    "gancho": "Aqui não tem gambiarra.",
+    "fatos": [],
+    "spec": {
+     "layout": "photo",
+     "theme": "dark",
+     "img": "fotos/prontas/motor_duplo_lado_a_story.jpg",
+     "ph": 0.62,
+     "format": "story",
+     "size": 84,
+     "title": "Aqui não tem",
+     "accent": "gambiarra.",
+     "sub": "Bastidor da aciona: motor firme no portão, fio preso e protegido, nada pendurado. É o que faz você esquecer que tem motor. (16) 99634-1354"
+    }
+   },
+   "stories_tarde": {
+    "id": "s50_qua_t",
+    "tema": "video_tres_coisas_da_instalacao_aciona",
+    "gancho": "Três coisas que vêm na aciona.",
+    "fatos": [],
+    "cenas": [
+     {
+      "spec": {
+       "layout": "statement",
+       "theme": "dark",
+       "tag": "POR DENTRO DA ACIONA",
+       "size": 130,
+       "lines": [
+        "Três coisas"
+       ],
+       "accent": [
+        "que vêm",
+        "junto."
+       ]
+      },
+      "fala": "Três coisas que vêm em toda instalação da aciona."
+     },
+     {
+      "spec": {
+       "layout": "statement",
+       "theme": "light",
+       "size": 110,
+       "lines": [
+        "Motor PPA"
+       ],
+       "accent": [
+        "no padrão",
+        "do fabricante."
+       ],
+       "sub": "Você mantém a garantia de 1 ano da PPA.",
+       "fonte": "PPA"
+      },
+      "fala": "Motor PPA, do jeito que o fabricante manda. A garantia continua."
+     },
+     {
+      "spec": {
+       "layout": "statement",
+       "theme": "white",
+       "size": 110,
+       "lines": [
+        "Cabo"
+       ],
+       "accent": [
+        "com proteção",
+        "externa."
+       ],
+       "sub": "Sol e chuva não chegam no fio."
+      },
+      "fala": "Cabo com proteção externa, pra sol e chuva não chegarem no fio."
+     },
+     {
+      "spec": {
+       "layout": "statement",
+       "theme": "dark",
+       "size": 110,
+       "lines": [
+        "Nada"
+       ],
+       "accent": [
+        "pendurado."
+       ],
+       "sub": "Quer assim no seu portão? (16) 99634-1354"
+      },
+      "fala": "E nada pendurado. Quer assim? Chama a aciona."
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "s50-qui",
+  "data": "2026-12-31",
+  "dia": 4,
+  "quadro": "Segurança em casa",
+  "tema": "portao_do_predio_motor_no_tamanho_certo",
+  "ideia": "Para síndicos: portão de prédio abre e fecha o dia todo, e na virada mais ainda. Motor residencial da PPA é feito para 30 ciclos por hora; o motor predial aguenta uso contínuo e abre 3 m em 7 s. Motor no tamanho errado trabalha no limite. A aciona avalia o uso do portão e indica o motor certo.",
+  "itens": {
+   "stories_manha": {
+    "id": "s50_qui_m",
+    "tema": "virada_portao_abrindo_sem_parar_ultimo_dia",
+    "gancho": "Na virada, o portão não para.",
+    "fatos": [
+     "promo_dps_dez2026"
+    ],
+    "recap": true,
+    "spec": {
+     "layout": "statement",
+     "theme": "dark",
+     "tag": "ÚLTIMO DIA DO ANO",
+     "size": 118,
+     "lines": [
+      "Na virada,"
+     ],
+     "accent": [
+      "o portão",
+      "não para."
+     ],
+     "sub": "Visita chegando e saindo a noite toda. E hoje é o último dia: motor instalado pela aciona leva o protetor contra surtos grátis, economia de até R$ 100. (16) 99634-1354",
+     "fonte": "aciona",
+     "format": "story"
+    }
+   },
+   "stories_tarde": {
+    "id": "s50_qui_t",
+    "tema": "enquete_sindico_portao_aguentou_o_ano",
+    "gancho": "Síndico: o portão aguentou o ano?",
+    "fatos": [],
+    "spec": {
+     "layout": "poll",
+     "theme": "light",
+     "tag": "PARA O SÍNDICO",
+     "title": "Síndico: o portão do prédio aguentou o ano?",
+     "o1": "Quebrou várias vezes",
+     "o2": "Rodou liso",
+     "sub": "Quebrou mais de uma vez? Não é pra ser assim. A aciona avalia o portão e resolve: manutenção, reparo ou motor novo.",
+     "format": "story",
+     "size": 84
+    }
+   },
+   "posts": {
+    "id": "s50_qui_c",
+    "tema": "carrossel_motor_de_casa_no_portao_do_predio",
+    "ideia": "Carrossel para síndico com a conta dos ciclos: motor residencial PPA é especificado para 30 ciclos por hora, o predial aguenta uso contínuo e abre 3 m em 7 s. Portão de prédio com motor de casa vive no limite e quebra. A aciona avalia o uso e indica o motor certo, e a chamada é mandar para o síndico.",
+    "gancho": "Prédio com motor de casa vive no conserto.",
+    "fatos": [
+     "ppa_ciclos_res",
+     "ppa_jetflex_predial"
+    ],
+    "cta": {
+     "tipo": "compartilhar",
+     "texto": "Manda pro síndico do seu prédio antes da próxima reunião"
+    },
+    "legenda": "Prédio com motor de casa vive no conserto. Síndico, confere qual é o seu.\n\nOs motores deslizantes residenciais da PPA são especificados para 30 ciclos por hora. Portão de condomínio abre e fecha o dia inteiro, e o motor predial da PPA foi feito pra isso: uso contínuo e 3 metros abertos em 7 segundos.\n\nMotor no tamanho certo é menos fila na entrada, menos conserto e menos reclamação no grupo do prédio. A aciona avalia o uso do seu portão e indica o motor certo.\n\nManda pro síndico do seu prédio antes da próxima reunião.\n\nWhatsApp: (16) 99634-1354\n\n#sindico #condominio #portaoautomatico #guariba",
+    "slides": [
+     {
+      "layout": "statement",
+      "theme": "dark",
+      "tag": "PARA O SÍNDICO",
+      "size": 104,
+      "lines": [
+       "Prédio com"
+      ],
+      "accent": [
+       "motor de casa",
+       "vive no conserto."
+      ],
+      "format": "4x5"
+     },
+     {
+      "layout": "bignum",
+      "theme": "light",
+      "tag": "A CONTA",
+      "big": "30",
+      "title": "ciclos por hora: é pra isso que o motor residencial da PPA é feito.",
+      "sub": "Ótimo pra uma casa. Pouco pra um prédio inteiro entrando e saindo.",
+      "fonte": "Manuais técnicos PPA DZ Home e DZ Rio",
+      "format": "4x5",
+      "footer": true
+     },
+     {
+      "layout": "compare",
+      "theme": "white",
+      "title": "Portão de condomínio",
+      "aT": "Motor residencial",
+      "aB": "Trabalha no limite o dia todo e quebra cedo.",
+      "bT": "Motor predial PPA",
+      "bB": "Feito pra uso contínuo. Abre 3 m em 7 s.",
+      "fonte": "Ficha técnica PPA DZ Predial Jet Flex",
+      "format": "4x5"
+     },
+     {
+      "layout": "checklist",
+      "theme": "light",
+      "title": "Síndico,",
+      "accent": "confere com a gente:",
+      "items": [
+       "Quantos carros passam por hora",
+       "O peso e o estado do portão",
+       "Se o motor é residencial ou predial",
+       "Quantas vezes quebrou este ano"
+      ],
+      "format": "4x5",
+      "footer": true
+     },
+     {
+      "layout": "cta",
+      "theme": "dark",
+      "lines": [
+       "Manda pro"
+      ],
+      "accent": [
+       "síndico."
+      ],
+      "format": "4x5"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "s50-sex",
+  "data": "2027-01-01",
+  "dia": 5,
+  "quadro": "Sextou",
+  "tema": "meta_2027_que_da_pra_cumprir_ja",
+  "ideia": "Primeiro dia do ano é dia de meta que ninguém cumpre. Quiz leve: entre academia, ler mais e nunca mais descer do carro pra abrir o portão, só uma dá pra cumprir na primeira semana, e a aciona resolve. Identificação e alívio, sem promoção.",
+  "itens": {
+   "stories_manha": {
+    "id": "s50_sex_m",
+    "tema": "ano_novo_mesmo_portao_manual",
+    "gancho": "Ano novo. Mesmo portão manual?",
+    "fatos": [],
+    "spec": {
+     "layout": "statement",
+     "theme": "dark",
+     "tag": "SEXTOU",
+     "size": 124,
+     "lines": [
+      "Ano novo."
+     ],
+     "accent": [
+      "Mesmo portão",
+      "manual?"
+     ],
+     "sub": "Esse ano você não precisa descer do carro pra abrir. A aciona automatiza o portão que você já tem. Manda a foto: (16) 99634-1354",
+     "format": "story"
+    }
+   },
+   "stories_tarde": {
+    "id": "s50_sex_t",
+    "tema": "enquete_o_que_a_casa_ganha_primeiro",
+    "gancho": "O que sua casa ganha primeiro?",
+    "fatos": [],
+    "spec": {
+     "layout": "poll",
+     "theme": "white",
+     "tag": "RESPONDE AÍ",
+     "title": "Esse ano, o que sua casa ganha primeiro?",
+     "o1": "Motor no portão",
+     "o2": "Câmera",
+     "sub": "Qualquer um dos dois, a aciona instala. Manda a foto do portão ou da garagem: (16) 99634-1354",
+     "format": "story",
+     "size": 84
+    }
+   },
+   "posts": {
+    "id": "s50_sex_q",
+    "tema": "quiz_meta_de_ano_novo_que_se_cumpre",
+    "ideia": "Imagem de quiz no primeiro dia do ano: qual meta dá pra cumprir já? Academia todo dia, ler mais, ou nunca mais descer do carro pra abrir o portão. A resposta é a do portão, porque a aciona instala o motor no portão que a pessoa já tem.",
+    "gancho": "Qual meta de ano novo você cumpre já?",
+    "fatos": [],
+    "cta": {
+     "tipo": "comentar",
+     "texto": "Comenta a letra da sua resposta"
+    },
+    "legenda": "Qual meta de ano novo você cumpre já na primeira semana?\n\nAcademia todo dia todo mundo promete. Ler mais também. Agora, nunca mais descer do carro pra abrir o portão dá pra riscar da lista rapidinho.\n\nA aciona instala o motor no portão que você já tem. Você aperta o controle ainda na rua e entra direto, todo dia do ano.\n\nComenta a letra da sua resposta. E se for a C, chama a gente no WhatsApp.\n\nWhatsApp: (16) 99634-1354\n\n#motordeportao #anonovo #guariba #portaoautomatico",
+    "spec": {
+     "layout": "quiz",
+     "theme": "light",
+     "title": "Qual meta de ano novo você cumpre já?",
+     "options": [
+      "Academia todo dia",
+      "Ler mais livros",
+      "Nunca mais descer pra abrir o portão"
+     ],
+     "format": "4x5"
+    }
+   }
+  }
+ },
+ {
+  "id": "s50-sab",
+  "data": "2027-01-02",
+  "dia": 6,
+  "quadro": "Escolha certa",
+  "tema": "interfone_e_portao_sem_dor_de_cabeca",
+  "ideia": "Escolha certa é a que não te faz chamar técnico duas vezes. Interfone que chia e portão que dá tranco avisam antes de parar; a aciona conserta interfone e videoporteiro e instala motor no padrão PPA, com a garantia do fabricante mantida.",
+  "itens": {
+   "stories_manha": {
+    "id": "s50_sab_m",
+    "tema": "interfone_chiando_visita_desiste",
+    "gancho": "Interfone chiando? A visita desiste.",
+    "fatos": [],
+    "spec": {
+     "layout": "statement",
+     "theme": "dark",
+     "tag": "ESCOLHA CERTA",
+     "size": 118,
+     "lines": [
+      "Interfone chiando?"
+     ],
+     "accent": [
+      "A visita",
+      "desiste."
+     ],
+     "sub": "Quem toca e não é atendido vai embora: entrega, parente, cliente. A aciona conserta interfone e videoporteiro. (16) 99634-1354",
+     "format": "story"
+    }
+   },
+   "stories_tarde": {
+    "id": "s50_sab_t",
+    "tema": "enquete_contratar_preco_ou_sem_dor_de_cabeca",
+    "gancho": "Na hora de contratar, você olha o quê?",
+    "fatos": [],
+    "spec": {
+     "layout": "poll",
+     "theme": "light",
+     "tag": "ESCOLHA CERTA",
+     "title": "Na hora de contratar, você olha o quê?",
+     "o1": "Só o preço",
+     "o2": "Não ter dor de cabeça",
+     "sub": "Na aciona, o motor PPA vai no padrão do fabricante e você mantém a garantia de 1 ano. Chamar técnico duas vezes sai mais caro.",
+     "fonte": "PPA",
+     "format": "story",
+     "size": 84
+    }
+   }
+  }
  }
 ]

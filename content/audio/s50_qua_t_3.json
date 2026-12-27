@@ -1,0 +1,21 @@
+{
+ "hash": "a98a69b603f4df7ce36dfbe561e77893",
+ "voz": "pf_dora",
+ "frases": [
+  {
+   "t0": 0.06,
+   "t1": 1.306,
+   "texto": "E nada pendurado."
+  },
+  {
+   "t0": 1.634,
+   "t1": 2.388,
+   "texto": "Quer assim?"
+  },
+  {
+   "t0": 2.803,
+   "t1": 3.777,
+   "texto": "Chama a aciona."
+  }
+ ]
+}

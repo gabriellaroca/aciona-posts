@@ -2,8 +2,8 @@ Aprendizados do Instagram @aciona.portoes. Gerado por tools/desempenho.mjs em 20
 
 ## Conclusões
 - Posts com foto real tiveram alcance médio 1.8x o dos posts só com arte (7 contra 55 posts).
-- Reels: 77% pulam nos 3 primeiros segundos e o tempo médio assistido é 6.9 s. Meta: pulos abaixo de 50%.
-- Formato com maior alcance médio: reel (15.1).
+- Reels: 77% pulam nos 3 primeiros segundos e o tempo médio assistido é 6.8 s. Meta: pulos abaixo de 50%.
+- Formato com maior alcance médio: reel (15.3).
 
 ## Melhores por alcance
 - 2026-10-17 c20_motor_duplo (carrossel, sem quadro): alcance 92, interação 29%
@@ -22,8 +22,8 @@ Aprendizados do Instagram @aciona.portoes. Gerado por tools/desempenho.mjs em 20
 ### Por formato
 | Grupo | Posts | Alcance médio | Interação por alcance |
 |---|---|---|---|
-| reel | 10 | 15.1 | 2.8% |
-| carrossel | 34 | 13.9 | 15.5% |
+| reel | 10 | 15.3 | 2.8% |
+| carrossel | 34 | 14.0 | 15.4% |
 | imagem | 18 | 11.4 | 20.8% |
 
 ### Por quadro
@@ -34,19 +34,19 @@ Aprendizados do Instagram @aciona.portoes. Gerado por tools/desempenho.mjs em 20
 | Segunda sem susto | 5 | 15.0 | 6.3% |
 | Sextou com quiz | 4 | 14.5 | 1.0% |
 | Domingo leve | 4 | 12.8 | 12.5% |
-| Por dentro da aciona | 3 | 11.0 | 9.8% |
+| Por dentro da aciona | 3 | 11.3 | 9.3% |
 | Escolha certa | 7 | 9.9 | 7.0% |
 | Por dentro do portão | 3 | 9.3 | 2.8% |
 | Segurança em casa | 4 | 8.0 | 0.0% |
-| Sextou | 2 | 6.5 | 0.0% |
+| Sextou | 2 | 7.5 | 0.0% |
 
 ### Por layout da capa
 | Grupo | Posts | Alcance médio | Interação por alcance |
 |---|---|---|---|
 | fact | 1 | 56.0 | 17.9% |
-| photo | 6 | 24.5 | 12.6% |
+| photo | 6 | 24.7 | 12.3% |
 | cover | 24 | 12.5 | 18.7% |
-| statement | 17 | 11.6 | 11.5% |
+| statement | 17 | 11.8 | 11.5% |
 | ? | 2 | 11.0 | 9.2% |
 | poll | 1 | 11.0 | 0.0% |
 | myth | 2 | 10.0 | 25.0% |
@@ -60,7 +60,7 @@ Aprendizados do Instagram @aciona.portoes. Gerado por tools/desempenho.mjs em 20
 ### Foto real x só arte
 | Grupo | Posts | Alcance médio | Interação por alcance |
 |---|---|---|---|
-| true | 7 | 22.1 | 10.8% |
+| true | 7 | 22.3 | 10.5% |
 | false | 55 | 12.3 | 15.5% |
 
 ### Reels
@@ -75,4 +75,4 @@ Aprendizados do Instagram @aciona.portoes. Gerado por tools/desempenho.mjs em 20
 | 2026-11-04 | s45_qua_r | 7 | 64% | 5.3 s |
 | 2026-11-06 | s45_sex_r | 26 | 89% | 1.7 s |
 | 2026-12-17 | s48_qui_r | 8 | 71% | 11.2 s |
-| 2026-12-25 | s49_sex_r | 7 | 86% | 3.6 s |
+| 2026-12-25 | s49_sex_r | 9 | 89% | 3.1 s |
