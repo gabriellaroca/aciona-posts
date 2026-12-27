@@ -2188,5 +2188,20 @@
   "data": "2026-12-26",
   "hora": "17:51",
   "media_id": "17881623009583309"
+ },
+ {
+  "id": "s50_dom_m",
+  "tipo": "stories",
+  "fila": "stories_manha",
+  "quadro": "Domingo em casa",
+  "tema": "esperando_filho_acordado_pra_abrir",
+  "ideia": "Domingo à noite o filho sai e vai voltar tarde, e alguém fica acordado no sofá só pra descer e abrir o portão. Com motor instalado pela aciona e um controle pra cada um da casa, ele entra sozinho e a família dorme.",
+  "gancho": "Acordado só pra abrir o portão?",
+  "cta": null,
+  "fatos": [],
+  "estrutura": "statement",
+  "data": "2026-12-27",
+  "hora": "08:22",
+  "media_id": "18104285567108035"
  }
 ]
