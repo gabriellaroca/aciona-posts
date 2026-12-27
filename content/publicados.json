@@ -2218,5 +2218,23 @@
   "data": "2026-12-27",
   "hora": "17:51",
   "media_id": "17963520141322798"
+ },
+ {
+  "id": "s50_dom_r",
+  "tipo": "reels",
+  "fila": "posts",
+  "quadro": "Domingo em casa",
+  "tema": "reel_filho_de_madrugada_voce_no_sofa",
+  "ideia": "Reel com foto real de portão no primeiro quadro: o filho vai chegar de madrugada e alguém espera acordado no sofá só pra abrir o portão. Com motor PPA instalado pela aciona e um controle cadastrado pra cada um da casa, ele entra sozinho e todo mundo dorme. Chamada para mandar a foto do portão.",
+  "gancho": "Filho na rua. Você no sofá.",
+  "cta": {
+   "tipo": "whatsapp",
+   "texto": "Manda a foto do seu portão no WhatsApp e a gente diz qual motor serve"
+  },
+  "fatos": [],
+  "estrutura": "photo>statement>statement>photo>cta|video",
+  "data": "2026-12-27",
+  "hora": "19:13",
+  "media_id": "18347124712262579"
  }
 ]
