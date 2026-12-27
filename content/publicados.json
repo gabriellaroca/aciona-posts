@@ -2203,5 +2203,20 @@
   "data": "2026-12-27",
   "hora": "08:22",
   "media_id": "18104285567108035"
+ },
+ {
+  "id": "s50_dom_t",
+  "tipo": "stories",
+  "fila": "stories_tarde",
+  "quadro": "Domingo em casa",
+  "tema": "enquete_filho_tarde_quem_abre",
+  "ideia": "Domingo à noite o filho sai e vai voltar tarde, e alguém fica acordado no sofá só pra descer e abrir o portão. Com motor instalado pela aciona e um controle pra cada um da casa, ele entra sozinho e a família dorme.",
+  "gancho": "Filho chegando tarde. Quem abre?",
+  "cta": null,
+  "fatos": [],
+  "estrutura": "poll",
+  "data": "2026-12-27",
+  "hora": "17:51",
+  "media_id": "17963520141322798"
  }
 ]
