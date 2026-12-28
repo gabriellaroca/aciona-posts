@@ -2236,5 +2236,22 @@
   "data": "2026-12-27",
   "hora": "19:13",
   "media_id": "18347124712262579"
+ },
+ {
+  "id": "s50_seg_m",
+  "tipo": "stories",
+  "fila": "stories_manha",
+  "quadro": "Segunda sem susto",
+  "tema": "defesa_civil_verao_acima_da_media",
+  "ideia": "A Defesa Civil de SP prevê um verão mais quente e com chuva mais intensa que a média, com raios e rajadas. Portão que já range ou trava é o primeiro a parar no temporal: revisar agora com a aciona custa menos dor de cabeça do que chamar técnico com o portão aberto na chuva.",
+  "gancho": "Chegar seco. Sem portão travado.",
+  "cta": null,
+  "fatos": [
+   "defesacivil_verao2026"
+  ],
+  "estrutura": "photo",
+  "data": "2026-12-28",
+  "hora": "08:21",
+  "media_id": "17939814624147803"
  }
 ]
