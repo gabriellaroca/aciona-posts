@@ -5322,22 +5322,25 @@
       },
       "stories_tarde": {
         "id": "s50_ter_t",
-        "tema": "mito_raio_so_queima_se_cair_em_cima",
-        "gancho": "Raio só queima se cair em cima?",
+        "tema": "enquete_raio_caiu_na_rua_portao",
+        "gancho": "Raio caiu na rua. E o seu portão?",
         "fatos": [
           "promo_dps_dez2026",
           "se_dps_surto"
         ],
-        "recap": true,
         "spec": {
-          "layout": "myth",
-          "theme": "white",
-          "label": "MITO",
-          "title": "Raio só queima o motor se cair em cima da casa.",
-          "body": "O surto vem pela rede elétrica e chega na placa do motor. Quem segura é o protetor contra surtos. Motor instalado pela aciona até 31/12 leva o protetor grátis.",
-          "fonte": "aciona",
-          "format": "story"
-        }
+          "layout": "poll",
+          "theme": "dark",
+          "tag": "RESPONDE AÍ",
+          "title": "Raio caiu na rua.",
+          "accent": "E o seu portão?",
+          "o1": "Nada, caiu longe",
+          "o2": "Placa queimada",
+          "sub": "O surto chega pela rede elétrica, mesmo longe. Instalando o motor com a aciona em dezembro, o protetor contra surtos vai de graça.",
+          "format": "story",
+          "size": 96
+        },
+        "recap": true
       },
       "posts": {
         "id": "s50_ter_c",
