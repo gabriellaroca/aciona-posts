@@ -2253,5 +2253,20 @@
   "data": "2026-12-28",
   "hora": "08:21",
   "media_id": "17939814624147803"
+ },
+ {
+  "id": "s50_ter_m",
+  "tipo": "stories",
+  "fila": "stories_manha",
+  "quadro": "Tecnologia no portão",
+  "tema": "na_praia_de_olho_na_garagem",
+  "ideia": "Férias tiram a família de casa, e a cabeça fica no portão. Com câmera instalada pela aciona e o app no celular, você confere a garagem ao vivo de onde estiver, em vez de ligar pro vizinho. O ganho é viajar sem aquela pulga atrás da orelha.",
+  "gancho": "Na praia, de olho na garagem.",
+  "cta": null,
+  "fatos": [],
+  "estrutura": "statement",
+  "data": "2026-12-29",
+  "hora": "08:21",
+  "media_id": "18134730958874112"
  }
 ]
