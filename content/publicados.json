@@ -2286,5 +2286,23 @@
   "data": "2026-12-29",
   "hora": "17:51",
   "media_id": "18081801833775088"
+ },
+ {
+  "id": "s50_ter_c",
+  "tipo": "carrosseis",
+  "fila": "posts",
+  "quadro": "Tecnologia no portão",
+  "tema": "carrossel_viajou_quem_olha_sua_casa",
+  "ideia": "Carrossel de férias: quem viaja passa o tempo pensando na casa. Mostra a diferença entre ligar pro vizinho pra saber se está tudo bem e abrir o app da câmera instalada pela aciona, e o que a pessoa ganha: ver a garagem ao vivo, conferir quem passou e viajar tranquila.",
+  "gancho": "Viajou e a cabeça ficou em casa?",
+  "cta": {
+   "tipo": "comentar",
+   "texto": "Comenta onde você vai passar a virada: praia, sítio ou em casa"
+  },
+  "fatos": [],
+  "estrutura": "statement>compare>checklist>statement>cta",
+  "data": "2026-12-29",
+  "hora": "19:11",
+  "media_id": "18384263947243978"
  }
 ]
