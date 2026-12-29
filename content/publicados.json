@@ -2268,5 +2268,23 @@
   "data": "2026-12-29",
   "hora": "08:21",
   "media_id": "18134730958874112"
+ },
+ {
+  "id": "s50_ter_t",
+  "tipo": "stories",
+  "fila": "stories_tarde",
+  "quadro": "Tecnologia no portão",
+  "tema": "enquete_raio_caiu_na_rua_portao",
+  "ideia": "Férias tiram a família de casa, e a cabeça fica no portão. Com câmera instalada pela aciona e o app no celular, você confere a garagem ao vivo de onde estiver, em vez de ligar pro vizinho. O ganho é viajar sem aquela pulga atrás da orelha.",
+  "gancho": "Raio caiu na rua. E o seu portão?",
+  "cta": null,
+  "fatos": [
+   "promo_dps_dez2026",
+   "se_dps_surto"
+  ],
+  "estrutura": "poll",
+  "data": "2026-12-29",
+  "hora": "17:51",
+  "media_id": "18081801833775088"
  }
 ]
