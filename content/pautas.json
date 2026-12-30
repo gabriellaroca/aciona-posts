@@ -5430,8 +5430,8 @@
     "itens": {
       "stories_manha": {
         "id": "s50_qua_m",
-        "tema": "foto_detalhe_cabo_sem_gambiarra",
-        "gancho": "Aqui não tem gambiarra.",
+        "tema": "foto_chamou_uma_vez_so",
+        "gancho": "Chamou uma vez só.",
         "fatos": [],
         "spec": {
           "layout": "photo",
@@ -5440,9 +5440,9 @@
           "ph": 0.62,
           "format": "story",
           "size": 84,
-          "title": "Aqui não tem",
-          "accent": "gambiarra.",
-          "sub": "Bastidor da aciona: motor firme no portão, fio preso e protegido, nada pendurado. É o que faz você esquecer que tem motor. (16) 99634-1354"
+          "title": "Chamou uma vez só.",
+          "accent": "E esqueceu do portão.",
+          "sub": "Motor PPA instalado no padrão do fabricante e cabo PP com proteção externa. Menos técnico na sua porta, menos dor de cabeça. (16) 99634-1354"
         }
       },
       "stories_tarde": {
