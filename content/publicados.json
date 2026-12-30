@@ -2304,5 +2304,20 @@
   "data": "2026-12-29",
   "hora": "19:11",
   "media_id": "18384263947243978"
+ },
+ {
+  "id": "s50_qua_m",
+  "tipo": "stories",
+  "fila": "stories_manha",
+  "quadro": "Por dentro da aciona",
+  "tema": "foto_chamou_uma_vez_so",
+  "ideia": "Bastidor do que vem na instalação da aciona e o que cada coisa evita: motor PPA instalado no padrão do fabricante (garantia de 1 ano da PPA mantida), cabo PP com proteção externa e acabamento sem fio solto. O cliente não paga duas vezes pelo mesmo portão.",
+  "gancho": "Chamou uma vez só.",
+  "cta": null,
+  "fatos": [],
+  "estrutura": "photo",
+  "data": "2026-12-30",
+  "hora": "08:21",
+  "media_id": "18368763202219956"
  }
 ]
