@@ -5447,75 +5447,21 @@
       },
       "stories_tarde": {
         "id": "s50_qua_t",
-        "tema": "video_tres_coisas_da_instalacao_aciona",
-        "gancho": "Três coisas que vêm na aciona.",
+        "tema": "enquete_videoporteiro_tocaram_voce_desce",
+        "gancho": "Tocaram aqui. Você desce pra ver?",
         "fatos": [],
-        "cenas": [
-          {
-            "spec": {
-              "layout": "statement",
-              "theme": "dark",
-              "tag": "POR DENTRO DA ACIONA",
-              "size": 130,
-              "lines": [
-                "Três coisas"
-              ],
-              "accent": [
-                "que vêm",
-                "junto."
-              ]
-            },
-            "fala": "Três coisas que vêm em toda instalação da aciona."
-          },
-          {
-            "spec": {
-              "layout": "statement",
-              "theme": "light",
-              "size": 110,
-              "lines": [
-                "Motor PPA"
-              ],
-              "accent": [
-                "no padrão",
-                "do fabricante."
-              ],
-              "sub": "Você mantém a garantia de 1 ano da PPA.",
-              "fonte": "PPA"
-            },
-            "fala": "Motor PPA, do jeito que o fabricante manda. A garantia continua."
-          },
-          {
-            "spec": {
-              "layout": "statement",
-              "theme": "white",
-              "size": 110,
-              "lines": [
-                "Cabo"
-              ],
-              "accent": [
-                "com proteção",
-                "externa."
-              ],
-              "sub": "Sol e chuva não chegam no fio."
-            },
-            "fala": "Cabo com proteção externa, pra sol e chuva não chegarem no fio."
-          },
-          {
-            "spec": {
-              "layout": "statement",
-              "theme": "dark",
-              "size": 110,
-              "lines": [
-                "Nada"
-              ],
-              "accent": [
-                "pendurado."
-              ],
-              "sub": "Quer assim no seu portão? (16) 99634-1354"
-            },
-            "fala": "E nada pendurado. Quer assim? Chama a aciona."
-          }
-        ]
+        "spec": {
+          "layout": "poll",
+          "theme": "dark",
+          "tag": "RESPONDE AÍ",
+          "title": "Tocaram aqui.",
+          "accent": "Você desce pra ver?",
+          "o1": "Desço sempre",
+          "o2": "Vejo na tela",
+          "sub": "Com videoporteiro você vê quem é sem sair do sofá. Manda a foto da sua entrada e a gente diz qual serve. (16) 99634-1354",
+          "format": "story",
+          "size": 96
+        }
       }
     }
   },
