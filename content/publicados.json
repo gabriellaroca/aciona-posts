@@ -2319,5 +2319,20 @@
   "data": "2026-12-30",
   "hora": "08:21",
   "media_id": "18368763202219956"
+ },
+ {
+  "id": "s50_qua_t",
+  "tipo": "stories",
+  "fila": "stories_tarde",
+  "quadro": "Por dentro da aciona",
+  "tema": "enquete_videoporteiro_tocaram_voce_desce",
+  "ideia": "Bastidor do que vem na instalação da aciona e o que cada coisa evita: motor PPA instalado no padrão do fabricante (garantia de 1 ano da PPA mantida), cabo PP com proteção externa e acabamento sem fio solto. O cliente não paga duas vezes pelo mesmo portão.",
+  "gancho": "Tocaram aqui. Você desce pra ver?",
+  "cta": null,
+  "fatos": [],
+  "estrutura": "poll",
+  "data": "2026-12-30",
+  "hora": "17:51",
+  "media_id": "18157574899503955"
  }
 ]
