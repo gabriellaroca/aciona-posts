@@ -2334,5 +2334,22 @@
   "data": "2026-12-30",
   "hora": "17:51",
   "media_id": "18157574899503955"
+ },
+ {
+  "id": "s50_qui_m",
+  "tipo": "stories",
+  "fila": "stories_manha",
+  "quadro": "Segurança em casa",
+  "tema": "virada_portao_abrindo_sem_parar_ultimo_dia",
+  "ideia": "Para síndicos: portão de prédio abre e fecha o dia todo, e na virada mais ainda. Motor residencial da PPA é feito para 30 ciclos por hora; o motor predial aguenta uso contínuo e abre 3 m em 7 s. Motor no tamanho errado trabalha no limite. A aciona avalia o uso do portão e indica o motor certo.",
+  "gancho": "Na virada, o portão não para.",
+  "cta": null,
+  "fatos": [
+   "promo_dps_dez2026"
+  ],
+  "estrutura": "statement",
+  "data": "2026-12-31",
+  "hora": "08:21",
+  "media_id": "18105633149402096"
  }
 ]
