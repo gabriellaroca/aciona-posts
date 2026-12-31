@@ -3489,7 +3489,7 @@
           "theme": "dark",
           "tag": "GRUPO DO PRÉDIO",
           "title": "O portão do prédio travou. E agora?",
-          "size": 92,
+          "size": 84,
           "them": "moradores",
           "us": "você, síndico",
           "msgs": [
@@ -4919,7 +4919,7 @@
           "sub": "Portaria avisada e câmera na entrada: você viaja com a cabeça tranquila. A câmera, a aciona instala.",
           "fonte": "Intelbras",
           "format": "story",
-          "size": 92,
+          "size": 84,
           "accent": "Avisa a portaria?"
         }
       }
@@ -5510,7 +5510,7 @@
           "title": "Síndico: o portão do prédio aguentou o ano?",
           "o1": "Quebrou várias vezes",
           "o2": "Rodou liso",
-          "sub": "Quebrou mais de uma vez? Não é pra ser assim. A aciona avalia o portão e resolve: manutenção, reparo ou motor novo.",
+          "sub": "Quebrou mais de uma vez? Não é pra ser assim. Manda a foto do portão no WhatsApp (16) 99634-1354 e a aciona diz se é manutenção, reparo ou motor novo.",
           "format": "story",
           "size": 84
         }
