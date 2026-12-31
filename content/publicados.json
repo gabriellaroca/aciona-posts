@@ -2366,5 +2366,26 @@
   "data": "2026-12-31",
   "hora": "17:51",
   "media_id": "18029703494713128"
+ },
+ {
+  "id": "s50_qui_c",
+  "tipo": "carrosseis",
+  "fila": "posts",
+  "quadro": "Segurança em casa",
+  "tema": "carrossel_motor_de_casa_no_portao_do_predio",
+  "ideia": "Carrossel para síndico com a conta dos ciclos: motor residencial PPA é especificado para 30 ciclos por hora, o predial aguenta uso contínuo e abre 3 m em 7 s. Portão de prédio com motor de casa vive no limite e quebra. A aciona avalia o uso e indica o motor certo, e a chamada é mandar para o síndico.",
+  "gancho": "Prédio com motor de casa vive no conserto.",
+  "cta": {
+   "tipo": "compartilhar",
+   "texto": "Manda pro síndico do seu prédio antes da próxima reunião"
+  },
+  "fatos": [
+   "ppa_ciclos_res",
+   "ppa_jetflex_predial"
+  ],
+  "estrutura": "statement>bignum>compare>checklist>cta",
+  "data": "2026-12-31",
+  "hora": "19:11",
+  "media_id": "18125192497767877"
  }
 ]
