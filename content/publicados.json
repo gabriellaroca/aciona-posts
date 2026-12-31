@@ -2351,5 +2351,20 @@
   "data": "2026-12-31",
   "hora": "08:21",
   "media_id": "18105633149402096"
+ },
+ {
+  "id": "s50_qui_t",
+  "tipo": "stories",
+  "fila": "stories_tarde",
+  "quadro": "Segurança em casa",
+  "tema": "enquete_sindico_portao_aguentou_o_ano",
+  "ideia": "Para síndicos: portão de prédio abre e fecha o dia todo, e na virada mais ainda. Motor residencial da PPA é feito para 30 ciclos por hora; o motor predial aguenta uso contínuo e abre 3 m em 7 s. Motor no tamanho errado trabalha no limite. A aciona avalia o uso do portão e indica o motor certo.",
+  "gancho": "Síndico: o portão aguentou o ano?",
+  "cta": null,
+  "fatos": [],
+  "estrutura": "poll",
+  "data": "2026-12-31",
+  "hora": "17:51",
+  "media_id": "18029703494713128"
  }
 ]
