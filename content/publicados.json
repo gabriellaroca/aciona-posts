@@ -2417,5 +2417,23 @@
   "data": "2027-01-01",
   "hora": "17:51",
   "media_id": "18130621174905582"
+ },
+ {
+  "id": "s50_sex_q",
+  "tipo": "posts",
+  "fila": "posts",
+  "quadro": "Sextou",
+  "tema": "quiz_meta_de_ano_novo_que_se_cumpre",
+  "ideia": "Imagem de quiz no primeiro dia do ano: qual meta dá pra cumprir já? Academia todo dia, ler mais, ou nunca mais descer do carro pra abrir o portão. A resposta é a do portão, porque a aciona instala o motor no portão que a pessoa já tem.",
+  "gancho": "Qual meta de ano novo você cumpre já?",
+  "cta": {
+   "tipo": "comentar",
+   "texto": "Comenta a letra da sua resposta"
+  },
+  "fatos": [],
+  "estrutura": "quiz",
+  "data": "2027-01-01",
+  "hora": "19:11",
+  "media_id": "18515151103102485"
  }
 ]
