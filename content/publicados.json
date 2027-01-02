@@ -2435,5 +2435,20 @@
   "data": "2027-01-01",
   "hora": "19:11",
   "media_id": "18515151103102485"
+ },
+ {
+  "id": "s50_sab_m",
+  "tipo": "stories",
+  "fila": "stories_manha",
+  "quadro": "Escolha certa",
+  "tema": "interfone_chiando_visita_desiste",
+  "ideia": "Escolha certa é a que não te faz chamar técnico duas vezes. Interfone que chia e portão que dá tranco avisam antes de parar; a aciona conserta interfone e videoporteiro e instala motor no padrão PPA, com a garantia do fabricante mantida.",
+  "gancho": "Interfone chiando? A visita desiste.",
+  "cta": null,
+  "fatos": [],
+  "estrutura": "statement",
+  "data": "2027-01-02",
+  "hora": "08:21",
+  "media_id": "17950976760381973"
  }
 ]
